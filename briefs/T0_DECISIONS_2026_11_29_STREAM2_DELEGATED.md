@@ -157,6 +157,13 @@ rule 6 is about tags and is untouched). Metadata: `papers/zenodo/kk_2026_11_29.z
 non-positive control). The record's DOI is added to this brief and to `TODO.md` in the commit that follows the deposit, since a
 published record cannot be amended to contain its own DOI.
 
+**EXECUTED 2026-11-29.** Record **24651646**, DOI **10.5281/zenodo.24651646** (concept DOI 10.5281/zenodo.24651645),
+https://zenodo.org/record/24651646, version `1.0.0-2026-11-29`, three files (the report PDF, the reproducibility archive, its
+MANIFEST), built from commit `6ded3e64d7b14e6f1ee6141c676682a87120c26f`. Published only after the Agora CI Gate run 46262463718
+on that commit reported Gates A–D green. The record cannot be deleted; any correction is a new version under the concept DOI.
+The public API returned HTTP 403 to an unauthenticated read immediately after publication, so the record page was not re-read
+by this session; the DOI and record id are those returned by the publish call.
+
 **What the deposit says and does not say** is the report's own "What does not follow" section: no selection, no stabilization,
 no observable, fluxless dictionary in one duality frame, the two selected candidates' values not compared.
 

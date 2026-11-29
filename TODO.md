@@ -2,6 +2,12 @@
 
 **Last updated:** 2026-09-29 (D14′–D18′ taken on T0's behalf under explicit delegation — `briefs/T0_DECISIONS_2026_09_29_STREAM2_DELEGATED.md`: no Kodaira labels for the explicit model; `C2_cooper_s10_v5.json` LIVE; CI red-run diagnosis + fixes + standing rule 6; Stream 3 restarted by notice §9; LeanMaster closed for this project, MCP server kept. Paper: PR #70. Orientation block below dates from 2026-07-26) · **Release:** `v0.3.16-tw2-steps-0-2bi` (D23′; WP-TW2 steps 0, 1, 2a, 2b-i: P̄·Ō = n − 2 generically; ρ = 20 loci resolved — the AM-8 K3 has an A₂ root fibre and no section; √−7 at z = 1/27 exhibited over Q; tagged only on a green post-merge run, rule 6) · **Previous TODO:** commit history
 
+> **2026-11-29, Zenodo (D39′):** report + archive of WP-KK1/KK2/KK3 published as **10.5281/zenodo.24651646** (concept
+> 10.5281/zenodo.24651645) from commit `6ded3e6`, CI green. WP-KK2: CM product decompositions (Laface's counts reproduced; an
+> A–K remark not reproduced). WP-KK3: tr H at the heterotic Narain point of BKW eq. (95), saturated only at T_X = (1,0,1);
+> fluxless dictionary, one frame; the two selected candidates' values recorded, not compared. Next: Sen frame; a
+> frame-independent statement; a Lean statement for Stream 1.
+>
 > **2026-11-29 (restart; D33′–D35′, `briefs/T0_DECISIONS_2026_11_29_STREAM2_DELEGATED.md`, taken on T0's behalf, PR open, not
 > merged; **D36′: T0 adopted K3×K3 as a second compactification model, narrowly — ledger item 14; F5b not lifted**):** WP-KK1
 > opened as a record — an exact census of G₁-type fluxes on K3×K3 reproducing both published tables
