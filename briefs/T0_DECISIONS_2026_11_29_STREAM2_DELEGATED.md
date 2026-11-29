@@ -167,6 +167,15 @@ by this session; the DOI and record id are those returned by the publish call.
 **What the deposit says and does not say** is the report's own "What does not follow" section: no selection, no stabilization,
 no observable, fluxless dictionary in one duality frame, the two selected candidates' values not compared.
 
+## D40′ — 2026-11-29, later: WP-KK4 (T0: "Continue sur la partie mathématique")
+
+`briefs/WP_KK4_NARAIN_POINTS_OF_A_LATTICE_2026_11_29.md`, certificate `KK4_NARAIN_POINTS_OF_A_LATTICE.json`, 15 controls. The
+Narain points of T² (no Wilson lines) with positive-plane lattice T are exactly the products of CM curves of WP-KK2; tr H is
+evaluated on all of them. The frame dependence named in WP-KK3 is measured (19 of 34 classes; the BKW frame is the maximum on
+every class), and the intrinsic minimum is 4 only for T = ⟨2⟩⊕⟨2⟩. The two C6-selected forms have one point each; their
+values are unchanged and still not compared. A record; no ledger edit; not in the Zenodo record of D39′ — a later version under
+the concept DOI would carry it, on a T0 sentence.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the

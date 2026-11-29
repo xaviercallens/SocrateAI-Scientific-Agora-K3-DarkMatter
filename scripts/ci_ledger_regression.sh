@@ -35,6 +35,7 @@ COMMANDS=(
   "checkers/check_KK1_k3xk3_flux_census.py"
   "checkers/check_KK2_kummer_product_decompositions.py"
   "checkers/check_KK3_heterotic_narain_dual_scale.py"
+  "checkers/check_KK4_narain_points_of_a_lattice.py"
   # papers (added 2026-10-08: the TODO regression block lists these, but this runner never read that block)
   "scripts/render_paper_tables.py --check"
   "scripts/render_kk_paper.py --check"

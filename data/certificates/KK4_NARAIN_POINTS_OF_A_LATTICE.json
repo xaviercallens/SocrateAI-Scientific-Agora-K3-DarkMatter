@@ -1,0 +1,2770 @@
+{
+  "certificate": "KK4_NARAIN_POINTS_OF_A_LATTICE",
+  "work_package": "WP-KK4 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK4_narain_points_of_a_lattice.py",
+  "checker_sha256": "841006cac18368d358f10dfcb27c8db6d0524ecf5114eb3bdbddb43616cb5840",
+  "tier": "B (exact; the set of points is WP-KK2's search, complete in its window by Laface Prop. 4.3; tr H checked against WP-KK3's matrices on every product; WP-KK3's BKW-frame value recovered as one product on every class). The orientifold-frame record is UNNORMALIZED and carries no tier above a computation on stated inputs.",
+  "inputs": {
+    "sha256": {
+      "data/certificates/KK1_K3xK3_FLUX_CENSUS.json": "14b6716cdaafcd7700fca567f7ea90f3e95e431b06151e945ff92bf5cb6574aa",
+      "data/certificates/KK3_HETEROTIC_NARAIN_DUAL_SCALE.json": "98aea808ab47704b864c6982b477f93758508f3dd53b0bb711b931b99ca6e88e"
+    }
+  },
+  "result": {
+    "n_classes": 34,
+    "bound": 4,
+    "classes_saturating_the_bound": [
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "classes_with_several_narain_points": [
+      [
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        6
+      ],
+      [
+        2,
+        -1,
+        3
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        2,
+        0,
+        6
+      ],
+      [
+        2,
+        2,
+        6
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        3,
+        0,
+        6
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        5,
+        0,
+        5
+      ],
+      [
+        5,
+        5,
+        5
+      ],
+      [
+        6,
+        0,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        8,
+        8,
+        8
+      ]
+    ],
+    "n_classes_with_several_narain_points": 19,
+    "classes_where_bkw_frame_is_not_minimal": [
+      [
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        6
+      ],
+      [
+        2,
+        -1,
+        3
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        2,
+        0,
+        6
+      ],
+      [
+        2,
+        2,
+        6
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        3,
+        0,
+        6
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        5,
+        0,
+        5
+      ],
+      [
+        5,
+        5,
+        5
+      ],
+      [
+        6,
+        0,
+        6
+      ],
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        8,
+        8,
+        8
+      ]
+    ],
+    "n_classes_where_bkw_frame_is_not_minimal": 19,
+    "bkw_frame_is_the_maximum_on_every_class": true,
+    "smallest_intrinsic_minima": [
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        "4"
+      ],
+      [
+        [
+          1,
+          0,
+          6
+        ],
+        "25/6"
+      ],
+      [
+        [
+          1,
+          1,
+          4
+        ],
+        "64/15"
+      ],
+      [
+        [
+          6,
+          0,
+          6
+        ],
+        "13/3"
+      ],
+      [
+        [
+          1,
+          1,
+          6
+        ],
+        "100/23"
+      ],
+      [
+        [
+          2,
+          -1,
+          3
+        ],
+        "100/23"
+      ],
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        "9/2"
+      ],
+      [
+        [
+          2,
+          0,
+          4
+        ],
+        "9/2"
+      ]
+    ],
+    "table": [
+      {
+        "T": [
+          1,
+          0,
+          1
+        ],
+        "det_T": 4,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "trH": "4"
+          }
+        ],
+        "intrinsic_min": "4",
+        "max": "4",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        ],
+        "saturates_bound": true,
+        "bkw_frame_value": "4",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          0,
+          2
+        ],
+        "det_T": 8,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ],
+            "trH": "9/2"
+          }
+        ],
+        "intrinsic_min": "9/2",
+        "max": "9/2",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "9/2",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          0,
+          3
+        ],
+        "det_T": 12,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                3
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "16/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "16/3",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          0,
+          4
+        ],
+        "det_T": 16,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                4
+              ]
+            ],
+            "trH": "25/4"
+          }
+        ],
+        "intrinsic_min": "25/4",
+        "max": "25/4",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "25/4",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          0,
+          5
+        ],
+        "det_T": 20,
+        "pairs_examined": 3,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                2,
+                2,
+                3
+              ],
+              [
+                2,
+                2,
+                3
+              ]
+            ],
+            "trH": "5"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                5
+              ]
+            ],
+            "trH": "36/5"
+          }
+        ],
+        "intrinsic_min": "5",
+        "max": "36/5",
+        "min_attained_by": [
+          [
+            [
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "36/5",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          0,
+          6
+        ],
+        "det_T": 24,
+        "pairs_examined": 3,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                0,
+                3
+              ]
+            ],
+            "trH": "25/6"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                1,
+                0,
+                6
+              ]
+            ],
+            "trH": "49/6"
+          }
+        ],
+        "intrinsic_min": "25/6",
+        "max": "49/6",
+        "min_attained_by": [
+          [
+            [
+              2,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "49/6",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          1
+        ],
+        "det_T": 3,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "16/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "16/3",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          2
+        ],
+        "det_T": 7,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                2
+              ]
+            ],
+            "trH": "36/7"
+          }
+        ],
+        "intrinsic_min": "36/7",
+        "max": "36/7",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "36/7",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          3
+        ],
+        "det_T": 11,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                3
+              ],
+              [
+                1,
+                1,
+                3
+              ]
+            ],
+            "trH": "64/11"
+          }
+        ],
+        "intrinsic_min": "64/11",
+        "max": "64/11",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "64/11",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          4
+        ],
+        "det_T": 15,
+        "pairs_examined": 3,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                2,
+                1,
+                2
+              ],
+              [
+                2,
+                1,
+                2
+              ]
+            ],
+            "trH": "64/15"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                4
+              ],
+              [
+                1,
+                1,
+                4
+              ]
+            ],
+            "trH": "20/3"
+          }
+        ],
+        "intrinsic_min": "64/15",
+        "max": "20/3",
+        "min_attained_by": [
+          [
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              2
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "20/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          5
+        ],
+        "det_T": 19,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                5
+              ],
+              [
+                1,
+                1,
+                5
+              ]
+            ],
+            "trH": "144/19"
+          }
+        ],
+        "intrinsic_min": "144/19",
+        "max": "144/19",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              5
+            ],
+            [
+              1,
+              1,
+              5
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "144/19",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          1,
+          1,
+          6
+        ],
+        "det_T": 23,
+        "pairs_examined": 6,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                2,
+                -1,
+                3
+              ],
+              [
+                2,
+                1,
+                3
+              ]
+            ],
+            "trH": "100/23"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                6
+              ],
+              [
+                1,
+                1,
+                6
+              ]
+            ],
+            "trH": "196/23"
+          }
+        ],
+        "intrinsic_min": "100/23",
+        "max": "196/23",
+        "min_attained_by": [
+          [
+            [
+              2,
+              -1,
+              3
+            ],
+            [
+              2,
+              1,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "196/23",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          -1,
+          3
+        ],
+        "det_T": 23,
+        "pairs_examined": 6,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                2,
+                -1,
+                3
+              ],
+              [
+                2,
+                -1,
+                3
+              ]
+            ],
+            "trH": "100/23"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                6
+              ],
+              [
+                2,
+                -1,
+                3
+              ]
+            ],
+            "trH": "140/23"
+          }
+        ],
+        "intrinsic_min": "100/23",
+        "max": "140/23",
+        "min_attained_by": [
+          [
+            [
+              2,
+              -1,
+              3
+            ],
+            [
+              2,
+              -1,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "140/23",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          0,
+          2
+        ],
+        "det_T": 16,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                4
+              ]
+            ],
+            "trH": "5"
+          }
+        ],
+        "intrinsic_min": "5",
+        "max": "5",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "5",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          0,
+          3
+        ],
+        "det_T": 24,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                6
+              ],
+              [
+                2,
+                0,
+                3
+              ]
+            ],
+            "trH": "35/6"
+          }
+        ],
+        "intrinsic_min": "35/6",
+        "max": "35/6",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              6
+            ],
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "35/6",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          0,
+          4
+        ],
+        "det_T": 32,
+        "pairs_examined": 6,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                3,
+                2,
+                3
+              ]
+            ],
+            "trH": "9/2"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                8
+              ]
+            ],
+            "trH": "27/4"
+          }
+        ],
+        "intrinsic_min": "9/2",
+        "max": "27/4",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              3,
+              2,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "27/4",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          0,
+          6
+        ],
+        "det_T": 48,
+        "pairs_examined": 15,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                3,
+                0,
+                4
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                12
+              ]
+            ],
+            "trH": "26/3"
+          }
+        ],
+        "intrinsic_min": "14/3",
+        "max": "26/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              3,
+              0,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "26/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          1,
+          2
+        ],
+        "det_T": 15,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                4
+              ],
+              [
+                2,
+                1,
+                2
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "16/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              1,
+              2
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "16/3",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          2,
+          2
+        ],
+        "det_T": 12,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "16/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "16/3",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          2,
+          3
+        ],
+        "det_T": 20,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                5
+              ],
+              [
+                2,
+                2,
+                3
+              ]
+            ],
+            "trH": "6"
+          }
+        ],
+        "intrinsic_min": "6",
+        "max": "6",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              5
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "6",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          2,
+          4
+        ],
+        "det_T": 28,
+        "pairs_examined": 3,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                7
+              ],
+              [
+                1,
+                1,
+                2
+              ]
+            ],
+            "trH": "48/7"
+          }
+        ],
+        "intrinsic_min": "48/7",
+        "max": "48/7",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              7
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "48/7",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          2,
+          2,
+          6
+        ],
+        "det_T": 44,
+        "pairs_examined": 10,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                3
+              ],
+              [
+                3,
+                -2,
+                4
+              ]
+            ],
+            "trH": "56/11"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                11
+              ],
+              [
+                1,
+                1,
+                3
+              ]
+            ],
+            "trH": "96/11"
+          }
+        ],
+        "intrinsic_min": "56/11",
+        "max": "96/11",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              3,
+              -2,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "96/11",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          3,
+          0,
+          3
+        ],
+        "det_T": 36,
+        "pairs_examined": 10,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                5
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                9
+              ]
+            ],
+            "trH": "20/3"
+          }
+        ],
+        "intrinsic_min": "14/3",
+        "max": "20/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              5
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "20/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          3,
+          0,
+          6
+        ],
+        "det_T": 72,
+        "pairs_examined": 15,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                2,
+                0,
+                9
+              ]
+            ],
+            "trH": "11/2"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                18
+              ]
+            ],
+            "trH": "19/2"
+          }
+        ],
+        "intrinsic_min": "11/2",
+        "max": "19/2",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              9
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "19/2",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          3,
+          3,
+          3
+        ],
+        "det_T": 27,
+        "pairs_examined": 6,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                7
+              ]
+            ],
+            "trH": "64/9"
+          }
+        ],
+        "intrinsic_min": "64/9",
+        "max": "64/9",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              7
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "64/9",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          3,
+          3,
+          6
+        ],
+        "det_T": 63,
+        "pairs_examined": 21,
+        "n_points": 3,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                4,
+                1,
+                4
+              ]
+            ],
+            "trH": "32/7"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                2,
+                -1,
+                8
+              ]
+            ],
+            "trH": "40/7"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                16
+              ]
+            ],
+            "trH": "68/7"
+          }
+        ],
+        "intrinsic_min": "32/7",
+        "max": "68/7",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              4,
+              1,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "68/7",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          4,
+          0,
+          4
+        ],
+        "det_T": 64,
+        "pairs_examined": 21,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                4,
+                4,
+                5
+              ]
+            ],
+            "trH": "9/2"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                16
+              ]
+            ],
+            "trH": "17/2"
+          }
+        ],
+        "intrinsic_min": "9/2",
+        "max": "17/2",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              4,
+              4,
+              5
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "17/2",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          4,
+          4,
+          4
+        ],
+        "det_T": 48,
+        "pairs_examined": 15,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                0,
+                4
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "26/3"
+          }
+        ],
+        "intrinsic_min": "14/3",
+        "max": "26/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              0,
+              4
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "26/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          5,
+          0,
+          5
+        ],
+        "det_T": 100,
+        "pairs_examined": 36,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                13
+              ]
+            ],
+            "trH": "6"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                25
+              ]
+            ],
+            "trH": "52/5"
+          }
+        ],
+        "intrinsic_min": "6",
+        "max": "52/5",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              13
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "52/5",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          5,
+          5,
+          5
+        ],
+        "det_T": 75,
+        "pairs_examined": 28,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                3,
+                7
+              ]
+            ],
+            "trH": "16/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                19
+              ]
+            ],
+            "trH": "32/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "32/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              7
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "32/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          6,
+          0,
+          6
+        ],
+        "det_T": 144,
+        "pairs_examined": 78,
+        "n_points": 5,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                4,
+                0,
+                9
+              ]
+            ],
+            "trH": "13/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                5,
+                -4,
+                8
+              ]
+            ],
+            "trH": "13/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                2,
+                2,
+                5
+              ]
+            ],
+            "trH": "35/6"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                4
+              ],
+              [
+                1,
+                0,
+                9
+              ]
+            ],
+            "trH": "25/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                36
+              ]
+            ],
+            "trH": "37/3"
+          }
+        ],
+        "intrinsic_min": "13/3",
+        "max": "37/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              9
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              5,
+              -4,
+              8
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "37/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          6,
+          6,
+          6
+        ],
+        "det_T": 108,
+        "pairs_examined": 55,
+        "n_points": 3,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                -2,
+                7
+              ]
+            ],
+            "trH": "44/9"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                1,
+                7
+              ]
+            ],
+            "trH": "64/9"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                27
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "112/9"
+          }
+        ],
+        "intrinsic_min": "44/9",
+        "max": "112/9",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              4,
+              -2,
+              7
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "112/9",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          7,
+          7,
+          7
+        ],
+        "det_T": 147,
+        "pairs_examined": 78,
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                3,
+                13
+              ]
+            ],
+            "trH": "128/21"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                37
+              ]
+            ],
+            "trH": "304/21"
+          }
+        ],
+        "intrinsic_min": "128/21",
+        "max": "304/21",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              3,
+              13
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "304/21",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      },
+      {
+        "T": [
+          8,
+          8,
+          8
+        ],
+        "det_T": 192,
+        "pairs_examined": 136,
+        "n_points": 4,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                7,
+                2,
+                7
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                4,
+                13
+              ]
+            ],
+            "trH": "17/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                0,
+                16
+              ]
+            ],
+            "trH": "19/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                48
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "49/3"
+          }
+        ],
+        "intrinsic_min": "14/3",
+        "max": "49/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              7,
+              2,
+              7
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "49/3",
+        "bkw_frame_attains_min": false,
+        "bkw_frame_is_max": true
+      }
+    ],
+    "selected_candidates": {
+      "cooper_s10": {
+        "T": [
+          1,
+          0,
+          1
+        ],
+        "det_T": 4,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "trH": "4"
+          }
+        ],
+        "intrinsic_min": "4",
+        "max": "4",
+        "min_attained_by": [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        ],
+        "saturates_bound": true,
+        "bkw_frame_value": "4",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      },
+      "cooper_s7": {
+        "T": [
+          1,
+          1,
+          1
+        ],
+        "det_T": 3,
+        "pairs_examined": 1,
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "intrinsic_min": "16/3",
+        "max": "16/3",
+        "min_attained_by": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "saturates_bound": false,
+        "bkw_frame_value": "16/3",
+        "bkw_frame_attains_min": true,
+        "bkw_frame_is_max": true
+      }
+    },
+    "orientifold_frame_record_UNNORMALIZED": [
+      {
+        "T": [
+          2,
+          0,
+          2
+        ],
+        "R": [
+          1,
+          0,
+          1
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "trH": "4"
+          }
+        ],
+        "min_over_products_of_R": "4"
+      },
+      {
+        "T": [
+          2,
+          0,
+          4
+        ],
+        "R": [
+          1,
+          0,
+          2
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ],
+            "trH": "9/2"
+          }
+        ],
+        "min_over_products_of_R": "9/2"
+      },
+      {
+        "T": [
+          2,
+          0,
+          6
+        ],
+        "R": [
+          1,
+          0,
+          3
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                0,
+                3
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "min_over_products_of_R": "16/3"
+      },
+      {
+        "T": [
+          2,
+          2,
+          2
+        ],
+        "R": [
+          1,
+          1,
+          1
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "min_over_products_of_R": "16/3"
+      },
+      {
+        "T": [
+          2,
+          2,
+          4
+        ],
+        "R": [
+          1,
+          1,
+          2
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                2
+              ]
+            ],
+            "trH": "36/7"
+          }
+        ],
+        "min_over_products_of_R": "36/7"
+      },
+      {
+        "T": [
+          2,
+          2,
+          6
+        ],
+        "R": [
+          1,
+          1,
+          3
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                3
+              ],
+              [
+                1,
+                1,
+                3
+              ]
+            ],
+            "trH": "64/11"
+          }
+        ],
+        "min_over_products_of_R": "64/11"
+      },
+      {
+        "T": [
+          4,
+          0,
+          4
+        ],
+        "R": [
+          2,
+          0,
+          2
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                4
+              ]
+            ],
+            "trH": "5"
+          }
+        ],
+        "min_over_products_of_R": "5"
+      },
+      {
+        "T": [
+          4,
+          4,
+          4
+        ],
+        "R": [
+          2,
+          2,
+          2
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "16/3"
+          }
+        ],
+        "min_over_products_of_R": "16/3"
+      },
+      {
+        "T": [
+          6,
+          0,
+          6
+        ],
+        "R": [
+          3,
+          0,
+          3
+        ],
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                5
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                9
+              ]
+            ],
+            "trH": "20/3"
+          }
+        ],
+        "min_over_products_of_R": "14/3"
+      },
+      {
+        "T": [
+          6,
+          6,
+          6
+        ],
+        "R": [
+          3,
+          3,
+          3
+        ],
+        "n_points": 1,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                7
+              ]
+            ],
+            "trH": "64/9"
+          }
+        ],
+        "min_over_products_of_R": "64/9"
+      },
+      {
+        "T": [
+          8,
+          8,
+          8
+        ],
+        "R": [
+          4,
+          4,
+          4
+        ],
+        "n_points": 2,
+        "points": [
+          {
+            "curves": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                0,
+                4
+              ]
+            ],
+            "trH": "14/3"
+          },
+          {
+            "curves": [
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "trH": "26/3"
+          }
+        ],
+        "min_over_products_of_R": "14/3"
+      }
+    ],
+    "verdict": "EVERY BKW-FRAME VALUE IS THE VALUE OF A PRODUCT; INTRINSIC MINIMUM COMPUTED; BOUND SATURATED ONLY FOR T = (1, 0, 1)"
+  },
+  "not_claimed": [
+    "anything about Narain points with Wilson lines: only the T^2 factor U + U is treated, i.e. frames in which the positive-plane lattice of the torus is the whole of T",
+    "that the heterotic dual of a K3 surface X is one of these points rather than another: the dictionary of BKW names one of them; which frame is physical is not decided here",
+    "that the intrinsic minimum is selected by anything: it is the minimum of a function over a finite set",
+    "any ordering of the two C6-selected candidates (ledger items 8, 9, 13)",
+    "any statement about flux vacua, stabilization or observables; F5b is not lifted (ledger items 4, 14)",
+    "the normalization of the orientifold-frame record"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK4_narain_points_of_a_lattice_controls.py",
+  "reviewed_by": "N"
+}
