@@ -32,6 +32,7 @@ COMMANDS=(
   "checkers/check_TW2_section_descent.py"
   "checkers/check_TW3_twist_data_degrees.py"
   "checkers/check_K3xT2_reading_S_level_sweep.py --n-max 8"
+  "checkers/check_KK1_k3xk3_flux_census.py"
   # papers (added 2026-10-08: the TODO regression block lists these, but this runner never read that block)
   "scripts/render_paper_tables.py --check"
   "scripts/check_paper_tier_language.py --selftest"
