@@ -2,7 +2,7 @@
   "certificate": "KK1_K3xK3_FLUX_CENSUS",
   "work_package": "WP-KK1 (opened by D33', 2026-11-29; a record, not a gate; never scored)",
   "checker": "checkers/check_KK1_k3xk3_flux_census.py",
-  "checker_sha256": "f8c88c68c4d62581c2f288d6e24aabb89ee16f0442b8a19a80a24e8f14a5bec1",
+  "checker_sha256": "e5e299b8a7439f2c15f85b2fa9b689305ac72724fc4bc6e597f449fa818a9ee5",
   "tier": "B for the enumeration (exact arithmetic, two methods, a derived completeness bound, two published tables reproduced); L for everything that gives the enumeration a meaning (the supersymmetry condition, the tadpole, T_X as the classifying datum of an attractive K3 surface)",
   "model": "M-theory on S1 x S2 (K3 x K3) of Aspinwall-Kallosh / Braun-Kimura-Watari, flux of type G1 only (G0 = 0), (1/2) G^2 <= chi/24 = 24 with n_M2 = 24 - (1/2) G^2 >= 0",
   "inputs": {
@@ -47,6 +47,8 @@
     ],
     "control_AK_table1_reproduced": true,
     "control_BKW_table2_reproduced": true,
+    "control_AK_orientifold_column_reproduced": true,
+    "n_rows_with_orientifold_reading": 21,
     "census": [
       {
         "flux": 24,
@@ -79,7 +81,12 @@
             3
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 24,
@@ -112,7 +119,16 @@
             6
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          [
+            3,
+            0,
+            3
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -145,7 +161,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 24,
@@ -178,7 +199,12 @@
             3
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 24,
@@ -211,7 +237,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -244,7 +279,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -277,7 +321,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 24,
@@ -310,7 +359,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            0,
+            3
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -343,7 +401,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -376,7 +443,16 @@
             8
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            4,
+            4,
+            4
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -409,7 +485,16 @@
             3
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          [
+            1,
+            0,
+            1
+          ],
+          null
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 24,
@@ -442,7 +527,12 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 24,
@@ -475,7 +565,20 @@
             4
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 23,
@@ -508,7 +611,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 23,
@@ -541,7 +649,12 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 22,
@@ -574,7 +687,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 21,
@@ -607,7 +729,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 12
+        "n_integer_matrices": 12,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 21,
@@ -640,7 +767,12 @@
             7
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 21,
@@ -673,7 +805,12 @@
             3
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 20,
@@ -706,7 +843,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 8
+        "n_integer_matrices": 8,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 20,
@@ -739,7 +881,12 @@
             5
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 20,
@@ -772,7 +919,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 20,
@@ -805,7 +957,12 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 19,
@@ -838,7 +995,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 18,
@@ -871,7 +1033,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 18,
@@ -904,7 +1075,16 @@
             6
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 18,
@@ -937,7 +1117,16 @@
             3
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          [
+            1,
+            1,
+            1
+          ],
+          null
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 16,
@@ -970,7 +1159,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 16,
@@ -1003,7 +1197,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 16,
@@ -1036,7 +1235,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 16,
@@ -1069,7 +1277,16 @@
             4
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 16,
@@ -1102,7 +1319,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 16,
@@ -1135,7 +1357,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 16,
@@ -1168,7 +1399,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 16,
@@ -1201,7 +1437,20 @@
             2
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 15,
@@ -1234,7 +1483,12 @@
             5
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 15,
@@ -1267,7 +1521,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 15,
@@ -1300,7 +1559,12 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 14,
@@ -1333,7 +1597,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 14,
@@ -1366,7 +1635,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 12,
@@ -1399,7 +1677,12 @@
             3
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 12,
@@ -1432,7 +1715,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 12,
@@ -1465,7 +1753,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 12,
@@ -1498,7 +1791,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 12,
@@ -1531,7 +1829,16 @@
             4
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 12,
@@ -1564,7 +1871,20 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 11,
@@ -1597,7 +1917,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 9,
@@ -1630,7 +1955,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 9,
@@ -1663,7 +1993,12 @@
             3
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 8,
@@ -1696,7 +2031,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 8,
@@ -1729,7 +2069,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 8,
@@ -1762,7 +2111,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 7,
@@ -1795,7 +2149,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 2
+        "n_integer_matrices": 2,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 6,
@@ -1828,7 +2187,16 @@
             2
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "orientifold_reading": true
       },
       {
         "flux": 4,
@@ -1861,7 +2229,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 4
+        "n_integer_matrices": 4,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       },
       {
         "flux": 3,
@@ -1894,7 +2267,12 @@
             1
           ]
         ],
-        "n_integer_matrices": 6
+        "n_integer_matrices": 6,
+        "kummer_half_forms": [
+          null,
+          null
+        ],
+        "orientifold_reading": false
       }
     ],
     "selected_candidates_slice": {
@@ -1905,6 +2283,7 @@
           1
         ],
         "D": 4,
+        "T_is_kummer": false,
         "rows": [
           {
             "flux": 24,
@@ -1915,7 +2294,9 @@
               3
             ],
             "partner_D": 36,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 24,
@@ -1926,7 +2307,13 @@
               6
             ],
             "partner_D": 144,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              3,
+              0,
+              3
+            ]
           },
           {
             "flux": 20,
@@ -1937,7 +2324,9 @@
               1
             ],
             "partner_D": 4,
-            "n_integer_matrices": 8
+            "n_integer_matrices": 8,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 20,
@@ -1948,7 +2337,9 @@
               5
             ],
             "partner_D": 100,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 16,
@@ -1959,7 +2350,9 @@
               1
             ],
             "partner_D": 4,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 16,
@@ -1970,7 +2363,9 @@
               4
             ],
             "partner_D": 16,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 16,
@@ -1981,7 +2376,13 @@
               2
             ],
             "partner_D": 16,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              0,
+              1
+            ]
           },
           {
             "flux": 16,
@@ -1992,7 +2393,13 @@
               4
             ],
             "partner_D": 64,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              2,
+              0,
+              2
+            ]
           },
           {
             "flux": 12,
@@ -2003,7 +2410,9 @@
               3
             ],
             "partner_D": 36,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 8,
@@ -2014,7 +2423,9 @@
               1
             ],
             "partner_D": 4,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 8,
@@ -2025,7 +2436,13 @@
               2
             ],
             "partner_D": 16,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              0,
+              1
+            ]
           },
           {
             "flux": 4,
@@ -2036,10 +2453,13 @@
               1
             ],
             "partner_D": 4,
-            "n_integer_matrices": 4
+            "n_integer_matrices": 4,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           }
         ],
         "n_rows": 12,
+        "n_rows_partner_kummer": 4,
         "distinct_partners": [
           [
             1,
@@ -2085,6 +2505,7 @@
           1
         ],
         "D": 3,
+        "T_is_kummer": false,
         "rows": [
           {
             "flux": 24,
@@ -2095,7 +2516,13 @@
               6
             ],
             "partner_D": 48,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              0,
+              3
+            ]
           },
           {
             "flux": 24,
@@ -2106,7 +2533,13 @@
               2
             ],
             "partner_D": 12,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              1,
+              1
+            ]
           },
           {
             "flux": 24,
@@ -2117,7 +2550,13 @@
               8
             ],
             "partner_D": 192,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              4,
+              4,
+              4
+            ]
           },
           {
             "flux": 21,
@@ -2128,7 +2567,9 @@
               1
             ],
             "partner_D": 3,
-            "n_integer_matrices": 12
+            "n_integer_matrices": 12,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 21,
@@ -2139,7 +2580,9 @@
               7
             ],
             "partner_D": 147,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 18,
@@ -2150,7 +2593,13 @@
               2
             ],
             "partner_D": 12,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              1,
+              1
+            ]
           },
           {
             "flux": 18,
@@ -2161,7 +2610,13 @@
               6
             ],
             "partner_D": 108,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              3,
+              3,
+              3
+            ]
           },
           {
             "flux": 15,
@@ -2172,7 +2627,9 @@
               5
             ],
             "partner_D": 75,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 12,
@@ -2183,7 +2640,9 @@
               3
             ],
             "partner_D": 12,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 12,
@@ -2194,7 +2653,9 @@
               1
             ],
             "partner_D": 3,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 12,
@@ -2205,7 +2666,13 @@
               4
             ],
             "partner_D": 48,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              2,
+              2,
+              2
+            ]
           },
           {
             "flux": 9,
@@ -2216,7 +2683,9 @@
               1
             ],
             "partner_D": 3,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 9,
@@ -2227,7 +2696,9 @@
               3
             ],
             "partner_D": 27,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           },
           {
             "flux": 6,
@@ -2238,7 +2709,13 @@
               2
             ],
             "partner_D": 12,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": true,
+            "abelian_surface_form": [
+              1,
+              1,
+              1
+            ]
           },
           {
             "flux": 3,
@@ -2249,10 +2726,13 @@
               1
             ],
             "partner_D": 3,
-            "n_integer_matrices": 6
+            "n_integer_matrices": 6,
+            "partner_is_kummer": false,
+            "abelian_surface_form": null
           }
         ],
         "n_rows": 15,
+        "n_rows_partner_kummer": 7,
         "distinct_partners": [
           [
             1,

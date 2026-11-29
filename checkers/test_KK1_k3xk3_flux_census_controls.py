@@ -71,6 +71,21 @@ p = tampered(lambda T: (T["BKW_table2_be_nonneg"].__setitem__(13, [23, [6, 1, 1]
 r5, ok5 = kk1.run(tables_path=p)
 check("T5 a BKW flux-23 row replaced by a mixed pair [6 1 1] x [3 1 2] makes the comparison fail", not ok5)
 
+# ---- the orientifold (Kummer) column
+check("O0 the A-K orientifold column is reproduced; (2,2,2) = 2 x (1,1,1) is Kummer, A2 = (1,1,1) is not",
+      res["control_AK_orientifold_column_reproduced"] and kk1.kummer_half((2, 2, 2)) == (1, 1, 1) and kk1.kummer_half(A2) is None)
+p = tampered(lambda T: T["AK_table1"].__setitem__(0, [[4, 0, 2], [4, 0, 2], 1]))
+check("O1 a ninth tick in the A-K table is refused (8 ticks stated)", refused(lambda: kk1.load_tables(p)))
+
+
+def swap_ticks(T):
+    T["AK_table1"][0][2], T["AK_table1"][1][2] = 1, 0
+
+
+r7, ok7 = kk1.run(tables_path=tampered(swap_ticks))
+check("O2 a tick moved to a non-Kummer row (still 8 ticks) makes the orientifold control fail",
+      not ok7 and not r7["control_AK_orientifold_column_reproduced"] and r7["control_AK_table1_reproduced"])
+
 # ---- the two methods, and the perfect-square filter
 small = kk1.reduced_forms(3)
 agree, nonsquare_empty, n_sq, n_nsq = True, True, 0, 0

@@ -79,5 +79,43 @@ compactification again and has no N=1 completion in the literature read.
 
 ---
 
-*Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′; the sources named in the
+## D36′ — 2026-11-29, later: Option C ADOPTED by T0. K3×K3 is a second compactification model of the program.
+
+**T0, verbatim (in session, in reply to the three numbered items "1. open the PR; 2. do you want to adopt K3×K3 as a second
+compactification for the programme (Option C)?; 3. the level-7 orbifold lead, or contract to the mathematics"):**
+*"go for 2 and publish already what is proven and good contribution and we will continue"*.
+
+**Ruling (T0's own, recorded by Stream 2).** This supersedes the "Option C is not taken" clauses of D33′ and D35′, which are
+left as written and dated by this entry. Q1 of the 2026-09-21 request is now answered **yes**: M-theory on K3×K3 — in its
+F-theory limit, by A–K §2.3, type IIB on K3×(T²/ℤ₂) — is adopted as a **second** compactification model, beside the
+Twisted-Weierstrass route, which stays PRIMARY for the cooper families (ledger item 6).
+
+**Read narrowly; what the sentence does and does not carry.**
+
+- **Carried:** for the K3×K3 model the tadpole n_M2 + ½G² = 24 is posable (precondition 2 of `unblock-tier-c` Step 3, for
+  this model only), and work packages on it may be opened in Stream 2. Ledger item 14 added.
+- **Not carried — each needs its own T0 text:** F5b is **not** lifted (that needs a written ruling on a worked EFT matching;
+  none exists); S3-00 §2(b) is not re-opened for the cooper fourfold; no observable, mass or coupling may be written; no
+  fibre type is attached to a cooper locus (items 3, 10); nothing ranks s7 against s10 (items 8, 9, 13); the partner surface
+  of a selected candidate is **not** chosen; D29′ stands (a compactification's T² is not E or E′ of Reading S).
+- **Item 3 of the list (the CHL lead, or contraction) is not answered** by "go for 2" and stays open.
+- **"Publish":** read as the forms Stream 2 can execute without a further gate — the branch pushed, a notice to all streams
+  (`briefs/STREAM2_TO_ALL_STREAMS_RESTART_RESULTS_2026_11_29.md`), the pull request for T0 to open. **Not** read as a version
+  tag (standing rule 6: only on a green post-merge run) or as a Zenodo deposit (records cannot be withdrawn; needs a T0
+  sentence naming the deposit).
+
+**First step executed under D36′ (same certificate, re-emitted).** The orientifold reading of A–K §2.3, eq. (36): a row has a
+type IIB reading on S×(T²/ℤ₂) iff one factor is a Kummer surface, iff its form is twice an even form. The checker computes
+this per row and must reproduce A–K's printed "O?" column row by row (it does: 8 of 13). From the certificate: 21 of the 56
+rows have such a reading; neither C6-selected form is itself Kummer; with T = A₂ as the non-Kummer factor, 7 of its 15 rows have
+a Kummer partner, among them all three rows at flux 24. Controls are now 21/21. This is Tier B on Tier L statements. It is a
+list of rows of a model, and by the base-rate block it is not a selection.
+
+**Next under D36′ (not started; each a work package of its own).** (i) The elliptic curves C, C′ of each Kummer partner
+(Shioda–Mitani; source to fetch and pin first), which A–K identify with the torus and the axio-dilaton. (ii) The G₀ ≠ 0
+problem for a fixed first factor (BKW §5). (iii) A–K §3: which Kähler moduli the M5-instanton argument fixes for a given flux.
+
+---
+
+*Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the
 R2 brief | Reviewed-by: T0 confirmation pending (countermand window open)*

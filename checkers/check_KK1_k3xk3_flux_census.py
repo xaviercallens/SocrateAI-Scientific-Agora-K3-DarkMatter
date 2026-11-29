@@ -262,7 +262,22 @@ def load_tables(path=REFS):
             raise Refuse(f"BKW table: flux {flux} is recorded as an empty row but has entries")
     if sorted(k for f, k in bkw if f == CHI_OVER_24) != sorted(ak_keys):
         raise Refuse("the flux-24 block of BKW Table 2 is not A-K Table 1")
-    return {"AK": sorted(ak_keys), "BKW": bkw, "sha256": hashlib.sha256(Path(path).read_bytes()).hexdigest()}
+    ak_ticks = {pair_key((m1[0] // 2, m1[1], m1[2] // 2), (m2[0] // 2, m2[1], m2[2] // 2)): bool(o) for m1, m2, o in ak}
+    return {"AK": sorted(ak_keys), "AK_ticks": ak_ticks, "BKW": bkw, "sha256": hashlib.sha256(Path(path).read_bytes()).hexdigest()}
+
+
+def kummer_half(q):
+    """A-K eq. (36): an attractive K3 surface with form Q is a Kummer surface iff Q = 2R for an even form R, i.e. iff a, b, c
+    are all even; returns R (reduced) or None. The property is a class invariant (gcd of the coefficients)."""
+    a, b, c = reduce_form(q)
+    if a % 2 or b % 2 or c % 2:
+        return None
+    return (a // 2, b // 2, c // 2)
+
+
+def orientifold_reading(k):
+    """A-K section 2.3: the row has a type IIB reading on S x (T^2/Z_2) iff one factor is a Kummer surface."""
+    return [list(kummer_half(q)) if kummer_half(q) else None for q in k]
 
 
 def bkw_notation(q):
@@ -281,8 +296,11 @@ def run(emit=False, tables_path=REFS, g2max=G2_MAX, cmax=None):
     for f, _k in keys:
         per_flux[f] = per_flux.get(f, 0) + 1
     rows = [{"flux": f, "n_M2": CHI_OVER_24 - f, "forms": [list(k[0]), list(k[1])], "D": [det(k[0]), det(k[1])],
-             "bkw_notation": [bkw_notation(k[0]), bkw_notation(k[1])], "n_integer_matrices": cen[(f, k)]}
+             "bkw_notation": [bkw_notation(k[0]), bkw_notation(k[1])], "n_integer_matrices": cen[(f, k)],
+             "kummer_half_forms": orientifold_reading(k), "orientifold_reading": any(orientifold_reading(k))}
             for f, k in sorted(keys, key=lambda t: (-t[0], t[1]))]
+    # control: the A-K 'O?' column (8 ticks of 13) must be reproduced row by row from the Kummer criterion
+    ticks_ok = ak_ok and all(any(orientifold_reading(k)) == tabs["AK_ticks"][k] for f, k in keys if f == CHI_OVER_24)
 
     sel = json.loads(SELECTED.read_text())["selected"]
     selected = {}
@@ -294,9 +312,12 @@ def run(emit=False, tables_path=REFS, g2max=G2_MAX, cmax=None):
         for f, k in sorted(keys, key=lambda t: (-t[0], t[1])):
             if T in k:
                 other = k[1] if k[0] == T else k[0]
+                kh = kummer_half(other)
                 sl.append({"flux": f, "n_M2": CHI_OVER_24 - f, "partner": list(other), "partner_D": det(other),
-                           "n_integer_matrices": cen[(f, k)]})
-        selected[name] = {"T": list(T), "D": det(T), "rows": sl, "n_rows": len(sl),
+                           "n_integer_matrices": cen[(f, k)],
+                           "partner_is_kummer": kh is not None, "abelian_surface_form": list(kh) if kh else None})
+        selected[name] = {"T": list(T), "D": det(T), "T_is_kummer": kummer_half(T) is not None, "rows": sl, "n_rows": len(sl),
+                          "n_rows_partner_kummer": sum(r["partner_is_kummer"] for r in sl),
                           "distinct_partners": sorted({tuple(r["partner"]) for r in sl})}
 
     small = [q for q in reduced_forms(BASE_RATE_DMAX) if det(q) <= BASE_RATE_DMAX]
@@ -311,8 +332,10 @@ def run(emit=False, tables_path=REFS, g2max=G2_MAX, cmax=None):
            "n_flux_pair_rows": len(keys), "rows_per_flux": {str(f): per_flux[f] for f in sorted(per_flux, reverse=True)},
            "flux_values_with_no_row": [f for f in range(1, CHI_OVER_24 + 1) if f not in per_flux],
            "control_AK_table1_reproduced": ak_ok, "control_BKW_table2_reproduced": bkw_ok,
+           "control_AK_orientifold_column_reproduced": ticks_ok,
+           "n_rows_with_orientifold_reading": sum(r["orientifold_reading"] for r in rows),
            "census": rows, "selected_candidates_slice": selected, "base_rate": base}
-    ok = ak_ok and bkw_ok
+    ok = ak_ok and bkw_ok and ticks_ok
     res["verdict"] = "CENSUS_COMPLETE_FOR_G0_EQ_0; BOTH PUBLISHED TABLES REPRODUCED" if ok else "FAIL"
     if emit and ok:
         cert = {
@@ -354,8 +377,14 @@ def main(argv=None):
     print("rows (flux, pair):", res["n_flux_pair_rows"], "| per flux:", res["rows_per_flux"])
     print("flux values with no row:", res["flux_values_with_no_row"])
     print("A-K Table 1 reproduced:", res["control_AK_table1_reproduced"], "| BKW Table 2 reproduced:", res["control_BKW_table2_reproduced"])
+    print("A-K orientifold column reproduced:", res["control_AK_orientifold_column_reproduced"],
+          "| rows with an orientifold reading:", res["n_rows_with_orientifold_reading"])
     for name, d in res["selected_candidates_slice"].items():
-        print(f"  {name}: T = {d['T']} (D = {d['D']}): {d['n_rows']} rows, partners {d['distinct_partners']}")
+        print(f"  {name}: T = {d['T']} (D = {d['D']}, Kummer: {d['T_is_kummer']}): {d['n_rows']} rows, "
+              f"{d['n_rows_partner_kummer']} with a Kummer partner; partners {d['distinct_partners']}")
+        for r in d["rows"]:
+            if r["partner_is_kummer"]:
+                print(f"      flux {r['flux']}: partner {r['partner']} = 2 x {r['abelian_surface_form']}")
     b = res["base_rate"]
     print(f"base rate: {b['n_occurring']} of {b['n_classes']} classes with D <= {BASE_RATE_DMAX} occur; not occurring: {b['not_occurring']}")
     print("verdict:", res["verdict"])

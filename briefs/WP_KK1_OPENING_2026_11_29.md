@@ -53,9 +53,30 @@ G is an integer 2×2 matrix N in the basis (p₁, q₁)⊗(p₂, q₂) of T₁�
 
   The two columns are two separate records. They are not compared (ledger items 8, 9).
 
+## 3a. The orientifold reading (added under D36′, same day)
+
+A–K §2.3, eq. (36): the F-theory limit of a row is a type IIB orientifold on S×(T²/ℤ₂) iff one factor is a Kummer surface,
+iff its form is twice an even form R (the form of the abelian surface). Computed per row; the control is A–K's printed "O?"
+column, reproduced row by row (8 of 13 at flux 24). From the certificate: **21 of 56** rows have the reading. Neither selected
+form is itself Kummer. With T = A₂ as the other factor, 7 of 15 rows have a Kummer partner:
+
+| flux | n_M2 | Kummer partner | R (abelian surface) |
+|---|---|---|---|
+| 24 | 0 | (2,0,6) | (1,0,3) |
+| 24 | 0 | (2,2,2) | (1,1,1) |
+| 24 | 0 | (8,8,8) | (4,4,4) |
+| 18 | 6 | (2,2,2) | (1,1,1) |
+| 18 | 6 | (6,6,6) | (3,3,3) |
+| 12 | 12 | (4,4,4) | (2,2,2) |
+| 6 | 18 | (2,2,2) | (1,1,1) |
+
+For T = ⟨2⟩⊕⟨2⟩ the certificate lists 4 of 12. The two records are not compared. The elliptic curves C, C′ with A = C×C′
+(the torus and the axio-dilaton in A–K's reading) are **not** computed: that needs the Shioda–Mitani source, not yet fetched.
+
 ## 4. What this does not do
 
-- It does not make K3×K3 the program's compactification, pose a tadpole for the cooper families, or lift F5b.
+- It does not pose a tadpole for the cooper families or lift F5b. (Since D36′, K3×K3 is a second model of the program, read
+  narrowly: ledger item 14.)
 - It selects nothing. A row needs a partner surface, and nothing in the program specifies one.
 - It says nothing for G₀ ≠ 0, where BKW §5 show that the list changes and that an infinite series with a flat direction exists.
 - It does not show that the family member at a selected point is a smooth surface of the kind A–K assume.
@@ -68,13 +89,14 @@ G is an integer 2×2 matrix N in the basis (p₁, q₁)⊗(p₂, q₂) of T₁�
    elliptic with a section. `TODO.md` records for the AM-8 surface "an A₂ root fibre and no section". The second statement is
    about one fibration (the M₇ model's, in Néron–Severi language); the first asserts that some fibration with a section exists.
    Both can hold. No source read today says which fibration A–K's F-theory limit would use for this surface.
-2. **The only reading under which this census could bear on F5b is Option C** of the 2026-09-21 request (D33′: not taken).
-   Under it, the next computations would be the G₀ ≠ 0 problem for a fixed first factor and the Kähler-moduli count of A–K §3.
+2. **Option C of the 2026-09-21 request was adopted by T0 later the same day (D36′).** It does not lift F5b. Under it, the
+   next computations are the curves C, C′ of the Kummer partners, the G₀ ≠ 0 problem for a fixed first factor and the Kähler-moduli count of A–K §3.
    Both are larger than this work package and change the compactification.
 
-## 6. Controls (18, all behave as required)
+## 6. Controls (21, all behave as required)
 
-Positive anchors (5); tampered tables refused or failing the comparison (5); method A over the full 4-dimensional box equals
+Positive anchors (5); tampered tables refused or failing the comparison (5); the orientifold column (3: reproduced; a ninth
+tick refused; a tick moved to a non-Kummer row fails); method A over the full 4-dimensional box equals
 method B on all 28 square-determinant pairs with c ≤ 3, and finds no flux on the 125 non-square pairs there (so the
 perfect-square filter of A–K Theorem 3 loses nothing where it was tested); a perturbed flux fails the type condition; the
 conjugate-orientation pair is a different problem; the larger box adds nothing; the smaller box and the smaller budget lose rows.
