@@ -151,6 +151,43 @@ def transcendental_form(q1, q2, n):
     return kk1.reduce_form((g11 // 2, g12, g22 // 2))
 
 
+def hom_degree_form(q1, q2, n, box=40):
+    """SECOND METHOD (no periods of a 2-form): the degree form on Hom(E_1, E_2) = {x in K : x <1, tau_1> inside <1, tau_2>},
+    deg x = N(x) covol(L_1) / covol(L_2). Observed (and asserted by the controls on every pair of their windows):
+    T(E_1 x E_2) = (Hom(conj E_1, E_2), deg) up to orientation -- a product of ideal classes, not a quotient."""
+    t1, t2 = tau(q1, n), tau(q2, n)
+    sols = []
+    for m in range(-box, box + 1):
+        for k in range(-box, box + 1):
+            if m == 0 and k == 0:
+                continue
+            x = (Fr(m) + k * t2[0], k * t2[1])
+            if in_lattice(mul(x, t1, n), t2):
+                sols.append((m * m + k * k, m, k, x))
+    if not sols:
+        raise Refuse(f"no homomorphism found in the box for {q1} -> {q2}")
+    sols.sort(key=lambda s: s[:3])
+    v1 = sols[0]
+    best = None
+    for s in sols[1:]:
+        d = abs(v1[1] * s[2] - v1[2] * s[1])
+        if d and (best is None or d < best[0]):
+            best = (d, s)
+    if best is None:
+        raise Refuse("Hom has rank < 2 in the box")
+    v2 = best[1]
+    ratio = t1[1] / t2[1]
+
+    def deg(x):
+        return (x[0] ** 2 + n * x[1] ** 2) * ratio
+
+    a, c = deg(v1[3]), deg(v2[3])
+    b = deg((v1[3][0] + v2[3][0], v1[3][1] + v2[3][1])) - a - c
+    if a.denominator != 1 or b.denominator != 1 or c.denominator != 1:
+        raise Refuse(f"non-integral degree form on Hom({q1}, {q2})")
+    return kk1.reduce_form((int(a), int(b), int(c)))
+
+
 def same_up_to_orientation(a, b):
     a, b = kk1.reduce_form(a), kk1.reduce_form(b)
     return a == b or kk1.conj(a) == b
@@ -196,13 +233,15 @@ def find_isomorphism(pair1, pair2, n, dens=(1, 2, 3, 4, 6), R=3):
     for den in dens:
         vals = [(Fr(x, den), Fr(y, den)) for x in range(-R * den, R * den + 1) for y in range(-R * den, R * den + 1)
                 if abs(Fr(x, den)) <= R and abs(Fr(y, den)) <= R]
-        col1 = [(a, c) for a in vals for c in vals
-                if all(in_lattice(mul(a, g, n), tc) and in_lattice(mul(c, g, n), td) for g in (one, ta))]
-        col2 = [(b, d) for b in vals for d in vals
-                if all(in_lattice(mul(b, g, n), tc) and in_lattice(mul(d, g, n), td) for g in (one, tb))]
-        for a, c in col1:
-            for b, d in col2:
-                ad, bc = mul(a, d, n), mul(b, c, n)
+        # the four entries are constrained independently: x maps <1, t_src> into <1, t_dst>
+        def hom(t_src, t_dst):
+            return [x for x in vals if in_lattice(x, t_dst) and in_lattice(mul(x, t_src, n), t_dst)]
+
+        As, Cs, Bs, Ds = hom(ta, tc), hom(ta, td), hom(tb, tc), hom(tb, td)
+        ads = [(a, d, mul(a, d, n)) for a in As for d in Ds]
+        bcs = [(b, c, mul(b, c, n)) for b in Bs for c in Cs]
+        for a, d, ad in ads:
+            for b, c, bc in bcs:
                 dt = (ad[0] - bc[0], ad[1] - bc[1])
                 if dt[0] ** 2 + n * dt[1] ** 2 == target:
                     return [[f"{z[0]} + {z[1]} sqrt(-{n})" for z in row] for row in ((a, b), (c, d))]

@@ -1,5 +1,13 @@
 # WP-KK2 — the elliptic curves behind the Kummer factors of the K3×K3 census (2026-11-29)
 
+> **Update, same day, after the literature review (`LITERATURE_REVIEW_K3xK3_PRODUCTS_AND_KAEHLER_SIDE_2026_11_29.md`, Part A).**
+> (1) The discrepancy recorded in §3 is **settled by a published count**: Laface, arXiv:1508.02057, Theorems 6.1 and 6.2, give
+> exactly two unordered decompositions for (6 0; 0 6) and for (8 4; 4 8), and four for (12 6; 6 12) before conjugates are
+> identified (three after, as here). (2) The identity det T = lcm(f₁, f₂)²·|d_K|, asserted in §2, is Laface's Prop. 4.3 (proof
+> printed as an outline). (3) A second, unrelated method was added to the controls: T(E₁×E₂) equals the degree form on
+> Hom(Ē₁, E₂) on all 270 pairs tested. Controls are now 20. (4) The isomorphism matrix quoted in §3 is one valid choice; the
+> certificate's search may return another, and control I4 verifies a fixed hand-checkable one.
+
 Status: opened under D36′ (item (i) of its "next" list; `T0_DECISIONS_2026_11_29_STREAM2_DELEGATED.md`, D37′). **A record,
 not a gate; never scored.** Tier B for the computation, Tier L for the model statement that gives it a meaning.
 Checker `checkers/check_KK2_kummer_product_decompositions.py`, certificate

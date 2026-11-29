@@ -2,7 +2,7 @@
   "certificate": "KK2_KUMMER_PRODUCT_DECOMPOSITIONS",
   "work_package": "WP-KK2 (under D36', 2026-11-29; a record, not a gate; never scored)",
   "checker": "checkers/check_KK2_kummer_product_decompositions.py",
-  "checker_sha256": "10b070a2172d89d769461aabca6bc6e4e7fcc5847ef54f8a5b2950461a50815c",
+  "checker_sha256": "ec014bc3802e76b298de9a46ae3e095e7ccb2dc38fd320635fb3dad528e06d2e",
   "tier": "B for the lattice computation and the search inside the stated window (complete if det T = lcm(f1, f2)^2 |d_K| holds in general; that identity is asserted on every pair examined and is not proved here); L for the model statement that gives the pairs a meaning (A-K section 2.3)",
   "inputs": {
     "sha256": {
@@ -717,8 +717,8 @@
               "-5/2 + 3/2 sqrt(-3)"
             ],
             [
-              "-1/4 + 9/4 sqrt(-3)",
-              "3 + 0 sqrt(-3)"
+              "1/4 + -9/4 sqrt(-3)",
+              "-3 + 0 sqrt(-3)"
             ]
           ]
         }

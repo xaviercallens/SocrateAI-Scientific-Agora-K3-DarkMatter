@@ -125,6 +125,26 @@ Table 1 factor in two ways with non-isomorphic second curves, each certified by 
 that no such ambiguity occurs. No decision is taken on it; no theorem of the paper is affected; nothing else here depended on it.
 CI: the Agora CI Gate run 46251565926 on PR #102 (commit `f854ece`, before WP-KK2) reported Gates A–D green.
 
+## D38′ — 2026-11-29, later: literature review, and WP-KK3 (T0: "continue la partie mathématique avec de la littérature review")
+
+**Literature review** (`briefs/LITERATURE_REVIEW_K3xK3_PRODUCTS_AND_KAEHLER_SIDE_2026_11_29.md`; sources pinned in
+`docs/literature/MANIFEST.md`). (A) The WP-KK2 discrepancy with A–K's remark is settled by Laface's published counts, and
+WP-KK2's asserted determinant identity is a published proposition. (B) No source read fixes a torus Kähler modulus by flux; via
+the fluxless heterotic dictionary the flux-fixed complex structure of the elliptic K3 becomes a heterotic torus Kähler modulus.
+
+**WP-KK3** (`briefs/WP_KK3_HETEROTIC_NARAIN_DUAL_SCALE_2026_11_29.md`, certificate `KK3_HETEROTIC_NARAIN_DUAL_SCALE.json`, 14
+controls). The program's Tier A inequality, with B-field, evaluated at the Narain point that BKW eq. (95) attaches to each
+attractive K3 surface of the census. It holds everywhere and is saturated on exactly one class, T_X = ⟨2⟩⊕⟨2⟩.
+
+**Decisions taken with it, conservative readings, each reversible by one T0 sentence.**
+1. The evaluation is admitted as a **record**. It revisits a computation that the 2026-10-10 scoping brief declined; two of that
+   brief's four reasons are removed by the published dictionary (no modulus is typed in; the orbit minimum is computed) and two
+   are kept (D29′; no cross-family comparison). The WP-KK3 brief sets them side by side.
+2. **The two C6-selected candidates' values are recorded and not compared.** That the saturating class is the form selected in
+   the cooper_s10 family is a fact of the certificate; it is not a ranking, it does not touch ledger items 8, 9, 13, and no
+   document may present it as a preference for one family. A T0 sentence is needed to say anything more.
+3. No ledger edit. The physical reading of every number in WP-KK3 is Tier C: fluxless dictionary, one duality frame.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the

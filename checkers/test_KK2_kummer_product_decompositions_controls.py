@@ -71,6 +71,23 @@ dt = (ad[0] - bc[0], ad[1] - bc[1])
 check("I4 the matrix [[-1-i, -1], [-(3+3i)/2, -1]] maps the lattice of E_i x E_3i into that of E_i x E_(-1+3i)/2 with N(det) = 1/2 "
       "= ratio of covolumes (index 1)", img_ok and dt[0] ** 2 + dt[1] ** 2 == Fr(1, 2))
 
+# ---- second method: the degree form on Hom(conj E1, E2)
+tot = agree = plain_differs = 0
+for n, W in ((1, 144), (3, 147), (2, 72), (7, 112), (11, 99), (5, 80), (23, 92)):
+    forms = kk2.curve_forms(n, W)
+    for k, q1 in enumerate(forms):
+        for q2 in forms[k:]:
+            T = kk2.transcendental_form(q1, q2, n)
+            tot += 1
+            agree += kk2.same_up_to_orientation(T, kk2.hom_degree_form(kk1.conj(q1), q2, n))
+            plain_differs += not kk2.same_up_to_orientation(T, kk2.hom_degree_form(q1, q2, n))
+check(f"H1 T(E1 x E2) equals the degree form on Hom(conj E1, E2) on all {tot} pairs of seven fields (two unrelated computations)",
+      agree == tot and tot > 200)
+check(f"H2 the control can fail: without the conjugation, Hom(E1, E2) gives a different class on {plain_differs} of those pairs",
+      plain_differs > 0)
+check("H3 a concrete instance of H2: T(E x E) for E = [4, -2, 7] (disc -108) is not the principal form, while End(E) is",
+      kk2.transcendental_form((4, -2, 7), (4, -2, 7), 3) != (1, 0, 27) and kk2.hom_degree_form((4, -2, 7), (4, -2, 7), 3) == (1, 0, 27))
+
 # ---- the discriminant window
 for R in ((3, 0, 3), (2, 2, 2), (6, 6, 6)):
     d1, _ = kk2.decompositions(R, 1)
