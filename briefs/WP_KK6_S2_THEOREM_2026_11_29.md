@@ -135,11 +135,23 @@ The provers' own checks, with their own Dirichlet-composition code: PRIM for D �
 
 ## 7. Counterexample hunt
 
-A third agent searched for a counterexample with its own fast class-group enumerator, independent of the provers and of this
-checker. **Interim, at the time of this commit (the agent is still running):** its enumerator reproduces `all_points` exactly
-for det ≤ 300 and det ≤ 1200; a second engine of its own agrees with the first on 60 875 lattices; no counterexample has been
-reported; a scan up to det 300 000 is in progress. The proof does not depend on this search. The final coverage is added in an
-addendum when the agent reports.
+A third agent searched for a counterexample with its own fast class-group enumerators, independent of the provers and of this
+checker. The proof does not depend on this search; it is a consistency record. Everything in this section is **the agent's
+report**, not re-run by the orchestrator, except the family identity, which this checker verifies up to D = 5999.
+
+- **Result:** no counterexample, and no tie, across 76 164 919 lattices.
+- **Coverage (exhaustive inside each range):** every lattice with det T ≤ 300 000 (primitive and not); every primitive lattice
+  with det T ≤ 1 000 000. Non-primitive lattices with a large primitive part and m ≤ 12 beyond that range, and a dedicated
+  targeted search, were **not** run (the orchestrator stopped the hunt once the proof was in hand).
+- **Cross-validation:** its enumerator reproduces `all_points(300)` (619 lattices, 2 169 points) and `all_points(1200)`
+  (4 492 lattices, 32 259 points) with no mismatch; its two engines agree on 60 875 lattices.
+- **The margin closes, as the proof says it must.** The largest ratio seen is 3906375001/3906515626 ≈ 0.999964 at det 999 999,
+  on the sharpness family of §3. With δ = (1 − ratio)·det T, δ increases to 36 along that family, and no lattice outside it has
+  δ < 36 above det 100 000. A second family (D ≡ 7 mod 16, T = (4, 3, (D+9)/16)) has δ → 44. Non-primitive families also tend
+  to ratio 1, more slowly (δ → 92, 96); two of their closed forms are the agent's hand derivations.
+- **A geometric restatement** (immediate from S/√D = cosh dist(τ, i) for reduced τ): tr H = 4·cosh d(i, τ₁)·cosh d(i, τ₂), so
+  the theorem says the pair containing the highest CM point — the principal class of the largest conductor — maximizes the
+  product of the hyperbolic cosines of the distances to i.
 
 ## 8. What this does and does not establish
 
