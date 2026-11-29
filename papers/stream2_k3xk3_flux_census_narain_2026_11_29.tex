@@ -1,0 +1,236 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+\hypersetup{colorlinks=true, linkcolor=blue, citecolor=red, urlcolor=cyan,
+  pdftitle={Flux vacua on K3xK3, products of CM elliptic curves, and the dual-scale bound at the heterotic Narain point: exact computations with controls},
+  pdfauthor={Xavier Callens and the SocrateAI Scientific Agora Collaboration}}
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\tierA}{\colorbox{green!12}{\textsf{\scriptsize Tier A --- kernel-checked, cited}}}
+\newcommand{\tierB}{\colorbox{yellow!20}{\textsf{\scriptsize Tier B --- computed exactly, with controls}}}
+\newcommand{\tierL}{\colorbox{blue!10}{\textsf{\scriptsize Tier L --- literature}}}
+\newcommand{\tierC}{\colorbox{orange!15}{\textsf{\scriptsize Tier C --- physical reading, not claimed}}}
+\newcommand{\trH}{\operatorname{tr}\mathcal{H}}
+\newtcolorbox{scopebox}{colback=gray!5, colframe=gray!45, boxrule=0.4pt, arc=1pt, left=6pt, right=6pt, top=3pt, bottom=3pt,
+  fonttitle=\bfseries\small, title={Scope}}
+\newtcolorbox{headlinebox}{colback=red!4, colframe=red!45!black, boxrule=0.5pt, arc=1pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+  fonttitle=\bfseries\small, title={Results}}
+
+\input{tables/kk_facts}
+
+\title{\Large \textbf{Flux vacua on $K3\times K3$, products of CM elliptic curves,}\\[0.2em]
+\textbf{and the dual-scale bound at the heterotic Narain point:}\\[0.2em]
+\textbf{exact computations with controls}}
+\author{\textbf{Xavier Callens} \and \textbf{SocrateAI Scientific Agora Collaboration} \\[0.3em]
+\textit{Stream 2 --- Selection \& Geometry}}
+\date{2026-11-29 \quad (preprint; not reviewed)}
+
+\begin{document}
+\maketitle
+
+\begin{scopebox}
+This report is exact mathematics on top of statements quoted from the literature. Each result carries the tier of its evidence.
+The model is M-theory on $K3\times K3$ with four-form flux, whose F-theory limit is type IIB on $K3\times(T^2/\mathbb{Z}_2)$. Nothing
+here is a prediction, a selection of a vacuum, or a moduli-stabilization result; every physical reading is \tierC.
+\end{scopebox}
+
+\begin{abstract}
+We report three exact computations, each shipped with a checker, negative controls and a certificate. (i) An independent
+enumeration, by two methods and with a derived completeness bound, of the integral fluxes $\mathrm{Re}(\gamma\,\Omega_1\wedge\bar\Omega_2)$
+on pairs of attractive $K3$ surfaces with $\tfrac12G^2\le\KKtadpole$. It reproduces the published list of Aspinwall and Kallosh
+(\KKrowsFull{} pairs) and that of Braun, Kimura and Watari (\KKrows{} flux/pair rows), and the orientifold column of the former.
+(ii) For each Kummer surface in that list, all pairs of elliptic curves with complex multiplication whose product has the required
+transcendental lattice, each multiple factorization certified by an explicit isomorphism. Two surfaces of the Aspinwall--Kallosh
+table factor in two ways with non-isomorphic second curves, where the source remarks that no ambiguity occurs; the published counts
+of Laface agree with ours. (iii) The value of the $O(2,2)$ generalized-metric trace $\trH$ at the Narain point that the
+F-theory/heterotic dictionary of Braun, Kimura and Watari attaches to each attractive $K3$ surface $X$. We find
+$\trH=d(\tau)\,d(\rho)$ with $d(z)=(1+|z|^2)/\mathrm{Im}\,z$, its minimum over duality frames in closed form, and that the bound
+$\trH\ge\KKbound$ is saturated on exactly one class, $T_X=\langle2\rangle\oplus\langle2\rangle$. We also record what does not
+follow: by a measured base rate, occurrence in the flux list selects nothing, and the dictionary used in (iii) is the fluxless one
+in a single duality frame.
+\end{abstract}
+
+\section{Setting and literature input \tierL}\label{sec:setting}
+
+Let $S_1,S_2$ be $K3$ surfaces. For M-theory on $S_1\times S_2$, Aspinwall and Kallosh~\cite{AK} state the tadpole condition
+$n_{M2}+\tfrac12G^2=\KKtadpole$ and consider supersymmetric fluxes $G=G_0+G_1$ with $G_1=\mathrm{Re}(\gamma\,\Omega_1\wedge\bar\Omega_2)$.
+They prove that $G_1\neq0$ forces both surfaces to be attractive (Picard number $20$), so that each is classified by a positive
+definite even binary form, the Gram matrix $\bigl(\begin{smallmatrix}2a&b\\b&2c\end{smallmatrix}\bigr)$ of its transcendental
+lattice $T$; we write the form as $(a,b,c)$, with $Q=4ac-b^2$. For $G_0=0$ and $n_{M2}=0$ they list $13$ pairs (their Table~1).
+Braun, Kimura and Watari~\cite{BKW} extend the list to $\tfrac12G_1^2\le\KKtadpole$ (their Table~2, 66 entries). In the F-theory
+limit the model is a type IIB orientifold on $S_1\times(C/\mathbb{Z}_2)$ exactly when $S_2$ is a Kummer surface $\mathrm{Km}(C\times C')$,
+which happens iff its form is twice an even form $R$~\cite[\S2.3]{AK}; the axio-dilaton is then the modulus of $C'$.
+
+None of these statements is re-proved here. What is computed is described next.
+
+\section{An exact census of the $G_1$ fluxes \tierB}\label{sec:census}
+
+Write $G=\sum N_{ij}\,e_i\otimes f_j$ in bases $(p_j,q_j)$ of $T_j$, with $N$ an integer $2\times2$ matrix and $\Omega_j=p_j+\tau_jq_j$.
+
+\emph{Method A.} $G$ has no $(2,0)\otimes(2,0)$ component iff $\langle G,\Omega_1\otimes\Omega_2\rangle=0$, evaluated exactly in
+$\mathbb{Q}(\sqrt{Q_1},\sqrt{Q_2})$. \emph{Method B.} From $G=\mathrm{Re}(\gamma\,\Omega_1\otimes\bar\Omega_2)$, $\gamma$ is recovered
+from $(N_{11},N_{21})$ and the other entries follow. The two methods agree on every flux found, and
+$G^2=\operatorname{tr}(N^{\mathsf T}Q_1NQ_2)=\tfrac12|\gamma|^2(Q_1/c_1)(Q_2/c_2)$ holds on every flux found.
+
+\emph{Completeness.} For reduced forms ($|b|\le a\le c$) one has $Q\ge3ac$, and each non-zero entry of $N$ bounds $G^2$ from below:
+$N_{11}\ne0\Rightarrow G^2\ge\tfrac92N_{11}^2a_1a_2$, and similarly with $c_1a_2$, $a_1c_2$, $c_1c_2$ for $N_{21},N_{12},N_{22}$. A
+non-zero flux cannot have $N_{21}=N_{22}=0$, nor $N_{12}=N_{22}=0$. Hence for $G^2\le 2\cdot\KKtadpole$ the search is complete with
+$c\le\KKcmax$ and $|N_{ij}|\le\KKentryBound$. This is the argument of \cite[eqs.~(26)--(31)]{AK}, made explicit; the inequalities are
+asserted on every flux, and a control repeats the search in a strictly larger box.
+
+\begin{headlinebox}
+The census has \KKrows{} (flux, pair) rows, \KKrowsFull{} of them at flux $\KKtadpole$; no row exists at flux \KKemptyFlux. It
+equals the Aspinwall--Kallosh table and, after the identifications of \cite[\S2.1]{BKW}, the Braun--Kimura--Watari table.
+\KKorientifold{} rows have an orientifold reading, and the published orientifold column is reproduced row by row.
+\end{headlinebox}
+
+\paragraph{Base rate.} Of the \KKbaseAll{} proper classes with $Q\le24$, \KKbaseOcc{} occur as a factor of at least one row.
+\emph{Occurrence in the flux list therefore carries no information about a class of small discriminant.} A row moreover needs a
+partner surface. Table~\ref{tab:selected} records, as two separate records that are not compared, the rows containing the two forms
+$(1,1,1)$ and $(1,0,1)$ that a companion selection study attaches to two families of $K3$ surfaces
+(\KKsSevenRows{} and \KKsTenRows{} rows, of which \KKsSevenKummer{} and \KKsTenKummer{} have a Kummer partner).
+
+\begin{table}[ht]\centering\footnotesize
+\input{tables/kk_selected}
+\caption{Census rows containing $T=(1,1,1)$ or $T=(1,0,1)$; $n_{M2}=\KKtadpole-\text{flux}$. For a Kummer partner, the pairs of
+moduli of the curves $C,C'$ of Section~\ref{sec:products}. Generated from the certificates.}\label{tab:selected}
+\end{table}
+
+\section{Which products $C\times C'$ give a Kummer factor \tierB}\label{sec:products}
+
+For two elliptic curves $\mathbb{C}/\langle1,\tau_1\rangle$, $\mathbb{C}/\langle1,\tau_2\rangle$ with complex multiplication by
+orders of conductors $f_1,f_2$ in the same field $K$, the periods of $dz_1\wedge dz_2$ on $\Lambda^2\mathbb{Z}^4$ are
+$1,\tau_2,\tau_1,\tau_1\tau_2$. The saturated rank-$2$ lattice they span, with the wedge pairing, is $T(C\times C')$. We compute it
+exactly, reduce its Gram form, and search all pairs with discriminants up to $\det R$.
+
+Three independent checks are built in. (a) On every pair, $\det T(C\times C')=\operatorname{lcm}(f_1,f_2)^2\,|d_K|$; this is
+Laface's Proposition~4.3~\cite{Laface}, which gives $T(C\times C')$ as a Gauss product of form classes. (b) $T(C_1\times C_2)$ equals
+the degree form on $\mathrm{Hom}(\bar C_1,C_2)$ on every pair tested; without the conjugation the classes differ, so the control can
+fail. (c) Every multiple factorization is certified by an explicit $M\in\mathrm{GL}_2(K)$ carrying one period lattice onto the other.
+
+\begin{headlinebox}
+\KKabelianForms{} abelian-surface forms $R$ occur; \KKabelianUniqueWord{} of them factor in exactly one way and \KKabelianMultiWord{} in two
+(Table~\ref{tab:dec}). For the example $R=(6,6,6)$ printed in \cite{AK} both printed factorizations are found, and one more.
+\end{headlinebox}
+
+\begin{table}[ht]\centering\small
+\input{tables/kk_decompositions}
+\caption{Factorizations of the abelian surfaces behind the Kummer factors (unordered pairs, up to simultaneous complex
+conjugation); a form $[A,B,C]$ stands for the curve with $\tau=(-B+\sqrt{B^2-4AC})/(2A)$. Last row: the example of \cite{AK}.
+Generated from the certificate.}\label{tab:dec}
+\end{table}
+
+\begin{remark}[A remark in the source that is not reproduced]\label{rem:ak}
+The forms $(3,0,3)$ and $(4,4,4)$ are the halves of two Kummer entries of \cite[Table~1]{AK}. Each factors in two ways with
+non-isomorphic second curves, for instance $E_i\times E_{3i}\cong E_i\times E_{(-1+3i)/2}$, where the source remarks that ``such an
+ambiguity never occurs'' for its Table~1. Laface's Theorems~6.1 and~6.2~\cite{Laface} give the same counts as ours. The remark holds
+if a factorization is understood as a pair of conductors, which is unique when $n$ is a prime power. In the source's own reading the
+second curve is the axio-dilaton, so for these two surfaces it takes two values that are not $\mathrm{SL}(2,\mathbb{Z})$-equivalent.
+No theorem of \cite{AK} is affected.
+\end{remark}
+
+\section{The dual-scale quantity at the heterotic Narain point}\label{sec:narain}
+
+\paragraph{Inputs.} \tierL\ For F-theory on $K3\times K3=X\times S$ \emph{without} four-form flux, dual to the heterotic string on
+$T^2\times K3$, and for the elliptic fibration of $X=X_{[a\,b\,c]}$ with both $E_8$ unbroken, \cite[eqs.~(92)--(96)]{BKW} identify the
+complex structure and the complexified K\"ahler modulus of the heterotic torus as
+\[
+\tau_H\leftrightarrow\tau_X=\frac{-b+i\sqrt Q}{2c},\qquad \rho_H=\frac{B+iJ}{\ell_s^2}\leftrightarrow c\,\tau_X ,
+\]
+in the convention $|b|\le c\le a$ of that paper. \tierA\ The inequality $\operatorname{tr}G+\operatorname{tr}G^{-1}\ge2d$, with
+equality iff $G=1$, is kernel-checked in Lean~4 in the companion formalization (\lean{DualScaleStream2.DualScale}); it is cited
+here, not re-proved.
+
+\paragraph{Computation.} \tierB\ With $G=\frac{\mathrm{Im}\,\rho}{\mathrm{Im}\,\tau}\bigl(\begin{smallmatrix}1&\mathrm{Re}\,\tau\\
+\mathrm{Re}\,\tau&|\tau|^2\end{smallmatrix}\bigr)$ and $B=\mathrm{Re}\,\rho\,\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$,
+in units in which the self-dual point is $\tau=\rho=i$, the generalized metric $\mathcal{H}(G,B)$ has trace
+$\operatorname{tr}G+\operatorname{tr}G^{-1}-\operatorname{tr}(BG^{-1}B)$.
+
+\begin{proposition}\label{prop:factor}
+$\trH=d(\tau)\,d(\rho)$ with $d(z)=(1+|z|^2)/\mathrm{Im}\,z=2\cosh\operatorname{dist}(z,i)$, the distance being hyperbolic. Hence
+$\trH\ge4$, with equality iff $\tau=\rho=i$. The minimum of $\trH$ over the orbits of
+$\mathrm{SL}(2,\mathbb{Z})_\tau\times\mathrm{SL}(2,\mathbb{Z})_\rho$ is attained at the reduced representatives, and at the point
+$(\tau_X,c\,\tau_X)$ it equals
+\[
+(\trH)_{\min}=\frac{(a+c)\,(4+\beta^2+Q)}{Q},\qquad \beta=b\bmod2 .
+\]
+\end{proposition}
+
+The first identity is a direct computation: $\operatorname{tr}G=(1+|\tau|^2)\,\mathrm{Im}\,\rho/\mathrm{Im}\,\tau$,
+$\operatorname{tr}G^{-1}=(1+|\tau|^2)/(\mathrm{Im}\,\tau\,\mathrm{Im}\,\rho)$ and
+$-\operatorname{tr}(BG^{-1}B)=(\mathrm{Re}\,\rho)^2\operatorname{tr}G/\det G$, with $\det G=(\mathrm{Im}\,\rho)^2$. The minimum is at
+the reduced point because the Dirichlet region of $i$ is the union of the standard fundamental domain and its image under
+$z\mapsto-1/z$, which fixes $i$. For the closed form, $d(\tau_X)=2(a+c)/\sqrt Q$ and the reduced $\rho$ is $(-\beta+i\sqrt Q)/2$.
+The checker computes $\trH$ from the matrices, compares it with both formulas on every class, verifies
+\cite[eq.~(96)]{BKW} as a guard on the transcription, and searches both orbits by brute force.
+
+\begin{headlinebox}
+On the \KKclasses{} classes of the census the bound holds and is saturated on exactly \KKnSaturating{} class, $T_X=\KKsaturating$,
+where $\tau_H=\rho_H=i$; the next value is $\KKsecondValue$ (Table~\ref{tab:ds}). By Proposition~\ref{prop:factor}, among all
+attractive $K3$ surfaces this frame gives equality only for $a=c=1$, $b=0$.
+\end{headlinebox}
+
+\begin{table}[ht]\centering\small
+\input{tables/kk_dual_scale}
+\caption{The ten smallest values of $(\trH)_{\min}$ over the classes of the census, with the reduced moduli of the heterotic torus
+in the dictionary of \cite{BKW}. Generated from the certificate.}\label{tab:ds}
+\end{table}
+
+For the two forms of Table~\ref{tab:selected} the certificate records $\KKsTenTrH$ for $(1,0,1)$ and $\KKsSevenTrH$ for $(1,1,1)$,
+where $\tau_H=\rho_H=e^{i\pi/3}$. The two numbers belong to two different families of the companion study and are recorded side by
+side without being compared.
+
+\section{What does not follow \tierC}\label{sec:limits}
+
+\begin{itemize}\setlength\itemsep{2pt}
+\item \textbf{No selection.} The census contains every class of small discriminant, the saturating class among them, and a partner
+surface is not specified by anything in this work.
+\item \textbf{No statement about the flux vacua in Section~\ref{sec:narain}.} The dictionary is stated in \cite{BKW} for the duality
+without flux; with flux the heterotic duals are not of this form~\cite{TT}.
+\item \textbf{Frame dependence.} Another elliptic fibration of the same surface gives another pair $(\tau,\rho)$; the orientifold
+frame of Sen~\cite{Sen}, in which the type IIB axio-dilaton maps to the heterotic K\"ahler modulus, was not evaluated. Only $T_X$ is
+frame-independent.
+\item \textbf{No stabilization.} In the sources read, the $G_1$ flux fixes no K\"ahler modulus~\cite{AK,TT}, and no source fixes a
+torus K\"ahler modulus at a self-dual value. Section~\ref{sec:narain} evaluates an inequality at a point; it is not a potential.
+\item \textbf{No observable.} Nothing here is a mass, a coupling, or a comparison with data.
+\end{itemize}
+
+\section{Reproducibility}\label{sec:repro}
+
+Repository \url{https://github.com/xaviercallens/SocrateAI-Scientific-Agora-K3-DarkMatter}. Checkers
+\lean{check\_KK1\_k3xk3\_flux\_census.py}, \lean{check\_KK2\_kummer\_product\_decompositions.py},
+\lean{check\_KK3\_heterotic\_narain\_dual\_scale.py} and their control suites (21, 20 and 14 controls) are in \lean{checkers/};
+certificates in \lean{data/certificates/}; the transcription of the two published tables in \lean{refs/}. All arithmetic is exact
+(integers and rationals). Every number in this report is read from a certificate by \lean{scripts/render\_kk\_paper.py}, which
+refuses if a recorded control is not positive. The archive deposited with this report contains these files at the commit named in
+its \lean{MANIFEST}.
+
+\paragraph{Use of language models.} The checkers, controls and this text were written with the assistance of a large language model
+(Claude, Anthropic) under the author's direction; sources were read as page images, with four load-bearing statements re-read
+independently. The arithmetic stands on the checkers and their controls, not on the model.
+
+\begin{thebibliography}{9}\small
+\bibitem{AK} P.~S.~Aspinwall and R.~Kallosh, \emph{Fixing all moduli for M-theory on $K3\times K3$}, arXiv:hep-th/0506014.
+\bibitem{BKW} Braun, Kimura and Watari,\emph{The Noether--Lefschetz problem and gauge-group-resolved landscapes:
+F-theory on $K3\times K3$ as a test case}, arXiv:1401.5908.
+\bibitem{Laface} R.~Laface, \emph{Decompositions of singular abelian surfaces}, arXiv:1508.02057.
+\bibitem{Sen} A.~Sen, \emph{F-theory and orientifolds}, arXiv:hep-th/9605150.
+\bibitem{TT} P.~K.~Tripathy and S.~P.~Trivedi, \emph{Compactification with flux on $K3$ and tori}, arXiv:hep-th/0301139.
+\end{thebibliography}
+
+\end{document}

@@ -145,6 +145,21 @@ attractive K3 surface of the census. It holds everywhere and is saturated on exa
    document may present it as a preference for one family. A T0 sentence is needed to say anything more.
 3. No ledger edit. The physical reading of every number in WP-KK3 is Tier C: fluxless dictionary, one duality frame.
 
+## D39′ — 2026-11-29, later: Zenodo deposit ordered by T0
+
+**T0, verbatim:** *"Continue et publish les résultats sur zenodo"*. This is the T0 sentence that D36′ said a deposit needed.
+
+**Reading.** A **new** Zenodo record (not a new version of the Stream 1 or Simulator records, which are other projects) for the
+report `papers/stream2_k3xk3_flux_census_narain_2026_11_29.pdf` and a reproducibility archive of WP-KK1, WP-KK2, WP-KK3.
+Deposited from the branch commit named in the archive's MANIFEST, while PR #102 is open; **no version tag** is created (standing
+rule 6 is about tags and is untouched). Metadata: `papers/zenodo/kk_2026_11_29.zenodo.json`. Tool:
+`scripts/publish_kk_to_zenodo.py` (dry run → draft → publish; it refuses on stale fragments, uncommitted deposited files or a
+non-positive control). The record's DOI is added to this brief and to `TODO.md` in the commit that follows the deposit, since a
+published record cannot be amended to contain its own DOI.
+
+**What the deposit says and does not say** is the report's own "What does not follow" section: no selection, no stabilization,
+no observable, fluxless dictionary in one duality frame, the two selected candidates' values not compared.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the

@@ -37,6 +37,9 @@ COMMANDS=(
   "checkers/check_KK3_heterotic_narain_dual_scale.py"
   # papers (added 2026-10-08: the TODO regression block lists these, but this runner never read that block)
   "scripts/render_paper_tables.py --check"
+  "scripts/render_kk_paper.py --check"
+  "scripts/check_paper_tier_language.py papers/stream2_k3xk3_flux_census_narain_2026_11_29.tex"
+  "scripts/check_tier_language.py papers/stream2_k3xk3_flux_census_narain_2026_11_29.tex"
   "scripts/check_paper_tier_language.py --selftest"
   "scripts/check_paper_tier_language.py papers/stream2_selection_geometry_2026_09_29.tex papers/stream2_k3_identification_twisted_route_2026_10_08.tex papers/stream2_k3t2_numerics_2026_10_10.tex"
   "scripts/check_tier_language.py papers/stream2_selection_geometry_2026_09_29.tex papers/stream2_k3_identification_twisted_route_2026_10_08.tex papers/stream2_k3t2_numerics_2026_10_10.tex"

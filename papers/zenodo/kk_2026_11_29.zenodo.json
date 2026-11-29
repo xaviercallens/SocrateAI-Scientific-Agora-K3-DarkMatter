@@ -1,0 +1,62 @@
+{
+  "title": "Flux vacua on K3×K3, products of CM elliptic curves, and the dual-scale bound at the heterotic Narain point: exact computations with controls",
+  "description": "<p>Preprint (not reviewed) with its reproducibility archive. Exact mathematics on top of statements quoted from the literature; every result carries the tier of its evidence, and every number in the report is read from a machine-generated certificate.</p><p><b>Three computations, each with a checker, negative controls and a certificate.</b></p><ol><li><b>Flux census on K3×K3.</b> An independent exact enumeration (two methods, a derived completeness bound) of the integral fluxes Re(γ Ω₁∧Ω̄₂) on pairs of attractive K3 surfaces with ½G² ≤ 24. It reproduces Table 1 of Aspinwall–Kallosh (arXiv:hep-th/0506014, 13 pairs), Table 2 of Braun–Kimura–Watari (arXiv:1401.5908, 56 flux/pair rows) and the orientifold column of the former. Measured base rate: all 19 classes with discriminant at most 24 occur, so occurrence in the flux list selects nothing.</li><li><b>Products of CM elliptic curves.</b> For each Kummer factor, all pairs of CM curves whose product has the required transcendental lattice, each multiple factorization certified by an explicit isomorphism. Two surfaces of the Aspinwall–Kallosh table factor in two ways with non-isomorphic second curves, where that paper remarks that no ambiguity occurs; the published counts of Laface (arXiv:1508.02057) agree with ours. No theorem of the source is affected.</li><li><b>The dual-scale quantity at the heterotic Narain point.</b> At the point (τ_H, ρ_H) = (τ_X, c·τ_X) that the fluxless F-theory/heterotic dictionary of Braun–Kimura–Watari attaches to an attractive K3 surface X, the O(2,2) generalized-metric trace is tr H = d(τ)·d(ρ) with d(z) = (1+|z|²)/Im z; its minimum over duality frames is (a+c)(4+β²+Q)/Q. The bound tr H ≥ 4 holds on all 34 classes of the census and is saturated on exactly one, T_X = ⟨2⟩⊕⟨2⟩.</li></ol><p><b>What is not claimed.</b> No selection of a vacuum, no moduli stabilization, no observable. The dictionary used in (3) is the one stated for the duality without flux, in a single duality frame; another frame gives another point. The physical reading of every number is conjectural and is labelled as such in the report.</p><p><b>Archive.</b> The report (PDF and LaTeX source with generated tables), the three checkers and their control suites (21, 20 and 14 controls), the three certificates, the transcription of the two published tables used as positive controls, the work-package briefs, the literature review and the record of decisions, with a MANIFEST giving the git commit and the sha256 of every file. All arithmetic is exact (integers and rationals); the checkers need only Python 3.</p><p>Written with the assistance of a large language model under the author's direction; the arithmetic stands on the checkers and their controls.</p>",
+  "creators": [
+    {
+      "name": "Callens, Xavier",
+      "affiliation": "SocrateAI Lab | SymbioticFactory Research"
+    }
+  ],
+  "keywords": [
+    "K3-surface",
+    "flux-compactification",
+    "M-theory",
+    "F-theory",
+    "attractive-K3",
+    "Kummer-surface",
+    "complex-multiplication",
+    "binary-quadratic-forms",
+    "Gauss-composition",
+    "Narain-lattice",
+    "T-duality",
+    "generalized-metric",
+    "heterotic-string",
+    "orientifold",
+    "reproducibility",
+    "exact-arithmetic"
+  ],
+  "license": "MIT",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0-2026-11-29",
+  "notes": "Stream 2 (Selection & Geometry) of the SocrateAI Scientific Agora dual-scale programme. Work packages WP-KK1, WP-KK2, WP-KK3 (decisions D33'-D38' of 2026-11-29). The source branch was an open pull request at the time of deposit; the MANIFEST in the archive names the exact commit.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/xaviercallens/SocrateAI-Scientific-Agora-K3-DarkMatter",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:hep-th/0506014",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1401.5908",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1508.02057",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:hep-th/9605150",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
