@@ -1,0 +1,236 @@
+{
+  "certificate": "KK5_DUAL_SCALE_RANGE_SCAN",
+  "work_package": "WP-KK5 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK5_dual_scale_range_scan.py",
+  "checker_sha256": "bbe22ba907b3311c20a16ad96a2694a1500cf3cd4d2639250963034f1d2f7193",
+  "tier": "B. S1 and the identity of S3 are exact; S2 is a finite-window finding and is reported as PASS(W); the lattice identification in S3 is computed for k <= k_max",
+  "result": {
+    "window_det_T_max": 300,
+    "n_lattices": 619,
+    "n_lattices_with_several_points": 575,
+    "S1_common_denominator_on_every_lattice": true,
+    "standard_value_is_a_point_on_every_lattice": true,
+    "S2_standard_product_is_max_on_every_lattice": true,
+    "S2_status": "PASS(300) -- a finding in the window, not a theorem",
+    "S2_counterexamples": [],
+    "S3_family": {
+      "k_max": 40,
+      "identity": "d(tau_k)^2 = 4 + 1/(k(k+1)), T(E x E) = (1, 0, k(k+1))",
+      "first_rows": [
+        {
+          "k": 1,
+          "T": [
+            1,
+            0,
+            2
+          ],
+          "trH": "9/2",
+          "excess_over_4": "1/2"
+        },
+        {
+          "k": 2,
+          "T": [
+            1,
+            0,
+            6
+          ],
+          "trH": "25/6",
+          "excess_over_4": "1/6"
+        },
+        {
+          "k": 3,
+          "T": [
+            1,
+            0,
+            12
+          ],
+          "trH": "49/12",
+          "excess_over_4": "1/12"
+        },
+        {
+          "k": 4,
+          "T": [
+            1,
+            0,
+            20
+          ],
+          "trH": "81/20",
+          "excess_over_4": "1/20"
+        },
+        {
+          "k": 5,
+          "T": [
+            1,
+            0,
+            30
+          ],
+          "trH": "121/30",
+          "excess_over_4": "1/30"
+        },
+        {
+          "k": 6,
+          "T": [
+            1,
+            0,
+            42
+          ],
+          "trH": "169/42",
+          "excess_over_4": "1/42"
+        }
+      ],
+      "last_row": {
+        "k": 40,
+        "T": [
+          1,
+          0,
+          1640
+        ],
+        "trH": "6561/1640",
+        "excess_over_4": "1/1640"
+      },
+      "family_value_equals_intrinsic_minimum_in_window": true
+    },
+    "lattices_saturating_the_bound": [
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "smallest_intrinsic_minima": [
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        "4"
+      ],
+      [
+        [
+          1,
+          0,
+          72
+        ],
+        "289/72"
+      ],
+      [
+        [
+          1,
+          1,
+          64
+        ],
+        "1024/255"
+      ],
+      [
+        [
+          1,
+          0,
+          56
+        ],
+        "225/56"
+      ],
+      [
+        [
+          1,
+          1,
+          49
+        ],
+        "784/195"
+      ],
+      [
+        [
+          1,
+          0,
+          42
+        ],
+        "169/42"
+      ],
+      [
+        [
+          1,
+          1,
+          72
+        ],
+        "1156/287"
+      ],
+      [
+        [
+          2,
+          -1,
+          36
+        ],
+        "1156/287"
+      ],
+      [
+        [
+          1,
+          1,
+          36
+        ],
+        "576/143"
+      ],
+      [
+        [
+          1,
+          0,
+          30
+        ],
+        "121/30"
+      ]
+    ],
+    "largest_max_over_min": [
+      [
+        [
+          1,
+          1,
+          72
+        ],
+        "5329/289"
+      ],
+      [
+        [
+          1,
+          0,
+          72
+        ],
+        "5329/289"
+      ],
+      [
+        [
+          1,
+          0,
+          71
+        ],
+        "5184/289"
+      ],
+      [
+        [
+          1,
+          1,
+          75
+        ],
+        "1444/81"
+      ],
+      [
+        [
+          1,
+          1,
+          70
+        ],
+        "5041/289"
+      ]
+    ],
+    "verdict": "S1 EXACT; S2 PASS(300); S3: NO GAP ABOVE 4 (explicit family), BOUND ATTAINED ONLY BY (1,0,1) IN THE WINDOW"
+  },
+  "not_claimed": [
+    "that S2 holds for every lattice: it is tested for det T <= W only, and no proof is given",
+    "any closed formula for the intrinsic minimum of a general lattice",
+    "anything about Narain points with Wilson lines",
+    "any selection, any physical reading, any observable; F5b is not lifted (ledger items 4, 14)",
+    "any ordering of the two C6-selected candidates (ledger items 8, 9, 13)"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK5_dual_scale_range_scan_controls.py",
+  "reviewed_by": "N"
+}

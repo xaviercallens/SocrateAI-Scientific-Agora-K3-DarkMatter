@@ -176,6 +176,14 @@ every class), and the intrinsic minimum is 4 only for T = ⟨2⟩⊕⟨2⟩. The
 values are unchanged and still not compared. A record; no ledger edit; not in the Zenodo record of D39′ — a later version under
 the concept DOI would carry it, on a T0 sentence.
 
+## D41′ — 2026-11-29, later: WP-KK5 (T0: "Continue")
+
+`briefs/WP_KK5_DUAL_SCALE_RANGE_SCAN_2026_11_29.md`, certificate `KK5_DUAL_SCALE_RANGE_SCAN.json`, 12 controls. All lattices with
+det T ≤ 300: (S1) tr H ∝ S₁S₂ on the points of one lattice, exact; (S2) the standard product is the maximum, PASS(300), not
+proved; (S3) an explicit family with tr H = 4 + 1/(k(k+1)), so the bound is attained only by ⟨2⟩⊕⟨2⟩ **and has no gap above
+it**. S3 is recorded as a correction of a possible over-reading of WP-KK3/KK4 and of the deposited report ("the next value is
+9/2" is about the census only). No decision beyond the record; a new Zenodo version would need a T0 sentence.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the
