@@ -1,0 +1,72 @@
+{
+  "certificate": "KK6_S2_THEOREM",
+  "work_package": "WP-KK6 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK6_s2_theorem.py",
+  "checker_sha256": "59f1103b2f733a860aee21fb8126d7dbac81a4dafade411dd572499c424ee676",
+  "proof": "briefs/WP_KK6_S2_THEOREM_2026_11_29.md",
+  "tier": "the inequality S(a1) S(a2) <= S(Q0) S(P_{m f0}) on the admissible set is PROVED (written proof; its finite remainder D < 256 is closed by this checker); it is not kernel-checked, so it is Tier B with a written proof, not Tier A. That the admissible set is the set of Narain points of T is Tier L (Shioda-Mitani Prop. 4.5 and Laface Prop. 4.3), confirmed here on every lattice of the window.",
+  "result": {
+    "windows": {
+      "prim": 400,
+      "l1": 6000,
+      "cases": 3000,
+      "la": 2500,
+      "lb_x": 400,
+      "lb_g": 12,
+      "full": 200,
+      "sharp": 6000
+    },
+    "analytic_part_of_PRIM_covers_D_from": 256,
+    "finite_remainder_D_below_256_covered_exhaustively": true,
+    "L1_forms_checked": 66627,
+    "PRIM_pairs_checked": 4968,
+    "PRIM_violations": 0,
+    "PRIM_equalities_with_both_classes_non_principal": 0,
+    "PRIM_tightest_non_trivial": {
+      "D": 399,
+      "a": [
+        2,
+        -1,
+        50
+      ],
+      "b": [
+        2,
+        -1,
+        50
+      ],
+      "ab": [
+        4,
+        1,
+        25
+      ],
+      "ratio": "2704/2929"
+    },
+    "L2_checked_on_the_same_pairs": true,
+    "case1_inequalities_checked": 19225,
+    "case2_inequalities_checked": 323604,
+    "q_at_16_lower_bound": "10172021/20784000",
+    "LA_pairs_checked": 45123,
+    "LA_equalities_all_with_A_equal_Abar_equal_1": 745,
+    "LB_triples_checked": 9200,
+    "S2_lattices_checked": 350,
+    "S2_non_primitive_lattices": 66,
+    "S2_points_checked": 1016,
+    "S2_standard_point_is_the_unique_maximizer_on_every_lattice": true,
+    "admissible_set_description_confirmed_on_every_point": true,
+    "sharpness_family_rows": 374,
+    "sharpness_last": {
+      "D": 5999,
+      "ratio": "565504/568879"
+    },
+    "verdict": "THEOREM S2: FINITE REMAINDER CLOSED; EVERY LEMMA HOLDS ON ITS WINDOW; STANDARD POINT IS THE UNIQUE MAXIMIZER"
+  },
+  "not_claimed": [
+    "a kernel-checked proof: the proof is written and refereed, not formalized",
+    "a proof of the description of the admissible set (literature; confirmed on a window)",
+    "anything about the minimum D*(T), or about Narain points with Wilson lines",
+    "any selection, physical reading or observable; F5b is not lifted (ledger items 4, 14)"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK6_s2_theorem_controls.py",
+  "reviewed_by": "N"
+}

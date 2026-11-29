@@ -184,6 +184,38 @@ proved; (S3) an explicit family with tr H = 4 + 1/(k(k+1)), so the bound is atta
 it**. S3 is recorded as a correction of a possible over-reading of WP-KK3/KK4 and of the deposited report ("the next value is
 9/2" is about the census only). No decision beyond the record; a new Zenodo version would need a T0 sentence.
 
+## D42′ — 2026-11-29, later: a goal set by the session, a workflow, and WP-KK6 / KK7 / KK8
+
+**T0, verbatim:** *"continue et creee un workflow et goal en autonomie"*, then *"let the mathemetics work complete and wth agent
+and worflow"*.
+
+**Goal set (by the session, under that instruction):** settle S2 of WP-KK5 by a verified proof or a counterexample; determine
+the intrinsic minimum D*(T); read the orientifold-frame normalization.
+
+**Workflow.** Written as `scripts/workflows/settle-dual-scale-s2.js`. The session's permission mode refused the Workflow tool
+and writing under `.claude/`; neither refusal was worked around. The same plan ran as five ordinary agents (two provers, a
+counterexample hunter, a D* agent, a source reader), each with exact-arithmetic scripts outside the repository. The orchestrator
+refereed every proof and re-verified every result with an independent implementation before recording it.
+
+**Results recorded (each a record, never scored; none is a selection).**
+
+| WP | Result | Tier |
+|---|---|---|
+| KK6 | **Theorem S2**: on the admissible set of a lattice T, S₁S₂ ≤ S(Q₀)S(P), with equality only at the Shioda–Mitani standard product; hence the standard (BKW) frame is the unique maximizer of tr H. Sharp constant | B, written proof, finite remainder closed by exact computation; not kernel-checked |
+| KK7 | The SO(8)⁴-neutral lattice of the orientifold frame is U(2)⊕U(2); its half is a standard Γ₂,₂ with T_eff = 2T + 1, U_eff = U. The orientifold record of WP-KK4 is the trace on that neutral Γ₂,₂. The factor 2 is in no source read | B arithmetic on L inputs |
+| KK8 | D*(T) ≥ 4 + 4/det T with equality exactly on two families; an isogeny bound 4 + ε(N)/N; closed forms; D* does not tend to 4 | B, written proofs; not kernel-checked |
+
+**Two readings that change earlier wording.** (1) Which K3 surface sits at the self-dual point depends on the frame:
+T_X = ⟨2⟩⊕⟨2⟩ with both E₈ unbroken, T_X = ⟨4⟩⊕⟨4⟩ = Km(E_i×E_i) in the orientifold frame (WP-KK7 §4). The statements of
+WP-KK3/KK4 are statements in the first frame. (2) The standard frame is the least favourable one for this quantity (WP-KK6),
+so a value quoted in that frame is an upper bound over frames, not a typical value.
+
+**Not decided.** No ledger edit. No new Zenodo version (the deposited v1 predates WP-KK4–KK8; a v2 needs a T0 sentence). The
+C6-selected candidates' values remain recorded side by side and not compared. Nothing physical. F5b is not lifted.
+
+**For Stream 1 (a request, not blocking).** WP-KK6 is a natural kernel target: L1, LB, LA are inequalities on integers; PRIM for
+D ≥ 256 given L2; the finite remainder by enumeration.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the

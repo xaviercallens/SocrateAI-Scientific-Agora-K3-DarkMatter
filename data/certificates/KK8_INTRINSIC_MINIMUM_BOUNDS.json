@@ -1,0 +1,129 @@
+{
+  "certificate": "KK8_INTRINSIC_MINIMUM_BOUNDS",
+  "work_package": "WP-KK8 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK8_intrinsic_minimum_bounds.py",
+  "checker_sha256": "888f1db06e39553010ce857094f24dea28c069eb197927265eac414c610dc94e",
+  "proof": "briefs/WP_KK8_INTRINSIC_MINIMUM_BOUNDS_2026_11_29.md",
+  "tier": "B with written proofs (not kernel-checked) for A, B, C, C', D, on the Tier L description of the points; the statement about the largest D* is DATA in a window, not a theorem",
+  "result": {
+    "window_det_T_max": 200,
+    "n_lattices": 350,
+    "A_lower_bound_4_plus_4_over_det_holds": true,
+    "A_equalities": 13,
+    "A_equality_set_is_the_two_families": true,
+    "B_checks": 2100,
+    "B_sharp_cases_with_positive_eps": 7,
+    "eps_values": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 1,
+      "10": 0,
+      "11": 1,
+      "12": 1,
+      "13": 0,
+      "14": 2,
+      "15": 1,
+      "16": 1,
+      "17": 0,
+      "18": 1,
+      "19": 4,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 5,
+      "24": 1,
+      "25": 0
+    },
+    "eps_zero_iff_sum_of_two_coprime_squares_on_all_N_met": true,
+    "lemma_grid_checks": 35721,
+    "C_primitive_lattices": 284,
+    "C_principal_forms_with_equality": 100,
+    "C_prime_closed_forms_checked": 31,
+    "D_class_number_one_multiples_checked": 47,
+    "D_family_p_times_1_1_41": [
+      [
+        2,
+        "3780/163"
+      ],
+      [
+        3,
+        "2800/163"
+      ],
+      [
+        5,
+        "11088/815"
+      ],
+      [
+        7,
+        "2160/163"
+      ],
+      [
+        11,
+        "23856/1793"
+      ],
+      [
+        13,
+        "27888/2119"
+      ]
+    ],
+    "D_limsup_lower_bound": "168/sqrt(163) = 13.158...",
+    "DATA_largest_Dstar_in_window": [
+      [
+        [
+          1,
+          1,
+          41
+        ],
+        "7056/163"
+      ],
+      [
+        [
+          2,
+          2,
+          19
+        ],
+        "798/37"
+      ],
+      [
+        [
+          1,
+          1,
+          17
+        ],
+        "1296/67"
+      ],
+      [
+        [
+          3,
+          3,
+          13
+        ],
+        "2432/147"
+      ],
+      [
+        [
+          2,
+          2,
+          13
+        ],
+        "78/5"
+      ]
+    ],
+    "verdict": "A, B, C, C', D HOLD ON THE WINDOW; D* IS BOUNDED BELOW BY 4 + 4/det T AND DOES NOT TEND TO 4"
+  },
+  "not_claimed": [
+    "that D* is bounded above, or that its supremum is 7056/163: observed, not proved",
+    "a closed formula for D*(T) in general",
+    "anything about Wilson lines",
+    "any selection, physical reading or observable; F5b is not lifted"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK8_intrinsic_minimum_bounds_controls.py",
+  "reviewed_by": "N"
+}
