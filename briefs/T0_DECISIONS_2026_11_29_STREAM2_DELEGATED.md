@@ -115,6 +115,16 @@ list of rows of a model, and by the base-rate block it is not a selection.
 (Shioda–Mitani; source to fetch and pin first), which A–K identify with the torus and the axio-dilaton. (ii) The G₀ ≠ 0
 problem for a fixed first factor (BKW §5). (iii) A–K §3: which Kähler moduli the M5-instanton argument fixes for a given flux.
 
+## D37′ — 2026-11-29, later: WP-KK2 executed under D36′ (T0: "continue and focus on the mathematics for the moment")
+
+Item (i) of D36′'s list, done by computation instead of by citation (the D29′ precedent: computed, not cited):
+`briefs/WP_KK2_KUMMER_PRODUCT_DECOMPOSITIONS_2026_11_29.md`, certificate `KK2_KUMMER_PRODUCT_DECOMPOSITIONS.json`, 17 controls.
+For each of the eleven Kummer halves of the census, the pairs of CM curves {C, C′} with T(C×C′) ≅ R. **One finding is filed
+as a discrepancy with a printed remark of the source and is not adjudicated:** two abelian surfaces behind ticked rows of A–K
+Table 1 factor in two ways with non-isomorphic second curves, each certified by an explicit isomorphism, where the paper remarks
+that no such ambiguity occurs. No decision is taken on it; no theorem of the paper is affected; nothing else here depended on it.
+CI: the Agora CI Gate run 46251565926 on PR #102 (commit `f854ece`, before WP-KK2) reported Gates A–D green.
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the
