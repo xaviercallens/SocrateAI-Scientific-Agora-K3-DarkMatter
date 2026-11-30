@@ -1,0 +1,107 @@
+{
+  "certificate": "KK7_ORIENTIFOLD_FRAME_LATTICE",
+  "work_package": "WP-KK7 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK7_orientifold_frame_lattice.py",
+  "checker_sha256": "33fba9f787c67aab5f1b53effaa4caf0ad0da22f079dbf2ef2459a4c14697403",
+  "tier": "B for the lattice arithmetic; L for its inputs (Sen's Wilson lines; the standard Narain parametrization); the factor 2 is NOT stated in any source read -- it is this computation; every physical reading is C",
+  "result": {
+    "wilson_lines": {
+      "A8": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "A9": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "plane_metric_is_2G": true,
+    "n_roots": 96,
+    "roots_per_block_of_four": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "root_system": "D4^4",
+    "windings_mod_2_allowed_in_N": [
+      [
+        0,
+        0
+      ]
+    ],
+    "membership_is_periodic_mod_2": true,
+    "gram_of_N_in_basis_eps8_g8p_eps9_g9p": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "N_is_U2_plus_U2": true,
+    "plane_in_N_is_standard_with_E_eff_equal_2E_plus_J": true,
+    "G_eff": "2 G",
+    "B_eff": "2 B + 1",
+    "U_eff": "U",
+    "T_eff": "2 T + 1  (equivalent to 2 T)",
+    "self_dual_point": "T_eff = i, i.e. T = (i - 1)/2, equivalent to i/2 up to the shift, in the units of the physical torus",
+    "verdict": "NEUTRAL LATTICE IS U(2)+U(2); ITS HALF IS A STANDARD GAMMA_{2,2} WITH T_eff = 2T + 1, U_eff = U"
+  },
+  "not_claimed": [
+    "that a source states T_eff = 2T: none read does (Sen gives no units; BKW and LMRS only say the orientifold-frame basis is a non-integral rescaling)",
+    "that the heterotic complex structure equals tau_C: an inference, not a quoted statement",
+    "anything about the full Gamma_{2,18} generalized metric: only the SO(8)^4-neutral rank-4 block is treated",
+    "the dictionary with flux: as in WP-KK3, the duality statements are for the fluxless theories",
+    "any selection or observable; F5b is not lifted"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK7_orientifold_frame_lattice_controls.py",
+  "reviewed_by": "N"
+}

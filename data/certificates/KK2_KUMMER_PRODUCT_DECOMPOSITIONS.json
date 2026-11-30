@@ -1,0 +1,1276 @@
+{
+  "certificate": "KK2_KUMMER_PRODUCT_DECOMPOSITIONS",
+  "work_package": "WP-KK2 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK2_kummer_product_decompositions.py",
+  "checker_sha256": "ec014bc3802e76b298de9a46ae3e095e7ccb2dc38fd320635fb3dad528e06d2e",
+  "tier": "B for the lattice computation and the search inside the stated window (complete if det T = lcm(f1, f2)^2 |d_K| holds in general; that identity is asserted on every pair examined and is not proved here); L for the model statement that gives the pairs a meaning (A-K section 2.3)",
+  "inputs": {
+    "sha256": {
+      "data/certificates/KK1_K3xK3_FLUX_CENSUS.json": "14b6716cdaafcd7700fca567f7ea90f3e95e431b06151e945ff92bf5cb6574aa"
+    }
+  },
+  "result": {
+    "n_abelian_forms": 11,
+    "abelian_forms": [
+      {
+        "R": [
+          1,
+          0,
+          1
+        ],
+        "det_R": 4,
+        "field": "Q(sqrt(-1))",
+        "pairs_examined": 1,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                1
+              ],
+              "disc": -4,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-4)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                0,
+                1
+              ],
+              "disc": -4,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-4)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          1,
+          0,
+          2
+        ],
+        "det_R": 8,
+        "field": "Q(sqrt(-2))",
+        "pairs_examined": 1,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                2
+              ],
+              "disc": -8,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-8)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                0,
+                2
+              ],
+              "disc": -8,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-8)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          1,
+          0,
+          3
+        ],
+        "det_R": 12,
+        "field": "Q(sqrt(-3))",
+        "pairs_examined": 3,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                3
+              ],
+              "disc": -12,
+              "conductor": 2,
+              "tau": "(0 + sqrt(-12)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                0,
+                3
+              ],
+              "disc": -12,
+              "conductor": 2,
+              "tau": "(0 + sqrt(-12)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          1,
+          1,
+          1
+        ],
+        "det_R": 3,
+        "field": "Q(sqrt(-3))",
+        "pairs_examined": 1,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          1,
+          1,
+          2
+        ],
+        "det_R": 7,
+        "field": "Q(sqrt(-7))",
+        "pairs_examined": 1,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                1,
+                2
+              ],
+              "disc": -7,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-7)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                2
+              ],
+              "disc": -7,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-7)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          1,
+          1,
+          3
+        ],
+        "det_R": 11,
+        "field": "Q(sqrt(-11))",
+        "pairs_examined": 1,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                1,
+                3
+              ],
+              "disc": -11,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-11)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                3
+              ],
+              "disc": -11,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-11)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          2,
+          0,
+          2
+        ],
+        "det_R": 16,
+        "field": "Q(sqrt(-1))",
+        "pairs_examined": 3,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                1
+              ],
+              "disc": -4,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-4)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                0,
+                4
+              ],
+              "disc": -16,
+              "conductor": 2,
+              "tau": "(0 + sqrt(-16)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          2,
+          2,
+          2
+        ],
+        "det_R": 12,
+        "field": "Q(sqrt(-3))",
+        "pairs_examined": 3,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                3
+              ],
+              "disc": -12,
+              "conductor": 2,
+              "tau": "(0 + sqrt(-12)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          3,
+          0,
+          3
+        ],
+        "det_R": 36,
+        "field": "Q(sqrt(-1))",
+        "pairs_examined": 10,
+        "n_decompositions": 2,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                1
+              ],
+              "disc": -4,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-4)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                0,
+                9
+              ],
+              "disc": -36,
+              "conductor": 3,
+              "tau": "(0 + sqrt(-36)) / 2",
+              "self_conjugate": true
+            }
+          ],
+          [
+            {
+              "form": [
+                1,
+                0,
+                1
+              ],
+              "disc": -4,
+              "conductor": 1,
+              "tau": "(0 + sqrt(-4)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                2,
+                2,
+                5
+              ],
+              "disc": -36,
+              "conductor": 3,
+              "tau": "(-2 + sqrt(-36)) / 4",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [
+          {
+            "from": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                9
+              ]
+            ],
+            "to": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                5
+              ]
+            ],
+            "M": [
+              [
+                "-2 + -2 sqrt(-1)",
+                "-3 + -2 sqrt(-1)"
+              ],
+              [
+                "-3/2 + -3/2 sqrt(-1)",
+                "-5/2 + -3/2 sqrt(-1)"
+              ]
+            ]
+          }
+        ],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          3,
+          3,
+          3
+        ],
+        "det_R": 27,
+        "field": "Q(sqrt(-3))",
+        "pairs_examined": 6,
+        "n_decompositions": 1,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                7
+              ],
+              "disc": -27,
+              "conductor": 3,
+              "tau": "(-1 + sqrt(-27)) / 2",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [],
+        "all_isomorphisms_exhibited": true
+      },
+      {
+        "R": [
+          4,
+          4,
+          4
+        ],
+        "det_R": 48,
+        "field": "Q(sqrt(-3))",
+        "pairs_examined": 15,
+        "n_decompositions": 2,
+        "decompositions": [
+          [
+            {
+              "form": [
+                1,
+                0,
+                12
+              ],
+              "disc": -48,
+              "conductor": 4,
+              "tau": "(0 + sqrt(-48)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            }
+          ],
+          [
+            {
+              "form": [
+                1,
+                1,
+                1
+              ],
+              "disc": -3,
+              "conductor": 1,
+              "tau": "(-1 + sqrt(-3)) / 2",
+              "self_conjugate": true
+            },
+            {
+              "form": [
+                3,
+                0,
+                4
+              ],
+              "disc": -48,
+              "conductor": 4,
+              "tau": "(0 + sqrt(-48)) / 6",
+              "self_conjugate": true
+            }
+          ]
+        ],
+        "explicit_isomorphisms": [
+          {
+            "from": [
+              [
+                1,
+                0,
+                12
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "to": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                0,
+                4
+              ]
+            ],
+            "M": [
+              [
+                "-3 + -2 sqrt(-3)",
+                "-2 + -1 sqrt(-3)"
+              ],
+              [
+                "-3 + -4/3 sqrt(-3)",
+                "-2 + -2/3 sqrt(-3)"
+              ]
+            ]
+          }
+        ],
+        "all_isomorphisms_exhibited": true
+      }
+    ],
+    "control_AK_example_reproduced": true,
+    "AK_example": {
+      "R": [
+        6,
+        6,
+        6
+      ],
+      "det_R": 108,
+      "field": "Q(sqrt(-3))",
+      "pairs_examined": 55,
+      "n_decompositions": 3,
+      "decompositions": [
+        [
+          {
+            "form": [
+              1,
+              0,
+              3
+            ],
+            "disc": -12,
+            "conductor": 2,
+            "tau": "(0 + sqrt(-12)) / 2",
+            "self_conjugate": true
+          },
+          {
+            "form": [
+              1,
+              1,
+              7
+            ],
+            "disc": -27,
+            "conductor": 3,
+            "tau": "(-1 + sqrt(-27)) / 2",
+            "self_conjugate": true
+          }
+        ],
+        [
+          {
+            "form": [
+              1,
+              0,
+              27
+            ],
+            "disc": -108,
+            "conductor": 6,
+            "tau": "(0 + sqrt(-108)) / 2",
+            "self_conjugate": true
+          },
+          {
+            "form": [
+              1,
+              1,
+              1
+            ],
+            "disc": -3,
+            "conductor": 1,
+            "tau": "(-1 + sqrt(-3)) / 2",
+            "self_conjugate": true
+          }
+        ],
+        [
+          {
+            "form": [
+              1,
+              1,
+              1
+            ],
+            "disc": -3,
+            "conductor": 1,
+            "tau": "(-1 + sqrt(-3)) / 2",
+            "self_conjugate": true
+          },
+          {
+            "form": [
+              4,
+              -2,
+              7
+            ],
+            "disc": -108,
+            "conductor": 6,
+            "tau": "(2 + sqrt(-108)) / 8",
+            "self_conjugate": false
+          }
+        ]
+      ],
+      "explicit_isomorphisms": [
+        {
+          "from": [
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              7
+            ]
+          ],
+          "to": [
+            [
+              1,
+              0,
+              27
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "M": [
+            [
+              "-3 + 0 sqrt(-3)",
+              "-2 + 0 sqrt(-3)"
+            ],
+            [
+              "-2 + -3 sqrt(-3)",
+              "-1 + -2 sqrt(-3)"
+            ]
+          ]
+        },
+        {
+          "from": [
+            [
+              1,
+              0,
+              27
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "to": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              4,
+              -2,
+              7
+            ]
+          ],
+          "M": [
+            [
+              "-3 + -2 sqrt(-3)",
+              "-5/2 + 3/2 sqrt(-3)"
+            ],
+            [
+              "1/4 + -9/4 sqrt(-3)",
+              "-3 + 0 sqrt(-3)"
+            ]
+          ]
+        }
+      ],
+      "all_isomorphisms_exhibited": true
+    },
+    "AK_example_factorizations_not_printed": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          -2,
+          7
+        ]
+      ]
+    ],
+    "AK_table1_uniqueness_remark_holds": false,
+    "AK_table1_decomposition_counts": {
+      "[1, 0, 1]": 1,
+      "[1, 0, 3]": 1,
+      "[1, 1, 1]": 1,
+      "[2, 2, 2]": 1,
+      "[3, 0, 3]": 2,
+      "[4, 4, 4]": 2
+    },
+    "discrepancy_with_literature_remark": {
+      "remark": "A-K p.12: 'In our cases, listed in table 1, such an ambiguity never occurs.'",
+      "finding": "for the abelian-surface forms listed under forms_with_several_decompositions that are Kummer halves of Table 1 entries, two products C x C' with non-isomorphic C' have the same transcendental lattice, and an explicit isomorphism between them is exhibited (explicit_isomorphisms)",
+      "status": "RECORDED, not adjudicated: the remark may intend a narrower notion of factorization than 'unordered pair of isomorphism classes of elliptic curves'; neither the certificate nor the paper is edited"
+    },
+    "forms_with_several_decompositions": [
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    "forms_with_no_decomposition": [],
+    "all_isomorphisms_exhibited": true,
+    "selected_candidates_slice": {
+      "cooper_s10": [
+        {
+          "flux": 24,
+          "n_M2": 0,
+          "kummer_partner": [
+            6,
+            0,
+            6
+          ],
+          "R": [
+            3,
+            0,
+            3
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  0,
+                  9
+                ],
+                "disc": -36,
+                "conductor": 3,
+                "tau": "(0 + sqrt(-36)) / 2",
+                "self_conjugate": true
+              }
+            ],
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  2,
+                  2,
+                  5
+                ],
+                "disc": -36,
+                "conductor": 3,
+                "tau": "(-2 + sqrt(-36)) / 4",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 16,
+          "n_M2": 8,
+          "kummer_partner": [
+            2,
+            0,
+            2
+          ],
+          "R": [
+            1,
+            0,
+            1
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 16,
+          "n_M2": 8,
+          "kummer_partner": [
+            4,
+            0,
+            4
+          ],
+          "R": [
+            2,
+            0,
+            2
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  0,
+                  4
+                ],
+                "disc": -16,
+                "conductor": 2,
+                "tau": "(0 + sqrt(-16)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 8,
+          "n_M2": 16,
+          "kummer_partner": [
+            2,
+            0,
+            2
+          ],
+          "R": [
+            1,
+            0,
+            1
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  0,
+                  1
+                ],
+                "disc": -4,
+                "conductor": 1,
+                "tau": "(0 + sqrt(-4)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        }
+      ],
+      "cooper_s7": [
+        {
+          "flux": 24,
+          "n_M2": 0,
+          "kummer_partner": [
+            2,
+            0,
+            6
+          ],
+          "R": [
+            1,
+            0,
+            3
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  3
+                ],
+                "disc": -12,
+                "conductor": 2,
+                "tau": "(0 + sqrt(-12)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  0,
+                  3
+                ],
+                "disc": -12,
+                "conductor": 2,
+                "tau": "(0 + sqrt(-12)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 24,
+          "n_M2": 0,
+          "kummer_partner": [
+            2,
+            2,
+            2
+          ],
+          "R": [
+            1,
+            1,
+            1
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 24,
+          "n_M2": 0,
+          "kummer_partner": [
+            8,
+            8,
+            8
+          ],
+          "R": [
+            4,
+            4,
+            4
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  12
+                ],
+                "disc": -48,
+                "conductor": 4,
+                "tau": "(0 + sqrt(-48)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              }
+            ],
+            [
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  3,
+                  0,
+                  4
+                ],
+                "disc": -48,
+                "conductor": 4,
+                "tau": "(0 + sqrt(-48)) / 6",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 18,
+          "n_M2": 6,
+          "kummer_partner": [
+            2,
+            2,
+            2
+          ],
+          "R": [
+            1,
+            1,
+            1
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 18,
+          "n_M2": 6,
+          "kummer_partner": [
+            6,
+            6,
+            6
+          ],
+          "R": [
+            3,
+            3,
+            3
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  7
+                ],
+                "disc": -27,
+                "conductor": 3,
+                "tau": "(-1 + sqrt(-27)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 12,
+          "n_M2": 12,
+          "kummer_partner": [
+            4,
+            4,
+            4
+          ],
+          "R": [
+            2,
+            2,
+            2
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  0,
+                  3
+                ],
+                "disc": -12,
+                "conductor": 2,
+                "tau": "(0 + sqrt(-12)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        },
+        {
+          "flux": 6,
+          "n_M2": 18,
+          "kummer_partner": [
+            2,
+            2,
+            2
+          ],
+          "R": [
+            1,
+            1,
+            1
+          ],
+          "decompositions": [
+            [
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              },
+              {
+                "form": [
+                  1,
+                  1,
+                  1
+                ],
+                "disc": -3,
+                "conductor": 1,
+                "tau": "(-1 + sqrt(-3)) / 2",
+                "self_conjugate": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    "verdict": "DECOMPOSITIONS_FOUND_FOR_EVERY_KUMMER_FACTOR; A-K EXAMPLE FOUND; EVERY MULTIPLE DECOMPOSITION CERTIFIED BY AN EXPLICIT ISOMORPHISM; A-K UNIQUENESS REMARK NOT REPRODUCED (recorded)"
+  },
+  "not_claimed": [
+    "which of C, C' is the torus and which gives the axio-dilaton: A-K's reading allows both, and several decompositions of one surface are several orientifold limits",
+    "the orientation of T: pairs are reported up to simultaneous complex conjugation",
+    "any Kaehler modulus, radius or metric of a torus: only complex structures appear, so nothing here evaluates the dual-scale bound tr G + tr G^-1 >= 2d, which is a statement about metrics",
+    "that a torus of this model is the E or E' of Reading S (D29' stands)",
+    "any selection or ranking, any observable, any lifting of F5b (ledger items 4, 8, 9, 13, 14)"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK2_kummer_product_decompositions_controls.py",
+  "reviewed_by": "N"
+}

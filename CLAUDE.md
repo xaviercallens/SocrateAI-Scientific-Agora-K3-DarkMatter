@@ -136,6 +136,14 @@ contradicts it, the document carries (or needs) a dated correction note.
     (D31′):** no ranking run is allowed before the v1.0 freeze, C4/C5 have no checkers, and s7/s10 tie on every hard gate.
     `autoevolve/run_ranking.py`, named by the autoevolve skill, does not exist (rule 4). Reversible by one T0 sentence.
 
+14. **K3×K3 is ADOPTED as a second compactification model, narrowly (D36′, 2026-11-29, T0's own sentence "go for 2";
+    `briefs/T0_DECISIONS_2026_11_29_STREAM2_DELEGATED.md`).** M-theory on S₁×S₂ with G-flux (Aspinwall–Kallosh; in the F-theory
+    limit, type IIB on K3×(T²/ℤ₂)) may be studied in this repo, and for **that model** the tadpole n_M2 + ½G² = 24 is posable.
+    Twisted-Weierstrass stays the PRIMARY route for the cooper families (item 6). **Item 4 is otherwise unchanged:** F5b stands,
+    S3-00 §2(b) is not re-opened for the cooper fourfold, no observable or coefficient may be written. `KK1_K3xK3_FLUX_CENSUS.json`
+    is a **record**: never a gate, never scored; its base-rate block (every class with D ≤ 24 occurs) is part of any citation of
+    it. The partner surface of a selected candidate is not specified by anything in the program. Reversible by one T0 sentence.
+
 ## Escalation
 Anything touching a pinned document, a frozen criterion, or this ledger is T0-owned
 (Xavier): write a brief in `briefs/` and flag it instead of improvising.

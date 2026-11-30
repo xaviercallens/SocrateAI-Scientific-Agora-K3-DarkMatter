@@ -1,0 +1,954 @@
+{
+  "certificate": "KK3_HETEROTIC_NARAIN_DUAL_SCALE",
+  "work_package": "WP-KK3 (under D36', 2026-11-29; a record, not a gate; never scored)",
+  "checker": "checkers/check_KK3_heterotic_narain_dual_scale.py",
+  "checker_sha256": "d0ae9475c583a69e1d9feaedd0967a3a39848eb395f407137d302ea4db8b21f4",
+  "tier": "B for the arithmetic (exact; matrices vs closed form; orbit minimum controlled by brute force); L for the dictionary (BKW eqs. (92)-(96)); A, cited, for the bound itself (LeanMaster DualScaleStream2.DualScale); the physical reading of any number here is C",
+  "inputs": {
+    "sha256": {
+      "data/certificates/KK1_K3xK3_FLUX_CENSUS.json": "14b6716cdaafcd7700fca567f7ea90f3e95e431b06151e945ff92bf5cb6574aa"
+    }
+  },
+  "result": {
+    "n_classes": 34,
+    "bound": 4,
+    "classes_saturating_the_bound": [
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "smallest_values": [
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        "4"
+      ],
+      [
+        [
+          1,
+          0,
+          2
+        ],
+        "9/2"
+      ],
+      [
+        [
+          2,
+          0,
+          2
+        ],
+        "5"
+      ],
+      [
+        [
+          1,
+          1,
+          2
+        ],
+        "36/7"
+      ],
+      [
+        [
+          1,
+          0,
+          3
+        ],
+        "16/3"
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        "16/3"
+      ]
+    ],
+    "table": [
+      {
+        "form": [
+          1,
+          0,
+          1
+        ],
+        "bkw_notation": [
+          1,
+          0,
+          1
+        ],
+        "Q": 4,
+        "tau_H": "(0 + 1/2 sqrt(-4))",
+        "rho_H": "(0 + 1/2 sqrt(-4))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-4))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-4))",
+        "vol_T2_over_ls2_squared": "1",
+        "trH_in_BKW_frame": "4",
+        "trH_orbit_minimum": "4",
+        "excess_over_bound": "0",
+        "saturates_bound": true,
+        "tau_at_orbifold_point": true,
+        "rho_at_orbifold_point": true
+      },
+      {
+        "form": [
+          1,
+          0,
+          2
+        ],
+        "bkw_notation": [
+          2,
+          0,
+          1
+        ],
+        "Q": 8,
+        "tau_H": "(0 + 1/2 sqrt(-8))",
+        "rho_H": "(0 + 1/2 sqrt(-8))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-8))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-8))",
+        "vol_T2_over_ls2_squared": "2",
+        "trH_in_BKW_frame": "9/2",
+        "trH_orbit_minimum": "9/2",
+        "excess_over_bound": "1/2",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          0,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          0,
+          1
+        ],
+        "Q": 12,
+        "tau_H": "(0 + 1/2 sqrt(-12))",
+        "rho_H": "(0 + 1/2 sqrt(-12))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-12))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-12))",
+        "vol_T2_over_ls2_squared": "3",
+        "trH_in_BKW_frame": "16/3",
+        "trH_orbit_minimum": "16/3",
+        "excess_over_bound": "4/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          0,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          0,
+          1
+        ],
+        "Q": 16,
+        "tau_H": "(0 + 1/2 sqrt(-16))",
+        "rho_H": "(0 + 1/2 sqrt(-16))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-16))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-16))",
+        "vol_T2_over_ls2_squared": "4",
+        "trH_in_BKW_frame": "25/4",
+        "trH_orbit_minimum": "25/4",
+        "excess_over_bound": "9/4",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          0,
+          5
+        ],
+        "bkw_notation": [
+          5,
+          0,
+          1
+        ],
+        "Q": 20,
+        "tau_H": "(0 + 1/2 sqrt(-20))",
+        "rho_H": "(0 + 1/2 sqrt(-20))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-20))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-20))",
+        "vol_T2_over_ls2_squared": "5",
+        "trH_in_BKW_frame": "36/5",
+        "trH_orbit_minimum": "36/5",
+        "excess_over_bound": "16/5",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          0,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          0,
+          1
+        ],
+        "Q": 24,
+        "tau_H": "(0 + 1/2 sqrt(-24))",
+        "rho_H": "(0 + 1/2 sqrt(-24))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-24))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-24))",
+        "vol_T2_over_ls2_squared": "6",
+        "trH_in_BKW_frame": "49/6",
+        "trH_orbit_minimum": "49/6",
+        "excess_over_bound": "25/6",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          1,
+          1
+        ],
+        "bkw_notation": [
+          1,
+          1,
+          1
+        ],
+        "Q": 3,
+        "tau_H": "(-1/2 + 1/2 sqrt(-3))",
+        "rho_H": "(-1/2 + 1/2 sqrt(-3))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-3))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-3))",
+        "vol_T2_over_ls2_squared": "3/4",
+        "trH_in_BKW_frame": "16/3",
+        "trH_orbit_minimum": "16/3",
+        "excess_over_bound": "4/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": true,
+        "rho_at_orbifold_point": true
+      },
+      {
+        "form": [
+          1,
+          1,
+          2
+        ],
+        "bkw_notation": [
+          2,
+          -1,
+          1
+        ],
+        "Q": 7,
+        "tau_H": "(1/2 + 1/2 sqrt(-7))",
+        "rho_H": "(1/2 + 1/2 sqrt(-7))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-7))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-7))",
+        "vol_T2_over_ls2_squared": "7/4",
+        "trH_in_BKW_frame": "36/7",
+        "trH_orbit_minimum": "36/7",
+        "excess_over_bound": "8/7",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          1,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          -1,
+          1
+        ],
+        "Q": 11,
+        "tau_H": "(1/2 + 1/2 sqrt(-11))",
+        "rho_H": "(1/2 + 1/2 sqrt(-11))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-11))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-11))",
+        "vol_T2_over_ls2_squared": "11/4",
+        "trH_in_BKW_frame": "64/11",
+        "trH_orbit_minimum": "64/11",
+        "excess_over_bound": "20/11",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          1,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          -1,
+          1
+        ],
+        "Q": 15,
+        "tau_H": "(1/2 + 1/2 sqrt(-15))",
+        "rho_H": "(1/2 + 1/2 sqrt(-15))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-15))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-15))",
+        "vol_T2_over_ls2_squared": "15/4",
+        "trH_in_BKW_frame": "20/3",
+        "trH_orbit_minimum": "20/3",
+        "excess_over_bound": "8/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          1,
+          5
+        ],
+        "bkw_notation": [
+          5,
+          -1,
+          1
+        ],
+        "Q": 19,
+        "tau_H": "(1/2 + 1/2 sqrt(-19))",
+        "rho_H": "(1/2 + 1/2 sqrt(-19))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-19))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-19))",
+        "vol_T2_over_ls2_squared": "19/4",
+        "trH_in_BKW_frame": "144/19",
+        "trH_orbit_minimum": "144/19",
+        "excess_over_bound": "68/19",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          1,
+          1,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          -1,
+          1
+        ],
+        "Q": 23,
+        "tau_H": "(1/2 + 1/2 sqrt(-23))",
+        "rho_H": "(1/2 + 1/2 sqrt(-23))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-23))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-23))",
+        "vol_T2_over_ls2_squared": "23/4",
+        "trH_in_BKW_frame": "196/23",
+        "trH_orbit_minimum": "196/23",
+        "excess_over_bound": "104/23",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          -1,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          1,
+          2
+        ],
+        "Q": 23,
+        "tau_H": "(-1/4 + 1/4 sqrt(-23))",
+        "rho_H": "(-1/2 + 1/2 sqrt(-23))",
+        "tau_H_reduced": "(-1/4 + 1/4 sqrt(-23))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-23))",
+        "vol_T2_over_ls2_squared": "23/4",
+        "trH_in_BKW_frame": "140/23",
+        "trH_orbit_minimum": "140/23",
+        "excess_over_bound": "48/23",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          0,
+          2
+        ],
+        "bkw_notation": [
+          2,
+          0,
+          2
+        ],
+        "Q": 16,
+        "tau_H": "(0 + 1/4 sqrt(-16))",
+        "rho_H": "(0 + 1/2 sqrt(-16))",
+        "tau_H_reduced": "(0 + 1/4 sqrt(-16))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-16))",
+        "vol_T2_over_ls2_squared": "4",
+        "trH_in_BKW_frame": "5",
+        "trH_orbit_minimum": "5",
+        "excess_over_bound": "1",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          0,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          0,
+          2
+        ],
+        "Q": 24,
+        "tau_H": "(0 + 1/4 sqrt(-24))",
+        "rho_H": "(0 + 1/2 sqrt(-24))",
+        "tau_H_reduced": "(0 + 1/4 sqrt(-24))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-24))",
+        "vol_T2_over_ls2_squared": "6",
+        "trH_in_BKW_frame": "35/6",
+        "trH_orbit_minimum": "35/6",
+        "excess_over_bound": "11/6",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          0,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          0,
+          2
+        ],
+        "Q": 32,
+        "tau_H": "(0 + 1/4 sqrt(-32))",
+        "rho_H": "(0 + 1/2 sqrt(-32))",
+        "tau_H_reduced": "(0 + 1/4 sqrt(-32))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-32))",
+        "vol_T2_over_ls2_squared": "8",
+        "trH_in_BKW_frame": "27/4",
+        "trH_orbit_minimum": "27/4",
+        "excess_over_bound": "11/4",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          0,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          0,
+          2
+        ],
+        "Q": 48,
+        "tau_H": "(0 + 1/4 sqrt(-48))",
+        "rho_H": "(0 + 1/2 sqrt(-48))",
+        "tau_H_reduced": "(0 + 1/4 sqrt(-48))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-48))",
+        "vol_T2_over_ls2_squared": "12",
+        "trH_in_BKW_frame": "26/3",
+        "trH_orbit_minimum": "26/3",
+        "excess_over_bound": "14/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          1,
+          2
+        ],
+        "bkw_notation": [
+          2,
+          1,
+          2
+        ],
+        "Q": 15,
+        "tau_H": "(-1/4 + 1/4 sqrt(-15))",
+        "rho_H": "(-1/2 + 1/2 sqrt(-15))",
+        "tau_H_reduced": "(1/4 + 1/4 sqrt(-15))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-15))",
+        "vol_T2_over_ls2_squared": "15/4",
+        "trH_in_BKW_frame": "16/3",
+        "trH_orbit_minimum": "16/3",
+        "excess_over_bound": "4/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          2,
+          2
+        ],
+        "bkw_notation": [
+          2,
+          2,
+          2
+        ],
+        "Q": 12,
+        "tau_H": "(-1/2 + 1/4 sqrt(-12))",
+        "rho_H": "(-1 + 1/2 sqrt(-12))",
+        "tau_H_reduced": "(1/2 + 1/4 sqrt(-12))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-12))",
+        "vol_T2_over_ls2_squared": "3",
+        "trH_in_BKW_frame": "20/3",
+        "trH_orbit_minimum": "16/3",
+        "excess_over_bound": "4/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          2,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          -2,
+          2
+        ],
+        "Q": 20,
+        "tau_H": "(1/2 + 1/4 sqrt(-20))",
+        "rho_H": "(1 + 1/2 sqrt(-20))",
+        "tau_H_reduced": "(1/2 + 1/4 sqrt(-20))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-20))",
+        "vol_T2_over_ls2_squared": "5",
+        "trH_in_BKW_frame": "7",
+        "trH_orbit_minimum": "6",
+        "excess_over_bound": "2",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          2,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          -2,
+          2
+        ],
+        "Q": 28,
+        "tau_H": "(1/2 + 1/4 sqrt(-28))",
+        "rho_H": "(1 + 1/2 sqrt(-28))",
+        "tau_H_reduced": "(1/2 + 1/4 sqrt(-28))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-28))",
+        "vol_T2_over_ls2_squared": "7",
+        "trH_in_BKW_frame": "54/7",
+        "trH_orbit_minimum": "48/7",
+        "excess_over_bound": "20/7",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          2,
+          2,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          -2,
+          2
+        ],
+        "Q": 44,
+        "tau_H": "(1/2 + 1/4 sqrt(-44))",
+        "rho_H": "(1 + 1/2 sqrt(-44))",
+        "tau_H_reduced": "(1/2 + 1/4 sqrt(-44))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-44))",
+        "vol_T2_over_ls2_squared": "11",
+        "trH_in_BKW_frame": "104/11",
+        "trH_orbit_minimum": "96/11",
+        "excess_over_bound": "52/11",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          3,
+          0,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          0,
+          3
+        ],
+        "Q": 36,
+        "tau_H": "(0 + 1/6 sqrt(-36))",
+        "rho_H": "(0 + 1/2 sqrt(-36))",
+        "tau_H_reduced": "(0 + 1/6 sqrt(-36))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-36))",
+        "vol_T2_over_ls2_squared": "9",
+        "trH_in_BKW_frame": "20/3",
+        "trH_orbit_minimum": "20/3",
+        "excess_over_bound": "8/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          3,
+          0,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          0,
+          3
+        ],
+        "Q": 72,
+        "tau_H": "(0 + 1/6 sqrt(-72))",
+        "rho_H": "(0 + 1/2 sqrt(-72))",
+        "tau_H_reduced": "(0 + 1/6 sqrt(-72))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-72))",
+        "vol_T2_over_ls2_squared": "18",
+        "trH_in_BKW_frame": "19/2",
+        "trH_orbit_minimum": "19/2",
+        "excess_over_bound": "11/2",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          3,
+          3,
+          3
+        ],
+        "bkw_notation": [
+          3,
+          3,
+          3
+        ],
+        "Q": 27,
+        "tau_H": "(-1/2 + 1/6 sqrt(-27))",
+        "rho_H": "(-3/2 + 1/2 sqrt(-27))",
+        "tau_H_reduced": "(1/2 + 1/6 sqrt(-27))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-27))",
+        "vol_T2_over_ls2_squared": "27/4",
+        "trH_in_BKW_frame": "80/9",
+        "trH_orbit_minimum": "64/9",
+        "excess_over_bound": "28/9",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          3,
+          3,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          -3,
+          3
+        ],
+        "Q": 63,
+        "tau_H": "(1/2 + 1/6 sqrt(-63))",
+        "rho_H": "(3/2 + 1/2 sqrt(-63))",
+        "tau_H_reduced": "(1/2 + 1/6 sqrt(-63))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-63))",
+        "vol_T2_over_ls2_squared": "63/4",
+        "trH_in_BKW_frame": "76/7",
+        "trH_orbit_minimum": "68/7",
+        "excess_over_bound": "40/7",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          4,
+          0,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          0,
+          4
+        ],
+        "Q": 64,
+        "tau_H": "(0 + 1/8 sqrt(-64))",
+        "rho_H": "(0 + 1/2 sqrt(-64))",
+        "tau_H_reduced": "(0 + 1/8 sqrt(-64))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-64))",
+        "vol_T2_over_ls2_squared": "16",
+        "trH_in_BKW_frame": "17/2",
+        "trH_orbit_minimum": "17/2",
+        "excess_over_bound": "9/2",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          4,
+          4,
+          4
+        ],
+        "bkw_notation": [
+          4,
+          4,
+          4
+        ],
+        "Q": 48,
+        "tau_H": "(-1/2 + 1/8 sqrt(-48))",
+        "rho_H": "(-2 + 1/2 sqrt(-48))",
+        "tau_H_reduced": "(1/2 + 1/8 sqrt(-48))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-48))",
+        "vol_T2_over_ls2_squared": "12",
+        "trH_in_BKW_frame": "34/3",
+        "trH_orbit_minimum": "26/3",
+        "excess_over_bound": "14/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          5,
+          0,
+          5
+        ],
+        "bkw_notation": [
+          5,
+          0,
+          5
+        ],
+        "Q": 100,
+        "tau_H": "(0 + 1/10 sqrt(-100))",
+        "rho_H": "(0 + 1/2 sqrt(-100))",
+        "tau_H_reduced": "(0 + 1/10 sqrt(-100))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-100))",
+        "vol_T2_over_ls2_squared": "25",
+        "trH_in_BKW_frame": "52/5",
+        "trH_orbit_minimum": "52/5",
+        "excess_over_bound": "32/5",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          5,
+          5,
+          5
+        ],
+        "bkw_notation": [
+          5,
+          5,
+          5
+        ],
+        "Q": 75,
+        "tau_H": "(-1/2 + 1/10 sqrt(-75))",
+        "rho_H": "(-5/2 + 1/2 sqrt(-75))",
+        "tau_H_reduced": "(1/2 + 1/10 sqrt(-75))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-75))",
+        "vol_T2_over_ls2_squared": "75/4",
+        "trH_in_BKW_frame": "208/15",
+        "trH_orbit_minimum": "32/3",
+        "excess_over_bound": "20/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          6,
+          0,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          0,
+          6
+        ],
+        "Q": 144,
+        "tau_H": "(0 + 1/12 sqrt(-144))",
+        "rho_H": "(0 + 1/2 sqrt(-144))",
+        "tau_H_reduced": "(0 + 1/12 sqrt(-144))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-144))",
+        "vol_T2_over_ls2_squared": "36",
+        "trH_in_BKW_frame": "37/3",
+        "trH_orbit_minimum": "37/3",
+        "excess_over_bound": "25/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          6,
+          6,
+          6
+        ],
+        "bkw_notation": [
+          6,
+          6,
+          6
+        ],
+        "Q": 108,
+        "tau_H": "(-1/2 + 1/12 sqrt(-108))",
+        "rho_H": "(-3 + 1/2 sqrt(-108))",
+        "tau_H_reduced": "(1/2 + 1/12 sqrt(-108))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-108))",
+        "vol_T2_over_ls2_squared": "27",
+        "trH_in_BKW_frame": "148/9",
+        "trH_orbit_minimum": "112/9",
+        "excess_over_bound": "76/9",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          7,
+          7,
+          7
+        ],
+        "bkw_notation": [
+          7,
+          7,
+          7
+        ],
+        "Q": 147,
+        "tau_H": "(-1/2 + 1/14 sqrt(-147))",
+        "rho_H": "(-7/2 + 1/2 sqrt(-147))",
+        "tau_H_reduced": "(1/2 + 1/14 sqrt(-147))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-147))",
+        "vol_T2_over_ls2_squared": "147/4",
+        "trH_in_BKW_frame": "400/21",
+        "trH_orbit_minimum": "304/21",
+        "excess_over_bound": "220/21",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      },
+      {
+        "form": [
+          8,
+          8,
+          8
+        ],
+        "bkw_notation": [
+          8,
+          8,
+          8
+        ],
+        "Q": 192,
+        "tau_H": "(-1/2 + 1/16 sqrt(-192))",
+        "rho_H": "(-4 + 1/2 sqrt(-192))",
+        "tau_H_reduced": "(1/2 + 1/16 sqrt(-192))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-192))",
+        "vol_T2_over_ls2_squared": "48",
+        "trH_in_BKW_frame": "65/3",
+        "trH_orbit_minimum": "49/3",
+        "excess_over_bound": "37/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": false,
+        "rho_at_orbifold_point": false
+      }
+    ],
+    "selected_candidates": {
+      "cooper_s10": {
+        "form": [
+          1,
+          0,
+          1
+        ],
+        "bkw_notation": [
+          1,
+          0,
+          1
+        ],
+        "Q": 4,
+        "tau_H": "(0 + 1/2 sqrt(-4))",
+        "rho_H": "(0 + 1/2 sqrt(-4))",
+        "tau_H_reduced": "(0 + 1/2 sqrt(-4))",
+        "rho_H_reduced": "(0 + 1/2 sqrt(-4))",
+        "vol_T2_over_ls2_squared": "1",
+        "trH_in_BKW_frame": "4",
+        "trH_orbit_minimum": "4",
+        "excess_over_bound": "0",
+        "saturates_bound": true,
+        "tau_at_orbifold_point": true,
+        "rho_at_orbifold_point": true
+      },
+      "cooper_s7": {
+        "form": [
+          1,
+          1,
+          1
+        ],
+        "bkw_notation": [
+          1,
+          1,
+          1
+        ],
+        "Q": 3,
+        "tau_H": "(-1/2 + 1/2 sqrt(-3))",
+        "rho_H": "(-1/2 + 1/2 sqrt(-3))",
+        "tau_H_reduced": "(1/2 + 1/2 sqrt(-3))",
+        "rho_H_reduced": "(1/2 + 1/2 sqrt(-3))",
+        "vol_T2_over_ls2_squared": "3/4",
+        "trH_in_BKW_frame": "16/3",
+        "trH_orbit_minimum": "16/3",
+        "excess_over_bound": "4/3",
+        "saturates_bound": false,
+        "tau_at_orbifold_point": true,
+        "rho_at_orbifold_point": true
+      }
+    },
+    "verdict": "BOUND HOLDS ON EVERY CLASS; SATURATED EXACTLY AT T_X = (1, 0, 1), tau_H = rho_H = i"
+  },
+  "not_claimed": [
+    "that the flux vacuum has this heterotic dual: BKW state the dictionary for F-theory on K3 x K3 WITHOUT a four-form background; with flux the heterotic duals are not of this form",
+    "frame independence: the dictionary is for one elliptic fibration (both E8 unbroken); another frame gives another (tau, rho) for the same surface -- only T_X is frame independent",
+    "that the flux selects the saturating class: the census contains every class of small discriminant, and the saturating class is one of them",
+    "any ordering of the two C6-selected candidates: their two numbers are recorded side by side and not compared (ledger items 8, 9, 13)",
+    "any identification of the heterotic T^2 with E or E' of Reading S (D29' stands)",
+    "any dynamical statement: nothing here is a potential, a minimum of an energy, or a stabilization",
+    "any observable; F5b is not lifted (ledger items 4, 14)"
+  ],
+  "generated_by": "Claude (Fable 5.2), Stream 2, 2026-11-29",
+  "verified_by": "checkers/test_KK3_heterotic_narain_dual_scale_controls.py",
+  "reviewed_by": "N"
+}
