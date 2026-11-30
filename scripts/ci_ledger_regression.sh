@@ -43,6 +43,9 @@ COMMANDS=(
   # papers (added 2026-10-08: the TODO regression block lists these, but this runner never read that block)
   "scripts/render_paper_tables.py --check"
   "scripts/render_kk_paper.py --check"
+  "scripts/render_kk2_paper.py --check"
+  "scripts/check_paper_tier_language.py papers/stream2_k3xk3_narain_frames_range_2026_11_30.tex"
+  "scripts/check_tier_language.py papers/stream2_k3xk3_narain_frames_range_2026_11_30.tex"
   "scripts/check_paper_tier_language.py papers/stream2_k3xk3_flux_census_narain_2026_11_29.tex"
   "scripts/check_tier_language.py papers/stream2_k3xk3_flux_census_narain_2026_11_29.tex"
   "scripts/check_paper_tier_language.py --selftest"

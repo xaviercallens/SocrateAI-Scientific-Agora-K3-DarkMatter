@@ -1,0 +1,333 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+\hypersetup{colorlinks=true, linkcolor=blue, citecolor=red, urlcolor=cyan,
+  pdftitle={The dual-scale quantity at the Narain points of T^2: frame dependence, a maximizer theorem, the orientifold frame, and bounds on the intrinsic minimum},
+  pdfauthor={Xavier Callens and the SocrateAI Scientific Agora Collaboration}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\tierA}{\colorbox{green!12}{\textsf{\scriptsize Tier A --- kernel-checked, cited}}}
+\newcommand{\tierB}{\colorbox{yellow!20}{\textsf{\scriptsize Tier B --- computed exactly, with controls}}}
+\newcommand{\tierBp}{\colorbox{yellow!20}{\textsf{\scriptsize Tier B --- written proof, not kernel-checked}}}
+\newcommand{\tierL}{\colorbox{blue!10}{\textsf{\scriptsize Tier L --- literature}}}
+\newcommand{\tierC}{\colorbox{orange!15}{\textsf{\scriptsize Tier C --- physical reading, not claimed}}}
+\newcommand{\trH}{\operatorname{tr}\mathcal{H}}
+\newtcolorbox{scopebox}{colback=gray!5, colframe=gray!45, boxrule=0.4pt, arc=1pt, left=6pt, right=6pt, top=3pt, bottom=3pt,
+  fonttitle=\bfseries\small, title={Scope}}
+\newtcolorbox{headlinebox}{colback=red!4, colframe=red!45!black, boxrule=0.5pt, arc=1pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+  fonttitle=\bfseries\small, title={Results}}
+
+\input{tables/kk2_facts}
+
+\title{\Large \textbf{The dual-scale quantity at the Narain points of $T^2$:}\\[0.2em]
+\textbf{frame dependence, a maximizer theorem, the orientifold frame,}\\[0.2em]
+\textbf{and bounds on the intrinsic minimum}\\[0.4em]
+\large Part II of ``Flux vacua on $K3\times K3$, products of CM elliptic curves, and the dual-scale bound at the heterotic Narain point''}
+\author{\textbf{Xavier Callens} \and \textbf{SocrateAI Scientific Agora Collaboration} \\[0.3em]
+\textit{Stream 2 --- Selection \& Geometry}}
+\date{2026-11-30 \quad (preprint; not reviewed)}
+
+\begin{document}
+\maketitle
+
+\begin{scopebox}
+This report is exact mathematics. Each result carries the tier of its evidence. It continues Part I (same record), which
+evaluates the $O(2,2)$ generalized-metric trace $\trH$ at one Narain point per attractive $K3$ surface. Nothing here is a
+prediction, a selection of a vacuum, a moduli-stabilization result or an observable; every physical reading is \tierC.
+Proofs written for this report were refereed by the orchestrating model session and checked on finite windows by independent
+code; they have not been read by an independent mathematician and are not kernel-checked.
+\end{scopebox}
+
+\begin{abstract}
+Part I evaluated $\trH$ at the Narain point attached to a $K3$ surface by a published dictionary, in one duality frame. We ask what
+the quantity does at \emph{all} the Narain points of $T^2$ without Wilson lines that carry the same positive-plane lattice $T$.
+Those points are the products $E_1\times E_2$ of CM elliptic curves with $T(E_1\times E_2)=T$, and
+$\trH=d(\tau_1)\,d(\tau_2)$. (i) On the \KKfourClasses{} classes of the flux census, \KKfourMulti{} have several points, and on every
+class the dictionary's frame gives the \emph{maximum} of $\trH$. (ii) We prove that this holds for every lattice (Theorem~\ref{thm:S2}):
+the standard product is the unique maximizer, with a sharp constant. (iii) In the orientifold frame with the Wilson lines of Sen, the
+neutral lattice is $U(2)\oplus U(2)$, the Kähler modulus is rescaled by $2$, and the surface at the self-dual point is
+$\mathrm{Km}(E_i\times E_i)$ rather than the surface with $T_X=\langle2\rangle\oplus\langle2\rangle$. (iv) The intrinsic minimum $D^*(T)$
+satisfies $D^*(T)\ge4+4/\det T$ for $T\ne(1,0,1)$, with equality exactly on two infinite families; so $\langle2\rangle\oplus\langle2\rangle$
+is \emph{not} isolated: other lattices come arbitrarily close to $4$. And $D^*$ does not tend to $4$ as $\det T$ grows. We also correct
+a sentence of Part I that could be read as a gap above $4$.
+\end{abstract}
+
+\section{Setting \tierL\ \tierB}\label{sec:setting}
+
+\paragraph{Points of $T^2$ moduli.} \tierL\ A point $(\tau,\rho)$ of the Narain moduli space of $T^2$ without Wilson lines is the
+positive $2$-plane spanned by the real and imaginary parts of $(1,\rho,\tau,\tau\rho)$ in $U\oplus U$. \tierB\ Inside
+$\Lambda^2\mathbb{Z}^4$ with the wedge pairing, $U\oplus U$ is spanned by $e_{13},e_{14},e_{23},e_{24}$, and that vector is the period of
+$dz_1\wedge dz_2$ on $E_\tau\times E_\rho$. The lattice of integral points of the positive plane is therefore the transcendental lattice
+$T(E_\tau\times E_\rho)$. Hence
+\[
+\{\text{rational Narain points with positive-plane lattice }T\}=\{E_1\times E_2:\;T(E_1\times E_2)=T\}.
+\]
+The right-hand side is what Part I enumerates (Section~3 there; complete in a window by Laface's Proposition~4.3~\cite{Laface}). The
+point of the dictionary of Braun, Kimura and Watari~\cite{BKW}, $(\tau_X,c\,\tau_X)$, is one element of the set: the Shioda--Mitani
+\emph{standard product}. Every other element is another frame in which the same lattice $T_X$ is the positive-plane lattice of the torus.
+
+\paragraph{The quantity.} With reduced forms $[A_j,B_j,C_j]$ of the two curves, of conductors $f_j$ in the field $K$,
+\begin{equation}\label{eq:trH}
+\trH=d(\tau_1)\,d(\tau_2)=\frac{4\,(A_1+C_1)(A_2+C_2)}{f_1f_2\,|d_K|},\qquad d(z)=\frac{1+|z|^2}{\mathrm{Im}\,z}.
+\end{equation}
+The first equality is Part I, Proposition~1; the closed form is compared with the generalized-metric matrices on every product. On each of
+the \KKfourClasses{} classes of the census, the value at the dictionary's point is required to be the value at one of the products
+found here, and it is, on all \KKfourClasses{}: two unrelated routes give the same number. By the Tier~A inequality cited in Part I,
+$\trH\ge\KKfourBound$ everywhere, with equality iff $\tau_1=\tau_2=i$.
+
+\paragraph{Definitions.} A form $(A,B,C)$ is $Ax^2+Bxy+Cy^2$ with $D=4AC-B^2>0$; it is reduced if $|B|\le A\le C$; $S:=A+C$ of the
+reduced form. $D^*(T):=\min\trH$ over the Narain points with positive-plane lattice $T$. $P_D$ denotes the principal form of
+determinant $D$. For $T=m\,Q_0$ with $Q_0$ primitive of determinant $D_0=f_0^2|d_K|$, a point is a pair of primitive classes of
+conductors $f_0g_1,f_0g_2$ with $g_1g_2=m$, $\gcd(g_1,g_2)=1$ and product class $c^{\pm1}$ in the class group of conductor $f_0$.
+This description is \tierL\ (Shioda--Mitani Prop.~4.5, as quoted in~\cite{Laface}; Laface Prop.~4.3), confirmed by computation on every
+lattice of the windows below.
+
+\section{Frame dependence and the maximizer \tierB}\label{sec:frames}
+
+\begin{headlinebox}
+Of the \KKfourClasses{} classes of the census, \KKfourMulti{} have several Narain points, and on exactly those the dictionary's frame is not
+the minimum; on \emph{every} class it is the maximum. The same holds on all \KKfiveLattices{} lattices with $\det T\le\KKfiveWindow$ (of which
+\KKfiveMulti{} have several points), and Theorem~\ref{thm:S2} gives it for all lattices, with a written proof.
+\end{headlinebox}
+
+\begin{table}[ht]\centering\small
+\input{tables/kk2_frames}
+\caption{Census classes with several points, ordered by the ratio of the standard-frame value to the intrinsic minimum $D^*(T)$.
+Generated from the certificate.}\label{tab:frames}
+\end{table}
+
+\paragraph{S1: a common denominator (exact).} For $T=mQ_0$ every product has $f_1f_2=m f_0^2$ (Shioda--Mitani Prop.~4.5 as quoted
+in~\cite{Laface}), so in~\eqref{eq:trH} the denominator is the same at all points of $T$ and $\trH\propto S_1S_2$. Asserted on all
+\KKfiveLattices{} lattices of the window. Over the window the ratio of the maximum to the minimum grows with the determinant; its largest
+value is $\KKfiveMaxRatio\approx\KKfiveMaxRatioDec$ at $\KKfiveMaxRatioAt$ (and at $(1,0,72)$).
+
+\begin{theorem}[S2]\label{thm:S2} \tierBp\ For every admissible pair $(a_1,a_2)$ of classes of $T$,
+\[
+S(a_1)\,S(a_2)\ \le\ S(Q_0)\,S(P_{m^2D_0}),
+\]
+with equality iff $\{a_1,a_2\}=\{c^{\pm1},P_{m^2D_0}\}$, the standard product. Consequently (given the Tier~L description of the points)
+$\trH$ is maximal exactly at the standard product among the Narain points of $T^2$ with positive-plane lattice $T$.
+\end{theorem}
+
+\emph{Structure of the proof.} Put $f(t)=t+D/(4t)$, $g(t)=5t/4+D/(4t)$.
+\emph{L1} (reduced forms): $A$ is the least non-zero value of the form; $3A^2\le D$; $f(A)\le S\le g(A)$; $S\ge\sqrt D$; $A=1$ iff the class
+is principal; $4S(P_D)=4+D+\beta$ with $\beta=1$ iff $D$ is odd.
+\emph{L2}: for classes $a,b$ of one determinant, $A_{ab}\le A_aA_b$ (forms are $N(\xi)/N(I)$ on invertible ideals and composition is ideal
+multiplication, so $ab$ represents $A_aA_b$).
+\emph{PRIM}: for classes of one determinant, $S(a)S(b)\le S(ab)S(P)$ with equality iff $a$ or $b$ is principal. When neither is principal,
+$S(a)S(b)\le g(\alpha)g(\beta)$ with $\alpha=A_a,\beta=A_b\ge2$, and two cases ($\alpha\beta\le\sqrt D/2$ or not) close the inequality
+analytically for $D\ge\KKsixThreshold$; the range $D<\KKsixThreshold$ is closed by exhaustive exact enumeration.
+\emph{LA}: for $g\ge2$, $a$ reduced primitive of determinant $g^2D$ and $\bar a$ of determinant $D$ with $A_{\bar a}\le A_a$,
+$S(a)S(P_D)\le S(\bar a)S(P_{g^2D})$; its hypothesis holds for the conductor map $a\mapsto a\cdot\mathcal{O}_{f_0}$ because the form of an
+ideal is the restriction of the form of its extension to a sublattice.
+\emph{LB}: for coprime $g_1,g_2$, $S(P_{g_1^2x})S(P_{g_2^2x})\le S(P_x)S(P_{(g_1g_2)^2x})$, equality iff $g_1=1$ or $g_2=1$.
+\emph{Assembly}: $S(a_1)S(a_2)\le S(c)\,S(P_{g_1^2D_0})S(P_{g_2^2D_0})/S(P_{D_0})\le S(c)\,S(P_{m^2D_0})$ by LA, PRIM in the class group of
+conductor $f_0$, and LB; equality forces every step to be an equality, which gives the standard pair. The constant $S(P)$ cannot be
+improved: for $D\equiv15\pmod{16}$ and $a=b=(2,1,(D+1)/8)$ the two sides have ratio $(D+17)^2/((D+65)(D+5))<1$, tending to $1$.
+The line-by-line proof is in the work-package brief WP-KK6 in the archive.
+
+\paragraph{What was computed, independently of the proof.} Table~\ref{tab:s2checks} lists the finite checks of the independent checker
+(period lattices, not Dirichlet composition). The checker also refuses the finite remainder if its window stops short, and its
+controls show that the split at $D=\KKsixThreshold$ is where the analytic bound puts it.
+
+\begin{table}[ht]\centering\footnotesize
+\begin{tabular}{p{6.4cm}p{3.0cm}p{6.0cm}}
+\toprule item & window & count \\ \midrule
+L1 on reduced primitive forms & $D\le\KKsixLoneD$ & \KKsixLone \\
+PRIM and L2 (product classes from period lattices) & $D\le\KKsixPrimD$ & \KKsixPrim{} pairs, 0 violations \\
+PRIM, case 1 / case 2 inequalities as used & $D\le\KKsixCasesD$ & \KKsixCaseOne{} / \KKsixCaseTwo \\
+LA, every pair with $A_{\bar a}\le A_a$ & $g^2D\le\KKsixLAwin$ & \KKsixLA \\
+LB & $x\le\KKsixLBx$, $g\le\KKsixLBg$ & \KKsixLB \\
+Theorem~\ref{thm:S2} on all lattices & $\det T\le\KKsixFull$ & \KKsixLattices{} lattices (\KKsixNonPrim{} non-primitive), \KKsixPoints{} points \\
+Sharpness family & $D\le\KKsixSharpD$ & \KKsixSharp{} rows \\
+\bottomrule
+\end{tabular}
+\caption{Checks behind Theorem~\ref{thm:S2}, from the certificate; \KKcontrolsSix{} control statements. The tightest non-trivial PRIM pair
+has ratio $\KKsixTightRatio$ at $D=\KKsixTightD$.}\label{tab:s2checks}
+\end{table}
+
+\begin{remark}[Geometric restatement]
+For reduced $\tau$, $S/\sqrt D=\cosh\operatorname{dist}(\tau,i)$, so
+\[\trH=4\cosh d(i,\tau_1)\,\cosh d(i,\tau_2),\]
+and Theorem~\ref{thm:S2}
+says that the pair containing the highest CM point---the principal class of the largest conductor---maximizes the product of the
+hyperbolic cosines of the distances to $i$. The dictionary's frame is, for this quantity, the least favourable one; that is not a
+selection of a frame.
+\end{remark}
+
+\section{The orientifold frame \tierB\ / \tierC}\label{sec:orientifold}
+
+\paragraph{Inputs \tierL.} In the orientifold limit of F-theory, the type~IIB axio-dilaton is mapped to the Kähler modulus of the
+$SO(32)$ heterotic string on $T^2$, which carries the Wilson lines $U_8=\mathrm{diag}(-\mathbf{1}_8,-\mathbf{1}_8,\mathbf{1}_8,\mathbf{1}_8)$,
+$U_9=\mathrm{diag}(-\mathbf{1}_8,\mathbf{1}_8,-\mathbf{1}_8,\mathbf{1}_8)$, i.e.\ the shifts $A_8=(\tfrac12^8,0^8)$, $A_9=(\tfrac12^4,0^4,\tfrac12^4,0^4)$ of the Cartan
+torus~\cite[eq.~(3.18)]{Sen}. For $S_2=\mathrm{Km}(C\times C')$ the axio-dilaton is the modulus of $C'$~\cite{AK}. The Narain lattice is
+$\Gamma_{2,18}=U\oplus U\oplus\Gamma_{16}(-1)$ with the standard positive plane with Wilson lines (a parametrization from the
+literature; the checker verifies $u_i\cdot u_k=2G_{ik}$).
+
+\paragraph{Computation \tierB.} (1) The lattice vectors of norm $-2$ orthogonal to the plane, for every $E=G+B$, are exactly
+\KKsevenRoots{} and form $\KKsevenRootSystem$: the roots of $SO(8)^4$. (2) Their orthogonal complement is
+$N=\{n\in\mathbb{Z}^2,\ (w^8,w^9)\in(2\mathbb{Z})^2\}$: odd windings drop out because $w^8A_8+w^9A_9\notin\Gamma_{16}$. (3) $N$ has a
+basis with Gram matrix $U(2)\oplus U(2)$. (4) In $N(\tfrac12)\cong U\oplus U$ the plane is the standard Narain plane of a $\Gamma_{2,2}$ with
+$E_{\rm eff}=2E+\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$, hence
+\[
+G_{\rm eff}=2G,\qquad B_{\rm eff}=2B+1,\qquad U_{\rm eff}=U,\qquad T_{\rm eff}=2T+1\cong2T .
+\]
+Controls (\KKcontrolsSeven{} statements): without Wilson lines the roots are the $480$ of $D_{16}$ and every winding parity is allowed; with one
+Wilson line there are $224$ roots ($D_8^2$); the shift by $1$ and the factor $2$ are each shown to be forced. \emph{The factor~$2$ is
+stated in no source that was read}: it is a computation.
+
+\paragraph{Reading.} A Kummer surface has $T_X=2R$ with $R=T(C\times C')$, and $T_X\subset N\cong U(2)\oplus U(2)$. So $R$ is the
+positive-plane lattice of the neutral $\Gamma_{2,2}$, and $(\tau_C,\tau_{C'})$ are its $(U_{\rm eff},T_{\rm eff})$ up to duality and
+exchange: the ``orientifold-frame record'' of Part~I's companion work package---$\trH$ over the products of $R$---is the
+generalized-metric trace of the neutral $\Gamma_{2,2}$, normalized by this computation. \tierC\ That the heterotic complex structure
+is $\tau_C$ is an inference; no source read states it.
+
+\begin{table}[ht]\centering\footnotesize
+\begin{tabular}{p{5.6cm}p{2.4cm}p{6.6cm}}
+\toprule frame & torus-sector lattice & surface at the self-dual point $\tau=\rho=i$ \\ \midrule
+both $E_8$ unbroken, no Wilson lines~\cite[eq.~(95)]{BKW} & $T_X=R$ & $T_X=\langle2\rangle\oplus\langle2\rangle$, not a Kummer surface \\
+$SO(8)^4$ Wilson lines, neutral lattice~\cite{Sen}; this section & $T_X=2R$ & $T_X=\langle4\rangle\oplus\langle4\rangle=\mathrm{Km}(E_i\times E_i)$ \\
+\bottomrule
+\end{tabular}
+\caption{The Narain point $\tau=\rho=i$ always has positive-plane lattice $R=(1,0,1)$; the surface attached to it depends on the frame.}\label{tab:orient}
+\end{table}
+
+So ``the bound is saturated only for $\langle2\rangle\oplus\langle2\rangle$'' (Part I) is a statement \emph{in the first frame}. In the
+orientifold frame the surface whose neutral torus sector is self-dual is $\mathrm{Km}(E_i\times E_i)$. No frame is preferred by anything
+here. Only the neutral rank-$4$ block of $\Gamma_{2,18}$ is treated, and the dictionary is the fluxless one.
+
+\section{Bounds on the intrinsic minimum \tierBp}\label{sec:bounds}
+
+For a curve with reduced form $(A,B,C)$ put $e=S^2-D=(C-A)^2+B^2$, so that $d^2=4+4e/D$, and $e=0$ only for $(1,0,1)$.
+The theorems below were proved by one agent, refereed by the orchestrating session (A and B line by line), and checked by an independent
+implementation on all \KKeightLattices{} lattices with $\det T\le\KKeightWindow$; \KKcontrolsEight{} control statements.
+
+\begin{theorem}[A: the sharp lower bound]\label{thm:A}
+For every $T\ne(1,0,1)$, $D^*(T)\ge4+4/\det T$, with equality iff $T=(1,0,k(k+1))$ or $T=(1,1,k^2)$, $k\ge1$.
+\end{theorem}
+\emph{Proof.} On a point, $(\trH)^2=16(1+e_1/D_1)(1+e_2/D_2)$ with $D_i=f_i^2|d_K|\le\operatorname{lcm}(f_1,f_2)^2|d_K|=\det T$. If
+$e_1,e_2\ge1$ each factor is at least $1+1/\det T$, with equality only for $e_1=e_2=1$ and $D_1=D_2=\det T$. If $e_1=0$ the first
+curve is $(1,0,1)$, $K=\mathbb{Q}(i)$, $f_1=1$ and $\det T=4f_2^2=D_2$ with $f_2\ge2$; for the second curve $B$ is even, and if $B=0$ then
+$AC=f_2^2$ with $A,C$ coprime squares, so $|C-A|\ge2$; hence $e_2\ge4$ and $(\trH)^2\ge16+64/D_2>(4+4/D_2)^2$. Equality: a form with $e=1$ is
+$(k,0,k+1)$ or $(k,1,k)$, each the only such class of its determinant and of order $\le2$; so both curves are that class $a$, $m=1$, and
+$T=a^2$ is principal. Conversely the point $(a,a)$ exists. $\square$
+
+\begin{table}[ht]\centering\small
+\input{tables/kk2_family}
+\caption{The family $T=(1,0,k(k+1))$ of Theorem~\ref{thm:A}: $\trH(\tau_k,\tau_k)^2=4+1/(k(k+1))$ with $\tau_k=i\sqrt{(k+1)/k}$ is exact; the
+lattice identification is computed for $k\le\KKfiveSIdMaxK$. Generated from the certificate.}\label{tab:family}
+\end{table}
+
+\begin{theorem}[B: a bound independent of the determinant]\label{thm:B}
+Let $\varepsilon(N)=\min\{p^2+q^2+r^2+s^2:\ ps-qr=N,\ \gcd(p,q,r,s)=1\}-2N\ge0$. If $T$ represents $N$ primitively, every Narain
+point of $T$ has $\trH\ge4+\varepsilon(N)/N$. Moreover $\varepsilon(N)=0$ iff $N$ is a sum of two coprime squares (checked on every $N$ met in the window).
+\end{theorem}
+\emph{Proof.} $T$ is the degree form on $\Lambda=\mathrm{Hom}(\bar E_1,E_2)$. A primitive $\lambda$ of degree $N$ gives a sublattice
+$L'=\lambda\bar L_1\subset L_2$ of index $N$ with cyclic quotient, homothetic to the conjugate of $L_1$, so $d(L')=d(\tau_1)$. With $G$ the
+determinant-one Gram matrix of a reduced basis of $L_2$ and $M$ the integer matrix of a reduced basis of $L'$, $d(\tau_2)=\operatorname{tr}G$,
+$d(\tau_1)=\operatorname{tr}(GP)$ with $P=M^{\mathsf T}M/N$ of determinant one, so $\trH=\operatorname{tr}G\operatorname{tr}(GP)$. For symmetric
+positive definite $G$ and $P$ of determinant one, $\operatorname{tr}G\operatorname{tr}(GP)\ge2+\operatorname{tr}P$ (diagonalize
+$P=\mathrm{diag}(\lambda,1/\lambda)$), hence $\trH\ge2+\|M\|^2/N\ge4+\varepsilon(N)/N$. $\square$
+
+\medskip\noindent The bound is attained with $\varepsilon>0$ on \KKeightBSharp{} lattices of the window (\KKeightBChecks{} checks; the
+auxiliary lemma on a grid of \KKeightLemmaGrid{} points).
+
+\begin{theorem}[C: primitive lattices]\label{thm:C}
+For $T$ primitive of determinant $D$, $D^*(T)\ge4S_{\min}(D)^2/D$, with $S_{\min}(D)$ the least $S$ among primitive forms of determinant $D$;
+equality iff $[T]$ is a product of two classes attaining $S_{\min}$, and always for the principal form.
+\end{theorem}
+Closed forms follow, for all $k$ in the stated range, checked in the window (and by the proving agent for $k\le400$):
+$D^*(1,0,k(k+1))=4+\frac1{k(k+1)}$ $(k\ge1)$; $D^*(1,1,k^2)=4+\frac4{4k^2-1}$ $(k\ge1)$; $D^*(1,0,k^2-1)=4+\frac4{k^2-1}$ $(k\ge2)$;
+$D^*(1,1,k(k+1))=4+\frac8{4k(k+1)-1}$ $(k\ge1)$; $D^*(1,1,k^2-1)=4+\frac{20}{4k^2-5}$ $(k\ge2)$.
+
+\begin{theorem}[D: $D^*$ does not tend to $4$]\label{thm:D}
+If $Q_0$ has class number one (determinant $D_0$), $D^*(mQ_0)=\min_{g_1g_2=m,\ \gcd=1}4\,S_{\min}(g_1^2D_0)S_{\min}(g_2^2D_0)/(mD_0)$. For
+$p$ prime and $Q_0=(1,1,41)$ ($D_0=163$, $S=42$): $D^*(p\,Q_0)=168\,S_{\min}(163p^2)/(163p)>168/\sqrt{163}\approx13.158$. So infinitely many lattices
+have $D^*>13.15$.
+\end{theorem}
+The formula of Theorem~D is wrong when the class number is not one (a control). \KKeightCPrim{} primitive lattices were checked for
+Theorem~C (equality on \KKeightCPrincipal{} principal forms; \KKeightCClosed{} prime closed forms), and \KKeightD{} class-number-one multiples for Theorem~D.
+
+\paragraph{Data, not theorems.} The largest $D^*$ in the window is $\KKeightMaxDstar\approx\KKeightMaxDstarDec$ at $\KKeightMaxDstarAt$, a lattice with a single
+Narain point. Whether $D^*$ is bounded above is open. Natural descriptions of the minimizer (``contains the class nearest to $i$'',
+``the most balanced conductor split'') were tested on primitive lattices by the proving agent and each is false in a sizeable fraction
+of cases; no structural rule for the minimizer is claimed beyond Theorems~A--D.
+
+\begin{table}[ht]\centering\small
+\input{tables/kk2_minima}
+\caption{Smallest intrinsic minima $D^*(T)$ over the lattices with $\det T\le\KKfiveWindow$, and over the census. Generated from the certificates.}\label{tab:minima}
+\end{table}
+
+\section{Corrections to Part I and to earlier statements}\label{sec:corrections}
+
+\begin{enumerate}\setlength\itemsep{2pt}
+\item \textbf{``The next value is $\KKcensusSecond$''} (Part I, Section~4, headline box). It is a statement about the \KKfourClasses{} classes of
+the tadpole-bounded census, \emph{not about lattices in general}, and it is not a gap above $4$: $\langle2\rangle\oplus\langle2\rangle$ is not isolated.
+Rational Narain points are dense and $\trH$ is continuous; Table~\ref{tab:family} and Theorem~\ref{thm:A} make this explicit, with excess
+exactly $4/\det T$ on two infinite families. The saturation statement (equality only at $\tau=\rho=i$, i.e.\ lattice $(1,0,1)$) is exact and unaffected.
+\item \textbf{Frame.} ``Saturated only for $\langle2\rangle\oplus\langle2\rangle$'' is a statement in the frame of the dictionary of~\cite{BKW}.
+In the orientifold frame the surface at the self-dual point is $\mathrm{Km}(E_i\times E_i)$ (Table~\ref{tab:orient}).
+\item \textbf{Normalization.} The orientifold-frame record kept ``unnormalized'' in the companion work package is normalized by
+Section~\ref{sec:orientifold}, by a computation and not by a quoted statement.
+\end{enumerate}
+
+\section{What does not follow \tierC}\label{sec:limits}
+
+\begin{itemize}\setlength\itemsep{2pt}
+\item \textbf{No selection.} $D^*(T)$ is the minimum of a function over a finite set; the standard product being the maximum is a fact about
+that function, not a preference among frames or surfaces. The two forms attached by a companion study to two families of $K3$ surfaces
+each have a single Narain point, so Part~I's two numbers are already intrinsic; they remain two separate records, not compared.
+\item \textbf{No physical frame.} Nothing here says which frame is the physical one for a given $K3$ surface.
+\item \textbf{Wilson lines.} Narain points with Wilson lines, where the positive-plane lattice of the torus is only part of $T$, are not
+treated; Section~\ref{sec:orientifold} treats only the neutral rank-$4$ block.
+\item \textbf{Not kernel-checked.} Theorems S2 and A--D have written proofs and finite checks; none is formalized. Theorem~S2 is a natural
+target in the order L1, LB, LA (inequalities on integers), then PRIM for $D\ge\KKsixThreshold$ given L2, then the finite remainder by enumeration.
+\item \textbf{No stabilization, no observable.} As in Part I.
+\end{itemize}
+
+\section{Reproducibility}\label{sec:repro}
+
+Repository \url{https://github.com/xaviercallens/SocrateAI-Scientific-Agora-K3-DarkMatter}. Checkers in \lean{checkers/}, each with a
+control suite \lean{checkers/test\_KK*\_controls.py} (number of control statements in brackets):
+\begin{itemize}\setlength\itemsep{0pt}\small
+\item \lean{check\_KK4\_narain\_points\_of\_a\_lattice.py} (\KKcontrolsFour);
+\item \lean{check\_KK5\_dual\_scale\_range\_scan.py} (\KKcontrolsFive);
+\item \lean{check\_KK6\_s2\_theorem.py} (\KKcontrolsSix);
+\item \lean{check\_KK7\_orientifold\_frame\_lattice.py} (\KKcontrolsSeven);
+\item \lean{check\_KK8\_intrinsic\_minimum\_bounds.py} (\KKcontrolsEight).
+\end{itemize}
+Certificates are in \lean{data/certificates/}. All arithmetic is exact. Every number in this report is read from a certificate by
+\lean{scripts/render\_kk2\_paper.py}, which refuses if a recorded verdict is not positive. The archive deposited with this report
+contains these files, Part~I and its files, and the work-package briefs, at the commit named in its \lean{MANIFEST}.
+
+\paragraph{Use of language models.} The checkers, controls and this text were written with the assistance of a large language model
+(Claude, Anthropic) under the author's direction. The proofs of Theorems~S2 and~A--D were produced by model agents and refereed by the
+orchestrating model session; an auxiliary counterexample search by another agent (reported in the work-package brief, not re-run) found
+none. The arithmetic stands on the checkers and their controls, not on the model, and the proofs have not been read by an independent mathematician.
+
+\begin{thebibliography}{9}\small
+\bibitem{AK} P.~S.~Aspinwall and R.~Kallosh, \emph{Fixing all moduli for M-theory on $K3\times K3$}, arXiv:hep-th/0506014.
+\bibitem{BKW} Braun, Kimura and Watari, \emph{The Noether--Lefschetz problem and gauge-group-resolved landscapes:
+F-theory on $K3\times K3$ as a test case}, arXiv:1401.5908.
+\bibitem{Laface} R.~Laface, \emph{Decompositions of singular abelian surfaces}, arXiv:1508.02057.
+\bibitem{Sen} A.~Sen, \emph{F-theory and orientifolds}, arXiv:hep-th/9605150.
+\end{thebibliography}
+
+\end{document}

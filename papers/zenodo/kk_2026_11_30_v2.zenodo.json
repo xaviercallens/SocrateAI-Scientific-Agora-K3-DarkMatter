@@ -1,0 +1,63 @@
+{
+  "title": "Flux vacua on K3×K3, products of CM elliptic curves, and the dual-scale bound at the heterotic Narain point: exact computations with controls (Parts I and II)",
+  "description": "<p>Preprint (not reviewed) with its reproducibility archive. Exact mathematics on top of statements quoted from the literature; every result carries the tier of its evidence, and every number in the reports is read from a machine-generated certificate.</p><p><b>Version 2 adds Part II and corrects one sentence of Part I.</b> The sentence of Part I that gave \"the next value\" of the dual-scale quantity after the bound 4 is a statement about the 34 classes of the flux census, not a gap above 4; Part II shows lattices arbitrarily close to 4. No number of Part I changes.</p><p><b>Part I (three computations, each with a checker, negative controls and a certificate).</b></p><ol><li><b>Flux census on K3×K3.</b> An independent exact enumeration (two methods, a derived completeness bound) of the integral fluxes Re(γ Ω₁∧Ω̄₂) on pairs of attractive K3 surfaces with ½G² ≤ 24. It reproduces Table 1 of Aspinwall–Kallosh (arXiv:hep-th/0506014), Table 2 of Braun–Kimura–Watari (arXiv:1401.5908) and the orientifold column of the former. Measured base rate: all 19 classes with discriminant at most 24 occur, so occurrence in the flux list selects nothing.</li><li><b>Products of CM elliptic curves.</b> For each Kummer factor, all pairs of CM curves whose product has the required transcendental lattice, each multiple factorization certified by an explicit isomorphism.</li><li><b>The dual-scale quantity at the heterotic Narain point.</b> At the point that the fluxless F-theory/heterotic dictionary of Braun–Kimura–Watari attaches to an attractive K3 surface, tr H = d(τ)·d(ρ); the bound tr H ≥ 4 holds on all 34 classes of the census and is saturated on exactly one, T_X = ⟨2⟩⊕⟨2⟩.</li></ol><p><b>Part II (five work packages, each with a checker, controls and a certificate).</b></p><ol><li><b>Frame dependence.</b> The Narain points of T² without Wilson lines with a given positive-plane lattice T are the products E₁×E₂ of CM curves with T(E₁×E₂) = T. On the census, 19 of 34 classes have several points and the dictionary's frame gives the maximum of tr H on every class; the same on all 619 lattices with det T ≤ 300.</li><li><b>Theorem (written proof, not kernel-checked).</b> For every lattice, the standard product is the unique maximizer of tr H, with a sharp constant; finite checks of every lemma on stated windows.</li><li><b>The orientifold frame.</b> With the SO(8)⁴ Wilson lines of Sen the neutral lattice is U(2)⊕U(2), the Kähler modulus is rescaled by 2, and the surface at the self-dual point is Km(E_i×E_i). The factor 2 is a computation, stated in no source read.</li><li><b>Bounds on the intrinsic minimum D*(T).</b> D*(T) ≥ 4 + 4/det T for T ≠ (1,0,1), with equality exactly on two infinite families; a determinant-independent bound; closed forms on five families; and D* does not tend to 4.</li></ol><p><b>What is not claimed.</b> No selection of a vacuum, no moduli stabilization, no observable. The dictionary is the fluxless one; Narain points with Wilson lines are not treated beyond the neutral block; no frame is preferred. The proofs of Part II were refereed by the orchestrating model session and checked by independent code on finite windows; they have not been read by an independent mathematician. The physical reading of every number is conjectural and is labelled as such.</p><p><b>Archive.</b> Both reports (PDF and LaTeX source with generated tables), the eight checkers and their control suites, the certificates, the transcription of the two published tables used as positive controls, the work-package briefs, the literature review and the record of decisions, with a MANIFEST giving the git commit and the sha256 of every file. All arithmetic is exact (integers and rationals); the checkers need only Python 3.</p><p>Written with the assistance of a large language model under the author's direction; the arithmetic stands on the checkers and their controls.</p>",
+  "creators": [
+    {
+      "name": "Callens, Xavier",
+      "affiliation": "SocrateAI Lab | SymbioticFactory Research"
+    }
+  ],
+  "keywords": [
+    "K3-surface",
+    "flux-compactification",
+    "M-theory",
+    "F-theory",
+    "attractive-K3",
+    "Kummer-surface",
+    "complex-multiplication",
+    "binary-quadratic-forms",
+    "Gauss-composition",
+    "Narain-lattice",
+    "T-duality",
+    "generalized-metric",
+    "heterotic-string",
+    "orientifold",
+    "class-group",
+    "reproducibility",
+    "exact-arithmetic"
+  ],
+  "license": "MIT",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "language": "eng",
+  "version": "2.0.0-2026-11-30",
+  "notes": "Stream 2 (Selection & Geometry) of the SocrateAI Scientific Agora dual-scale programme. Version 2: work packages WP-KK4 to WP-KK8 (decisions D40'-D42' of 2026-11-29) and one corrected sentence of Part I. Version 1 (10.5281/zenodo.24651646) contained WP-KK1 to WP-KK3. The source commit is named in the MANIFEST of the archive.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/xaviercallens/SocrateAI-Scientific-Agora-K3-DarkMatter",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:hep-th/0506014",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1401.5908",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1508.02057",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:hep-th/9605150",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
