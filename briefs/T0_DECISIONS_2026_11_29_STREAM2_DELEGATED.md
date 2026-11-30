@@ -216,6 +216,18 @@ C6-selected candidates' values remain recorded side by side and not compared. No
 **For Stream 1 (a request, not blocking).** WP-KK6 is a natural kernel target: L1, LB, LA are inequalities on integers; PRIM for
 D ≥ 256 given L2; the finite remainder by enumeration.
 
+## D43′ — Zenodo version 2 published (2026-11-30, T0's own words)
+
+T0's sentence, 2026-11-30: "publish on Zenodo and complete the certification". Read as: publish the pending v2 (the "Not decided"
+line above) under the existing concept DOI. **Done.** Record **10.5281/zenodo.24677302** (version `2.0.0-2026-11-30`; concept DOI
+10.5281/zenodo.24651645 unchanged; version 1, 10.5281/zenodo.24651646, remains). Contents: Part I with one corrected sentence
+("the next value is 9/2" is a statement about the 34 census classes, not a gap above 4 — WP-KK5 §3), **Part II** (WP-KK4 to KK8:
+frame dependence, Theorem S2, the orientifold frame, bounds on D*), and a reproducibility archive. Source commit named in the
+archive MANIFEST: `daf0896`; the Agora CI Gate was green on it (run 46380775221, PR #103) before the deposit. Publisher:
+`scripts/publish_kk2_to_zenodo.py` (new-version flow: draft, inspect, publish); the draft's four files were compared by md5 with
+the local files before publication. Nothing else changes: no ledger edit, no selection, F5b is not lifted.
+
+
 ---
 
 *Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the certificate and controls named in D33′ and D36′; the sources named in the
