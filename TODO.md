@@ -37,6 +37,10 @@
 
 ## 🔴 Open — needs a human
 
+- [ ] **T0: the December 2026 selector decision (2026-12-04)** — the attractor selector coincides with AM-8 SEL-D within
+      cooper_s7 (D = −3, T = A₂); choosing X₃ over X₄ is a cross-family ordering that C6 and ledger items 8, 9, 13 bar. Answer
+      option A (pairing), B (AM-10 widening) or C (defer), plus the fallback's failure criterion and the Arm template:
+      `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`; `SELECTOR.md` is a DRAFT until then.
 - [x] **T0: v0.4.0 — ANSWERED (2026-07-27, D4′):** it still means "Gate E PASS", original
       meaning retained; stays parked until a valid empirical route exists (D1/E-012
       unchanged). Record: `briefs/T0_DECISIONS_2026_07_27_STREAM2.md`.

@@ -1,0 +1,42 @@
+# SELECTOR — DRAFT, NOT FROZEN
+
+**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen; nothing may rely
+on it.** T0 freezes it, under a git tag, after answering `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`
+(options A / B / C). The adopted selector of record remains C6's (AM-8, SEL-D: minimal |disc T| **within** a register family).
+
+## 1. Selector
+
+**Attractor selector:** minimise the discriminant of the charge form under positivity. In cooper_s7 it coincides with SEL-D:
+D = −3, T = A₂, at z = ∞ (`data/certificates/C6_SELECTOR_COMPARISON.json`). It is the surface X₃ = Inose(E_ω × E_ω) of
+LeanMaster's `smallest_black_hole`. The agreement is forced and is not corroboration (C6). The physical reading, "the charges fix the
+geometry", is **Tier C**.
+
+**Scope across families:** `TBD-AT-FREEZE` — Option A (pairing, no ranking) or Option B (cross-family selector, amendment AM-10
+narrowing ledger items 8, 9 and 13). See the brief.
+
+## 2. Control arm
+
+X₄ = Inose(E_i × E_i), D = −4, T = ⟨2⟩ ⊕ ⟨2⟩: cooper_s10's SEL-D pick (same certificate; it is the same surface because a singular K3
+is fixed by its T, Shioda–Inose, Tier L). It runs beside X₃ with the same protocol.
+
+**Arm template** (Arm V / Arm P / Arm 0 of "the K3 review"): `TBD-AT-FREEZE` — the template was not found in the program repositories.
+
+## 3. Fallback
+
+**Symmetric selector:** the Fricke fixed point on the period modulus. It is known to be ambiguous at N = 7: W₇ gives two surfaces,
+D = −28 and D = −7 (C6, AM-6; audit clause F8).
+
+**Activated only if:** `TBD-AT-FREEZE` — the pre-registered failure criterion of the attractor arm against its paired control.
+It must name the observable or check, its threshold, and the verdicts "failed", "passed" and "inconclusive", before any computation
+that could inform it.
+
+## 4. What may start before the freeze
+
+D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+7 and Γ₀(10)+. It needs no selector. Nothing that uses X₃
+as "the" K3 starts before the freeze.
+
+## 5. What this file does not do
+
+It does not edit C6 or the ledger. It does not rank the families. It attaches no observable to X₃ or X₄ (ledger item 4; F5b stands).
+
+*Generated-by: Claude (Opus 5.5), 2026-12-04 | Verified-by: the certificate fields quoted, read at `9ac7e1f` | Reviewed-by: T0 N*
