@@ -1,8 +1,10 @@
 # SELECTOR — DRAFT, NOT FROZEN
 
-**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen; nothing may rely
-on it.** T0 freezes it, under a git tag, after answering `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`
-(options A / B / C). The adopted selector of record remains C6's (AM-8, SEL-D: minimal |disc T| **within** a register family).
+**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen.**
+- **Scope decided:** T0 chose option B the same day (D44′, `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). The selector of record is
+  C6's AM-10, minimal |disc T| across the Tier-A register, verified by `C6_CROSSFAMILY_SELECTOR.json`. §1 and §2 below restate it
+  and may be relied on.
+- **Still open:** §3's failure criterion and §2's arm template. T0 freezes this file, under a git tag, once both are given.
 
 ## 1. Selector
 
@@ -11,13 +13,14 @@ D = −3, T = A₂, at z = ∞ (`data/certificates/C6_SELECTOR_COMPARISON.json`)
 LeanMaster's `smallest_black_hole`. The agreement is forced and is not corroboration (C6). The physical reading, "the charges fix the
 geometry", is **Tier C**.
 
-**Scope across families:** `TBD-AT-FREEZE` — Option A (pairing, no ranking) or Option B (cross-family selector, amendment AM-10
-narrowing ledger items 8, 9 and 13). See the brief.
+**Scope across families: decided, option B (AM-10, D44′).** Minimal |disc T| across {cooper_s7, cooper_s10} selects X₃ (3 < 4, no
+tie; checker `check_C6_selector_crossfamily.py`). This is a selector rule, not a score (K3_CRITERIA §4, D31′).
 
 ## 2. Control arm
 
 X₄ = Inose(E_i × E_i), D = −4, T = ⟨2⟩ ⊕ ⟨2⟩: cooper_s10's SEL-D pick (same certificate; it is the same surface because a singular K3
-is fixed by its T, Shioda–Inose, Tier L). It runs beside X₃ with the same protocol.
+is fixed by its T, Shioda–Inose, Tier L; named X₄ in `SELECTED_K3_IDENTIFICATION.json`). It runs beside X₃ with the same protocol. It
+is a control, not a co-candidate, and it stays in the register (AM-10).
 
 **Arm template** (Arm V / Arm P / Arm 0 of "the K3 review"): `TBD-AT-FREEZE` — the template was not found in the program repositories.
 
@@ -37,6 +40,7 @@ as "the" K3 starts before the freeze.
 
 ## 5. What this file does not do
 
-It does not edit C6 or the ledger. It does not rank the families. It attaches no observable to X₃ or X₄ (ledger item 4; F5b stands).
+It does not edit C6 or the ledger: AM-10 and ledger item 15 do that. It defines no score. It attaches no observable to X₃ or X₄
+(ledger item 4; F5b stands).
 
-*Generated-by: Claude (Opus 5.5), 2026-12-04 | Verified-by: the certificate fields quoted, read at `9ac7e1f` | Reviewed-by: T0 N*
+*Generated-by: Claude (Opus 5.5), 2026-12-04 | Verified-by: the certificate fields quoted, read at `9ac7e1f` | Reviewed-by: T0 Y (scope, D44′), freeze N*

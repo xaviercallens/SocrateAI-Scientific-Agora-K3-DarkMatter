@@ -4,6 +4,10 @@
 escalation rule of `CLAUDE.md`. **Nothing in `K3_CRITERIA.md`, the ledger of `CLAUDE.md`, or any certificate has been touched.**
 `SELECTOR.md` is added as a **DRAFT, not frozen**.
 
+> **ANSWERED 2026-12-04 (D44′):** T0 chose **option B**, verbatim *"va pour B considerant notre nouvelle capacite de tester plus
+> avec notre boucle"*. Executed as AM-10 and ledger item 15 (`briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). The failure criterion and the
+> arm template are still open. The text below is left as written; its "nothing touched" describes the state before the answer.
+
 ## The directive, as written
 
 The owner's memo of 2026-12-02 ("Évolution du programme SocrateAI après la veille de décembre 2026", §1 bis; not in this repository)

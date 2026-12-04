@@ -1,0 +1,370 @@
+{
+  "certificate": "C6_CROSSFAMILY_SELECTOR",
+  "checker": "checkers/check_C6_selector_crossfamily.py",
+  "checker_version": "1.0.0",
+  "date": "2026-12-04",
+  "tier": "B",
+  "status": "Selector WIDENED: AM-10, K3_CRITERIA.md C6, T0 decision D44' (2026-12-04, T0's own sentence 'va pour B considerant notre nouvelle capacite de tester plus avec notre boucle', answering briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md option B). Minimal |disc T| across the Tier-A register selects one surface; the next family's pick is its paired control arm (owner's memo 2026-12-02). A selector rule, not a score and not a ranking run.",
+  "selected": {
+    "family": "cooper_s7",
+    "D": -3,
+    "T": [
+      1,
+      1,
+      1
+    ],
+    "v": [
+      14,
+      -14,
+      -5
+    ],
+    "z": "infinity"
+  },
+  "control_arm": {
+    "family": "cooper_s10",
+    "D": -4,
+    "T": [
+      1,
+      0,
+      1
+    ],
+    "v": [
+      10,
+      -10,
+      -3
+    ],
+    "z": "infinity"
+  },
+  "result": {
+    "register": [
+      "cooper_s7",
+      "cooper_s10"
+    ],
+    "per_family": [
+      {
+        "family": "cooper_s7",
+        "n": 7,
+        "D": -3,
+        "T": [
+          1,
+          1,
+          1
+        ],
+        "v": [
+          14,
+          -14,
+          -5
+        ],
+        "z": "infinity",
+        "class_number_h_D": 1,
+        "unique_on_curve": true,
+        "SEL-N": {
+          "definition": "minimal |v^2| over the certificate window (the -2 floor)",
+          "min_abs_v2": 2,
+          "tie_count": 2,
+          "unique": false,
+          "tied_rows": [
+            {
+              "v": [
+                2,
+                -4,
+                1
+              ],
+              "D": -7,
+              "T": [
+                1,
+                1,
+                2
+              ],
+              "div_v": 2
+            },
+            {
+              "v": [
+                1,
+                -1,
+                0
+              ],
+              "D": -28,
+              "T": [
+                1,
+                0,
+                7
+              ],
+              "div_v": 1
+            }
+          ],
+          "one_stated_tiebreak_minimal_div_v": {
+            "v": [
+              1,
+              -1,
+              0
+            ],
+            "D": -28,
+            "T": [
+              1,
+              0,
+              7
+            ],
+            "div_v": 1,
+            "note": "NOT part of SEL-N as defined; reported only to show what one natural tiebreak would give, for T0 to accept, replace or reject explicitly"
+          }
+        }
+      },
+      {
+        "family": "cooper_s10",
+        "n": 10,
+        "D": -4,
+        "T": [
+          1,
+          0,
+          1
+        ],
+        "v": [
+          10,
+          -10,
+          -3
+        ],
+        "z": "infinity",
+        "class_number_h_D": 1,
+        "unique_on_curve": true,
+        "SEL-N": {
+          "definition": "minimal |v^2| over the certificate window (the -2 floor)",
+          "min_abs_v2": 2,
+          "tie_count": 1,
+          "unique": true,
+          "tied_rows": [
+            {
+              "v": [
+                1,
+                -1,
+                0
+              ],
+              "D": -40,
+              "T": [
+                1,
+                0,
+                10
+              ],
+              "div_v": 1
+            }
+          ],
+          "one_stated_tiebreak_minimal_div_v": null
+        }
+      }
+    ],
+    "selected": {
+      "family": "cooper_s7",
+      "n": 7,
+      "D": -3,
+      "T": [
+        1,
+        1,
+        1
+      ],
+      "v": [
+        14,
+        -14,
+        -5
+      ],
+      "z": "infinity",
+      "class_number_h_D": 1,
+      "unique_on_curve": true,
+      "SEL-N": {
+        "definition": "minimal |v^2| over the certificate window (the -2 floor)",
+        "min_abs_v2": 2,
+        "tie_count": 2,
+        "unique": false,
+        "tied_rows": [
+          {
+            "v": [
+              2,
+              -4,
+              1
+            ],
+            "D": -7,
+            "T": [
+              1,
+              1,
+              2
+            ],
+            "div_v": 2
+          },
+          {
+            "v": [
+              1,
+              -1,
+              0
+            ],
+            "D": -28,
+            "T": [
+              1,
+              0,
+              7
+            ],
+            "div_v": 1
+          }
+        ],
+        "one_stated_tiebreak_minimal_div_v": {
+          "v": [
+            1,
+            -1,
+            0
+          ],
+          "D": -28,
+          "T": [
+            1,
+            0,
+            7
+          ],
+          "div_v": 1,
+          "note": "NOT part of SEL-N as defined; reported only to show what one natural tiebreak would give, for T0 to accept, replace or reject explicitly"
+        }
+      }
+    },
+    "control": {
+      "family": "cooper_s10",
+      "n": 10,
+      "D": -4,
+      "T": [
+        1,
+        0,
+        1
+      ],
+      "v": [
+        10,
+        -10,
+        -3
+      ],
+      "z": "infinity",
+      "class_number_h_D": 1,
+      "unique_on_curve": true,
+      "SEL-N": {
+        "definition": "minimal |v^2| over the certificate window (the -2 floor)",
+        "min_abs_v2": 2,
+        "tie_count": 1,
+        "unique": true,
+        "tied_rows": [
+          {
+            "v": [
+              1,
+              -1,
+              0
+            ],
+            "D": -40,
+            "T": [
+              1,
+              0,
+              10
+            ],
+            "div_v": 1
+          }
+        ],
+        "one_stated_tiebreak_minimal_div_v": null
+      }
+    },
+    "other_selectors": {
+      "SEL-N (minimal |v^2|), recomputed": {
+        "cooper_s7": {
+          "unique": false,
+          "D_of_tied_rows": [
+            -7,
+            -28
+          ]
+        },
+        "cooper_s10": {
+          "unique": true,
+          "D_of_tied_rows": [
+            -40
+          ]
+        }
+      },
+      "Fricke fixed points W_7 (audit F8)": {
+        "count": 2,
+        "D": [
+          -28,
+          -7
+        ]
+      },
+      "Fricke point W_10 (audit F9)": {
+        "D": -40,
+        "h": 2
+      },
+      "lattice-height pick as named in AM-6 (its lattice confirmed by audit F11, s10 entry)": {
+        "family": "cooper_s10",
+        "D": -4,
+        "T": [
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "supersedes_not_claimed": [
+      {
+        "certificate": "A2_MEMBERSHIP.json",
+        "entries": [
+          "that this certificate scores, ranks or prefers a candidate or a member of a family: the rho = 20 cut was ADOPTED by T0 on 2026-09-21 (D7', briefs/T0_DECISIONS_2026_09_21_STREAM2.md) and is read narrowly - the adoption carries no ranking of s7 over s10 and no minimum-|D| rule, so 'A2 is in the s7 family and not in the s10 family' stays a lattice fact, not a preference",
+          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT); the s10 negative is arithmetic of U + <20> as that certificate records it; no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+        ]
+      },
+      {
+        "certificate": "C6_SELECTED_CANDIDATE.json",
+        "entries": [
+          "any ranking of cooper_s7 over cooper_s10"
+        ]
+      },
+      {
+        "certificate": "C6_SELECTOR_COMPARISON.json",
+        "entries": [
+          "any ranking of the two families"
+        ]
+      },
+      {
+        "certificate": "CM_POINTS_RHO20.json",
+        "entries": [
+          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT; the former LATTICE_CERT_DRAFT flag lifted on that ground only); no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+        ]
+      },
+      {
+        "certificate": "K3xT2_READING_S.json",
+        "entries": [
+          "any ranking of cooper_s7 against cooper_s10"
+        ]
+      },
+      {
+        "certificate": "SELECTED_K3_DOSSIER.json",
+        "entries": [
+          "any ranking or comparison of cooper_s7 and cooper_s10: both picks are recorded because K3_CRITERIA.md C6 names both (ledger items 8/9)"
+        ]
+      },
+      {
+        "certificate": "SELECTED_K3_IDENTIFICATION.json",
+        "entries": [
+          "any ranking of cooper_s7 over cooper_s10, any physical reading, any Kodaira label (ledger items 3, 4, 8, 9, 10)"
+        ]
+      },
+      {
+        "certificate": "T3_LEVEL_CONSISTENCY.json",
+        "entries": [
+          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT), and the identification with T rests on Dolgachev/Doran as for s7; no ranking of cooper_s7 over cooper_s10 (ledger items 8/9)"
+        ]
+      }
+    ]
+  },
+  "inputs": {
+    "sha256": {
+      "CM_POINTS_RHO20.json": "c549f71ed27cd2a4418cad3398f5ce8293307809f64185ffcbc7f66f59283993",
+      "CM_COMPLETENESS.json": "c9749d68a1d06d62f98707641f22c68df453f6cf664da715c04542477c44a5c6",
+      "EXTERNAL_REVIEW_FABLE_2026_09_21_AUDIT.json": "b65c342932ffebceb6ea59491e9fc6750ac5f4f0cc9166dbe2a83fcbd20b51be"
+    }
+  },
+  "not_claimed": [
+    "that |disc T| is intrinsically the right quantity to extremise (a T0 ruling)",
+    "any physical reading of the selected surface or the control arm (ledger item 4; F5b)",
+    "any score or ranking run (D31'; K3_CRITERIA.md section 4 unchanged)",
+    "any change to the candidate register (D5): cooper_s10 stays in TIER_A_POOL",
+    "the fallback's failure criterion and the arm template (SELECTOR.md, TBD-AT-FREEZE)"
+  ],
+  "controls": "checkers/test_C6_selector_crossfamily_controls.py",
+  "provenance": "Generated-by: Claude (Opus 5.5), Stream 2 | Verified-by: checkers/test_C6_selector_crossfamily_controls.py | Reviewed-by: T0 Y (decision D44'), record N"
+}
