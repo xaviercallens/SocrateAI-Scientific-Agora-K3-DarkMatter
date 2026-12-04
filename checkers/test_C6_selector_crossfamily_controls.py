@@ -13,7 +13,7 @@ Standing rule 1: a test that cannot fail is not a test.
   N6  TIER_A_POOL reduced to {K-s7} -> refused (no control arm)
   N7  TIER_A_POOL widened to include the quarantined K-s18 -> refused (no rho = 20 data, not in the register)
   N8  audit clause F8 tampered to NOT_CONFIRMED -> refused (other selectors must come from confirmed clauses)
-  N9  in-band list: at least one pre-AM-10 certificate excludes a ranking, and the list names C6_SELECTED_CANDIDATE.json
+  N9  in-band list names C6_SELECTED_CANDIDATE.json (a not_claimed entry) and C2_cooper_s10_v5.json (a status entry)
 """
 import copy
 import json
@@ -111,8 +111,9 @@ def unconfirm(d):
 sb.edit_cert("EXTERNAL_REVIEW_FABLE_2026_09_21_AUDIT.json", unconfirm)
 refused("N8 unconfirmed F8 refused", lambda: cf.verify(sb.criteria, sb.certs), "F8")
 
-names = [s["certificate"] for s in r["supersedes_not_claimed"]]
-check("N9 in-band list names C6_SELECTED_CANDIDATE.json", "C6_SELECTED_CANDIDATE.json" in names, str(names))
+names = [s["certificate"] for s in r["supersedes_no_ranking_entries"]]
+check("N9 in-band list covers not_claimed and status entries",
+      "C6_SELECTED_CANDIDATE.json" in names and "C2_cooper_s10_v5.json" in names, str(names))
 
 print()
 if failures:

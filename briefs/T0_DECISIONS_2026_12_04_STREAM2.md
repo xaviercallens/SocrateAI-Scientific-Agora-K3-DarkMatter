@@ -48,8 +48,9 @@ T0's reason, "our new capacity to test more with our loop", is recorded as given
   - §6, version row v0.1g ("rankings invalidated: n/a, no ranking run yet");
   - §7, the selector line.
 - `CLAUDE.md`: new ledger item 15, and dated notes on items 8, 9, 11, 12 and 13.
-- Certificates: none is rewritten. Eight earlier certificates have a `not_claimed` entry excluding a ranking of the two
-  families. `C6_CROSSFAMILY_SELECTOR.json` lists them under `supersedes_not_claimed` (standing rule 3). They remain true
+- Certificates: none is rewritten. Nine earlier certificates have a `not_claimed` or `status` entry excluding a ranking of
+  the two families. `C6_CROSSFAMILY_SELECTOR.json` lists them under `supersedes_no_ranking_entries`, with the field (standing
+  rule 3). They remain true
   records of their own dates.
 
 **What does not change:**
@@ -65,8 +66,13 @@ T0's reason, "our new capacity to test more with our loop", is recorded as given
 
 D3 (the fixed points of W_N and the Gauss–Bonnet arithmetic) needs neither.
 
-**Mirrors.** `K3_CRITERIA.md` is canonical in this repository (AM-5). Any copy in Stream 1 or Stream 3 is now stale; this is
-flagged in the PR and not edited from here.
+**Mirrors.** `K3_CRITERIA.md` is canonical in this repository (AM-5).
+- The Stream 1 and Stream 3 copies carry AM-8 and AM-9, so earlier amendments were propagated. A mirror re-pin for AM-10 is owed
+  in both repositories once this PR is merged.
+- S1's `check_k3_criteria_mirror.py` compares the copy with a hash pinned inside S1, and with origin/main here only under
+  `--source`. S1's CI does not go red at the merge.
+
+Neither copy is edited from here.
 
 Reversible by one T0 sentence, which restores AM-8 alone.
 

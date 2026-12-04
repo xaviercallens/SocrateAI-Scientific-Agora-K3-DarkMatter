@@ -23,9 +23,9 @@ confirmed clause or recomputed, never typed:
 - the Fricke fixed points, from audit clauses F8 (W_7) and F9 (W_10), which must read CONFIRMED;
 - the lattice-height pick, from audit clause F11's s10 entry.
 
-Ledger rule 3 (in-band retraction): every certificate in data/certificates/ whose not_claimed list excludes a
-ranking of cooper_s7 over cooper_s10 is listed under "supersedes_not_claimed". Those certificates are records
-dated before AM-10 and are not rewritten.
+Ledger rule 3 (in-band retraction): every certificate in data/certificates/ whose not_claimed list or status string
+excludes a ranking of cooper_s7 over cooper_s10 is listed under "supersedes_no_ranking_entries", with the field. Those
+certificates are records dated before AM-10 and are not rewritten.
 
 What this certifies: AM-10's prose matches the recomputed cross-family minimum and control arm.
 What it does NOT certify:
@@ -97,9 +97,9 @@ def audit_clause(audit, cid):
     return c
 
 
-def superseded_not_claimed(certs_dir):
+def superseded_no_ranking(certs_dir):
     pat = re.compile(r"ranking (of|or comparison of) (cooper_)?s7 (over|against|and) (cooper_)?s10|"
-                     r"any ranking of the two families|no ranking of cooper_s7", re.I)
+                     r"any ranking of the two families|no ranking of cooper_s7|cross-family rank", re.I)
     out = []
     for f in sorted(certs_dir.glob("*.json")):
         if f.name == "C6_CROSSFAMILY_SELECTOR.json":
@@ -108,11 +108,17 @@ def superseded_not_claimed(certs_dir):
             d = json.loads(f.read_text())
         except (json.JSONDecodeError, UnicodeDecodeError):
             continue
-        nc = d.get("not_claimed") if isinstance(d, dict) else None
+        if not isinstance(d, dict):
+            continue
+        hits = []
+        nc = d.get("not_claimed")
         if isinstance(nc, list):
-            hits = [s for s in nc if isinstance(s, str) and pat.search(s)]
-            if hits:
-                out.append({"certificate": f.name, "entries": hits})
+            hits += [{"field": "not_claimed", "text": s} for s in nc if isinstance(s, str) and pat.search(s)]
+        st = d.get("status")
+        if isinstance(st, str) and pat.search(st):
+            hits.append({"field": "status", "text": st})
+        if hits:
+            out.append({"certificate": f.name, "entries": hits})
     return out
 
 
@@ -156,7 +162,7 @@ def verify(criteria_file, certs_dir, extremum="min"):
                                                             "T": f11["evidence"]["s10_z=oo"]["T_X_reduced_form_abc"]},
     }
     return {"register": [f for f, _ in register], "per_family": per_family, "selected": sel, "control": ctl,
-            "other_selectors": others, "supersedes_not_claimed": superseded_not_claimed(certs_dir)}
+            "other_selectors": others, "supersedes_no_ranking_entries": superseded_no_ranking(certs_dir)}
 
 
 def sha(p):
@@ -181,7 +187,7 @@ def main(argv=None):
     print(f"  CONTROL ARM: {r['control']['family']} D={r['control']['D']} T={r['control']['T']}")
     for k, v in r["other_selectors"].items():
         print(f"  beside it, {k}: {v}")
-    print(f"  not_claimed entries superseded in band: {len(r['supersedes_not_claimed'])} certificate(s)")
+    print(f"  'no ranking' entries superseded in band: {len(r['supersedes_no_ranking_entries'])} certificate(s)")
     print("AM-10 text verified against recomputation: True")
     if a.emit:
         cert = {

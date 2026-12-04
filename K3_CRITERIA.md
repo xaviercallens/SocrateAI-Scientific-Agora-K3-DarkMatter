@@ -243,10 +243,10 @@ Template per criterion: **Definition** (mathematically exact) · **Checking proc
     - SEL-N (minimal `|v²|`) ties in cooper_s7 at `D = −7` and `D = −28`;
     - the Fricke involution W₇ gives two surfaces, `D = −28` and `D = −7` (F8);
     - W₁₀ gives `D = −40` (F9);
-    - the lattice-height pick is ⟨2⟩⊕⟨2⟩ in cooper_s10 (F11).
+    - the lattice-height pick is ⟨2⟩⊕⟨2⟩ in cooper_s10, as named in AM-6 (F11 confirms that lattice at s10's z = ∞).
   - **Verified by** `checkers/check_C6_selector_crossfamily.py` → `data/certificates/C6_CROSSFAMILY_SELECTOR.json`
     (controls: `checkers/test_C6_selector_crossfamily_controls.py`). That certificate lists, in band, every earlier
-    certificate whose `not_claimed` excludes a ranking of the two families; those records are dated and are not
+    certificate whose `not_claimed` or `status` excludes a ranking of the two families; those records are dated and are not
     rewritten.
   - **What AM-10 does not do:**
     - it is not a score and not a ranking run: §4 and D31′ are unchanged, and no ranking run is permitted before

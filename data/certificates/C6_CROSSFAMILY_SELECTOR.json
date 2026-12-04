@@ -299,54 +299,94 @@
         ]
       }
     },
-    "supersedes_not_claimed": [
+    "supersedes_no_ranking_entries": [
       {
         "certificate": "A2_MEMBERSHIP.json",
         "entries": [
-          "that this certificate scores, ranks or prefers a candidate or a member of a family: the rho = 20 cut was ADOPTED by T0 on 2026-09-21 (D7', briefs/T0_DECISIONS_2026_09_21_STREAM2.md) and is read narrowly - the adoption carries no ranking of s7 over s10 and no minimum-|D| rule, so 'A2 is in the s7 family and not in the s10 family' stays a lattice fact, not a preference",
-          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT); the s10 negative is arithmetic of U + <20> as that certificate records it; no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+          {
+            "field": "not_claimed",
+            "text": "that this certificate scores, ranks or prefers a candidate or a member of a family: the rho = 20 cut was ADOPTED by T0 on 2026-09-21 (D7', briefs/T0_DECISIONS_2026_09_21_STREAM2.md) and is read narrowly - the adoption carries no ranking of s7 over s10 and no minimum-|D| rule, so 'A2 is in the s7 family and not in the s10 family' stays a lattice fact, not a preference"
+          },
+          {
+            "field": "not_claimed",
+            "text": "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT); the s10 negative is arithmetic of U + <20> as that certificate records it; no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+          }
+        ]
+      },
+      {
+        "certificate": "C2_cooper_s10_v5.json",
+        "entries": [
+          {
+            "field": "status",
+            "text": "LIVE v5 - promoted from C2_cooper_s10_v4_DRAFT.json on 2026-09-29 by Stream 2 acting on T0's behalf under an explicit in-session delegation from T0 (Xavier); ruling D15', recorded in briefs/T0_DECISIONS_2026_09_29_STREAM2_DELEGATED.md. Lattice authority for cooper_s10 with NO value change: derived/how/controls/tier/not_claimed are identical to v4_DRAFT; the differences are this status, the t0_acceptance block and the supersedes/provenance fields. Acceptance evidence re-run on 2026-09-29 before promotion: checkers/independent_rederivation_C2_s10_v4.py 23/23 PASS (producer != verifier); checkers/check_U1_witness_serialization.py PASS. Does NOT supersede C2_cooper_s10_v3.json (LIVE rank certificate, still the runtime rho/T source). Reversible by one T0 sentence. Nothing about cross-family comparison changes: no ranking of cooper_s7 over cooper_s10 (ledger items 8/9 stand)."
+          }
         ]
       },
       {
         "certificate": "C6_SELECTED_CANDIDATE.json",
         "entries": [
-          "any ranking of cooper_s7 over cooper_s10"
+          {
+            "field": "not_claimed",
+            "text": "any ranking of cooper_s7 over cooper_s10"
+          }
         ]
       },
       {
         "certificate": "C6_SELECTOR_COMPARISON.json",
         "entries": [
-          "any ranking of the two families"
+          {
+            "field": "not_claimed",
+            "text": "any ranking of the two families"
+          },
+          {
+            "field": "status",
+            "text": "RECORD, NOT A GATE, NOT AN ADOPTION. Neither SEL-D nor SEL-N is adopted by this certificate; AM-6 requires the selector to be named by its own T0 text before any candidate is preferred. D7' is unchanged: no ranking of cooper_s7 over cooper_s10 (the ADVISORY label that rested on D6' lifted with D15', 2026-09-29; the no-ranking rule did not)."
+          }
         ]
       },
       {
         "certificate": "CM_POINTS_RHO20.json",
         "entries": [
-          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT; the former LATTICE_CERT_DRAFT flag lifted on that ground only); no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+          {
+            "field": "not_claimed",
+            "text": "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT; the former LATTICE_CERT_DRAFT flag lifted on that ground only); no ranking of cooper_s7 over cooper_s10 follows (ledger items 8/9)"
+          }
         ]
       },
       {
         "certificate": "K3xT2_READING_S.json",
         "entries": [
-          "any ranking of cooper_s7 against cooper_s10"
+          {
+            "field": "not_claimed",
+            "text": "any ranking of cooper_s7 against cooper_s10"
+          }
         ]
       },
       {
         "certificate": "SELECTED_K3_DOSSIER.json",
         "entries": [
-          "any ranking or comparison of cooper_s7 and cooper_s10: both picks are recorded because K3_CRITERIA.md C6 names both (ledger items 8/9)"
+          {
+            "field": "not_claimed",
+            "text": "any ranking or comparison of cooper_s7 and cooper_s10: both picks are recorded because K3_CRITERIA.md C6 names both (ledger items 8/9)"
+          }
         ]
       },
       {
         "certificate": "SELECTED_K3_IDENTIFICATION.json",
         "entries": [
-          "any ranking of cooper_s7 over cooper_s10, any physical reading, any Kodaira label (ledger items 3, 4, 8, 9, 10)"
+          {
+            "field": "not_claimed",
+            "text": "any ranking of cooper_s7 over cooper_s10, any physical reading, any Kodaira label (ledger items 3, 4, 8, 9, 10)"
+          }
         ]
       },
       {
         "certificate": "T3_LEVEL_CONSISTENCY.json",
         "entries": [
-          "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT), and the identification with T rests on Dolgachev/Doran as for s7; no ranking of cooper_s7 over cooper_s10 (ledger items 8/9)"
+          {
+            "field": "not_claimed",
+            "text": "that 'this lattice is T(cooper_s10)' is more than Tier B: C2_cooper_s10_v5.json is LIVE (T0 D15', 2026-09-29, value-identical to v4_DRAFT), and the identification with T rests on Dolgachev/Doran as for s7; no ranking of cooper_s7 over cooper_s10 (ledger items 8/9)"
+          }
         ]
       }
     ]
