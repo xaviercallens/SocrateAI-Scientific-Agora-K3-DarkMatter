@@ -82,4 +82,31 @@ theorem cy_axion_no_go (m_a : ℚ) (h_mass : m_a = 115/10^25 ∨ m_a = 154/10^25
     dsimp [gd1_survives, heating_rate, K_heating, pi_approx, G_grav, ln_Lambda, t_age, hbar, v_rel, eV_to_kg, rho_local] at h
     norm_num at h
 
+/-- The GD-1 heating rate constant `K_heating` is strictly positive. -/
+theorem heating_constant_pos : 0 < K_heating := by
+  dsimp [K_heating, pi_approx, G_grav, ln_Lambda, t_age, hbar, v_rel, eV_to_kg, rho_local]
+  norm_num
+
+/-- Every positive axion mass yields a strictly positive heating rate. -/
+theorem heating_rate_pos_of_pos {m_a : ℚ} (hm : 0 < m_a) : 0 < heating_rate m_a := by
+  unfold heating_rate
+  exact div_pos heating_constant_pos (pow_pos hm 3)
+
+/-- Heating rate is antitone in axion mass (`m_a⁻³` suppression). -/
+theorem heating_rate_antitone {m₁ m₂ : ℚ} (hm₁ : 0 < m₁) (h₁₂ : m₁ ≤ m₂) :
+    heating_rate m₂ ≤ heating_rate m₁ := by
+  unfold heating_rate
+  have hpow : m₁ ^ 3 ≤ m₂ ^ 3 := by gcongr
+  exact div_le_div_of_nonneg_left heating_constant_pos.le (pow_pos hm₁ 3) hpow
+
+/-- GD-1 survival is upward-closed in axion mass on `(0, ∞)`. -/
+theorem gd1_survives_monotone {m₁ m₂ : ℚ} (hm₁ : 0 < m₁) (h₁₂ : m₁ ≤ m₂)
+    (hsurv : gd1_survives m₁) : gd1_survives m₂ :=
+  lt_of_le_of_lt (heating_rate_antitone hm₁ h₁₂) hsurv
+
+/-- Explicit non-vacuity witness: heavy `10⁻¹⁹ eV` fuzzy dark matter survives the GD-1 stream bound. -/
+theorem fdm_heavy_mass_survives_gd1 : gd1_survives (1 / 10^19) := by
+  dsimp [gd1_survives, heating_rate, K_heating, pi_approx, G_grav, ln_Lambda, t_age, hbar, v_rel, eV_to_kg, rho_local]
+  norm_num
+
 end Agora.Discovery.FuzzyDarkMatter
