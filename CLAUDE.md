@@ -93,7 +93,7 @@ contradicts it, the document carries (or needs) a dated correction note.
    Shioda–Inose) and is never to be presented as corroboration; CM points are dense on the curve,
    so the cut gives a finite list only per discriminant; no CM point maps to any observable (rule 4
    stands); `K3_CRITERIA.md` is not edited by this ruling (§6 amendment protocol), and gate T3 is
-   still not adopted. Widening any of these needs its own T0 text.
+   still not adopted. Widening any of these needs its own T0 text. *(Dated note 2026-12-04: the bar on ranking s7 against s10 is narrowed by item 15, for the selector only.)*
 
 9. **A C6 selector is ADOPTED, narrowly (AM-8, 2026-09-28; `K3_CRITERIA.md` C6, `briefs/
    STREAM2_AM8_SELECTOR_COMPARISON_2026_09_28.md`).** T0 chose "SEL-D: minimal `|disc T|`" from two
@@ -105,7 +105,7 @@ contradicts it, the document carries (or needs) a dated correction note.
    number alone) — `T = A₂` (`D = −3`) for cooper_s7, `T = ⟨2⟩⊕⟨2⟩` (`D = −4`) for cooper_s10
    (ADVISORY, D6′ untouched). Nothing else in item 8 changes: no cross-family ranking, no physical
    reading, no promotion of s10's DRAFT lattice certificate, gate T3 still not adopted. Reversible by
-   one T0 sentence.
+   one T0 sentence. *(Dated note 2026-12-04: the bar on ranking s7 against s10 is narrowed by item 15, for the selector only.)*
 
 10. **No Kodaira label for the explicit Weierstrass model either (D14′, 2026-09-29, taken on T0's
     behalf under explicit delegation and confirmed by T0 the same day;
@@ -123,18 +123,19 @@ contradicts it, the document carries (or needs) a dated correction note.
     of cooper_s7 over cooper_s10 (items 8/9); `C2_cooper_s10_v3.json` stays the runtime ρ/T source;
     the identification with T is still Tier B (Dolgachev/Doran); certificates emitted before
     2026-09-29 keep their `LATTICE_CERT_DRAFT` flags until re-emitted (value-identical,
-    provenance-stale). Reversible by one T0 sentence (v4_DRAFT retained unchanged).
+    provenance-stale). Reversible by one T0 sentence (v4_DRAFT retained unchanged). *(Dated note 2026-12-04: the bar on ranking s7 against s10 is narrowed by item 15, for the selector only.)*
 12. **"K3×T²" means Reading S, the Shioda–Inose pairing (D29′, 2026-10-08, on T0's behalf under explicit delegation;
     `briefs/T0_DECISIONS_2026_10_07_STREAM2_DELEGATED.md`).** In selection criteria, X is paired with E×E′, E and E′ cyclically
     n-isogenous, so T(X) ≅ U⊕⟨2n⟩. That isometry is computed in `K3xT2_READING_S.json`, so Morrison 1984 is not needed. The
     plain product reading P is recorded as supplying no candidate-dependent datum. A compactification's T² is **not** E or E′:
     the physical reading stays Tier C. T3 stays unscored, K3_CRITERIA.md is unedited, and nothing ranks s7 against s10.
-    Reversible by one T0 sentence.
+    Reversible by one T0 sentence. *(Dated note 2026-12-04: the bar on ranking s7 against s10 is narrowed by item 15, for the selector only.)*
 13. **T3 is a HARD gate (AM-9, D30′, 2026-10-08, on T0's instruction "start T3").** This supersedes the "gate T3 still not
     adopted" wording in items 8 and 9 (left as written, dated). A `T3_DISAGREE` certificate triggers F1; an absent one does not;
     T3 never scores, and its stated limits stand (UNESTABLISHED power, directional). **Scoring was considered and NOT adopted
     (D31′):** no ranking run is allowed before the v1.0 freeze, C4/C5 have no checkers, and s7/s10 tie on every hard gate.
     `autoevolve/run_ranking.py`, named by the autoevolve skill, does not exist (rule 4). Reversible by one T0 sentence.
+    *(Dated note 2026-12-04: item 15 adopts a cross-family selector, not a score; D31′ and the ban on ranking runs stand.)*
 
 14. **K3×K3 is ADOPTED as a second compactification model, narrowly (D36′, 2026-11-29, T0's own sentence "go for 2";
     `briefs/T0_DECISIONS_2026_11_29_STREAM2_DELEGATED.md`).** M-theory on S₁×S₂ with G-flux (Aspinwall–Kallosh; in the F-theory
@@ -143,6 +144,20 @@ contradicts it, the document carries (or needs) a dated correction note.
     S3-00 §2(b) is not re-opened for the cooper fourfold, no observable or coefficient may be written. `KK1_K3xK3_FLUX_CENSUS.json`
     is a **record**: never a gate, never scored; its base-rate block (every class with D ≤ 24 occurs) is part of any citation of
     it. The partner surface of a selected candidate is not specified by anything in the program. Reversible by one T0 sentence.
+
+15. **The C6 selector is WIDENED across the Tier-A register (AM-10, D44′, 2026-12-04, T0's own sentence "va pour B
+    considerant notre nouvelle capacite de tester plus avec notre boucle"; `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`).**
+    - Minimal `|disc T|` across {cooper_s7, cooper_s10} **selects X₃** (cooper_s7, T = A₂, D = −3, z = ∞).
+    - The next family's pick, **X₄** (cooper_s10, T = ⟨2⟩⊕⟨2⟩, D = −4), is the **paired control arm**. It runs beside
+      X₃ with the same protocol, is not a co-candidate, and is not removed from the register (D5 unchanged).
+    - Verified by `check_C6_selector_crossfamily.py` → `C6_CROSSFAMILY_SELECTOR.json`, which lists in band the earlier
+      certificates whose "no ranking" entry this supersedes.
+    - This narrows items 8, 9, 11 and 12, and C6's "not a ranking", **for the selector only**. What does not change:
+      - no score and no ranking run (item 13, D31′, §4);
+      - no physical reading (item 4, F5b): "the charges fix the geometry" is Tier C;
+      - the agreement with the attractor mechanism is not corroboration;
+      - `SELECTOR.md` stays a DRAFT until T0 freezes the fallback's failure criterion and the arm template.
+    - Reversible by one T0 sentence (restores AM-8 alone).
 
 ## Escalation
 Anything touching a pinned document, a frozen criterion, or this ledger is T0-owned

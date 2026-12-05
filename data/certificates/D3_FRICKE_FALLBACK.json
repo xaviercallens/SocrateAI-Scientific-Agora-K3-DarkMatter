@@ -1,0 +1,118 @@
+{
+  "certificate": "D3_FRICKE_FALLBACK",
+  "checker": "checkers/check_D3_fricke_fallback.py",
+  "checker_version": "1.0.0",
+  "date": "2026-12-05",
+  "tier": "B",
+  "status": "RECORD, NOT A GATE. D3 of the owner's memo of 2026-12-02, run before SELECTOR.md is frozen (its section 4 allows it). Lists the candidates of the symmetric fallback selector; does not freeze the fallback, its failure criterion or any tiebreak. Nothing is scored or ranked.",
+  "result": {
+    "cooper_s7": {
+      "n": 7,
+      "group": "Gamma_0(7)*",
+      "elliptic_orders": [
+        2,
+        2,
+        3
+      ],
+      "gauss_bonnet": {
+        "area_over_2pi": "2/3",
+        "orbifold_euler_rhs": "2/3",
+        "cusps_after_quotient": "1"
+      },
+      "fricke_fixed_elliptic_points": [
+        {
+          "z": "1/27",
+          "D0": -28,
+          "v": [
+            1,
+            -1,
+            0
+          ],
+          "stabiliser_order": 2,
+          "stabiliser_dets": [
+            7
+          ],
+          "points_on_X0n_star": 1,
+          "gamma0_classes": 1,
+          "completeness": "COMPLETE"
+        },
+        {
+          "z": "-1",
+          "D0": -7,
+          "v": [
+            2,
+            -4,
+            1
+          ],
+          "stabiliser_order": 2,
+          "stabiliser_dets": [
+            7
+          ],
+          "points_on_X0n_star": 1,
+          "gamma0_classes": 1,
+          "completeness": "COMPLETE"
+        }
+      ],
+      "count": 2,
+      "ambiguous": true,
+      "selector_point_is_fricke": false
+    },
+    "cooper_s10": {
+      "n": 10,
+      "group": "Gamma_0(10)*",
+      "elliptic_orders": [
+        2,
+        2,
+        4
+      ],
+      "gauss_bonnet": {
+        "area_over_2pi": "3/4",
+        "orbifold_euler_rhs": "3/4",
+        "cusps_after_quotient": "1"
+      },
+      "fricke_fixed_elliptic_points": [
+        {
+          "z": "1/16",
+          "D0": -40,
+          "v": [
+            1,
+            -1,
+            0
+          ],
+          "stabiliser_order": 2,
+          "stabiliser_dets": [
+            10
+          ],
+          "points_on_X0n_star": 1,
+          "gamma0_classes": 2,
+          "completeness": "COMPLETE"
+        }
+      ],
+      "count": 1,
+      "ambiguous": false,
+      "selector_point_is_fricke": false
+    },
+    "gamma0_10_plus_10": {
+      "gauss_bonnet": {
+        "area_over_2pi": "3/2",
+        "orbifold_euler_rhs": "7/4",
+        "cusps_after_quotient": "2"
+      },
+      "fails": true
+    }
+  },
+  "inputs": {
+    "sha256": {
+      "ELLIPTIC_POINTS_ARE_CM.json": "37e3b735765ce4a7a13acf25c590b2e4265fc8a158dd5b8b33d4ac29344b0ab3",
+      "CM_COMPLETENESS.json": "c9749d68a1d06d62f98707641f22c68df453f6cf664da715c04542477c44a5c6"
+    }
+  },
+  "not_claimed": [
+    "a definition of the fallback selector at N = 7 (two candidates; a tiebreak would need a T0 text)",
+    "that the fallback is or is not triggered (its failure criterion is TBD-AT-FREEZE)",
+    "any physical reading (ledger item 4; F5b)",
+    "fixed points of W_N on X_0(N) itself, beyond the Gamma0-class counts read from CM_COMPLETENESS.json"
+  ],
+  "controls": "checkers/test_D3_fricke_fallback_controls.py",
+  "provenance": "Generated-by: Claude (Opus 5.5), Stream 2 | Verified-by: checkers/test_D3_fricke_fallback_controls.py | Reviewed-by: T0 N"
+}

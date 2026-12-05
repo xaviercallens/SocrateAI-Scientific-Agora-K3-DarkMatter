@@ -2,6 +2,15 @@
 
 **Last updated:** 2026-09-29 (D14′–D18′ taken on T0's behalf under explicit delegation — `briefs/T0_DECISIONS_2026_09_29_STREAM2_DELEGATED.md`: no Kodaira labels for the explicit model; `C2_cooper_s10_v5.json` LIVE; CI red-run diagnosis + fixes + standing rule 6; Stream 3 restarted by notice §9; LeanMaster closed for this project, MCP server kept. Paper: PR #70. Orientation block below dates from 2026-07-26) · **Release:** `v0.3.16-tw2-steps-0-2bi` (D23′; WP-TW2 steps 0, 1, 2a, 2b-i: P̄·Ō = n − 2 generically; ρ = 20 loci resolved — the AM-8 K3 has an A₂ root fibre and no section; √−7 at z = 1/27 exhibited over Q; tagged only on a green post-merge run, rule 6) · **Previous TODO:** commit history
 
+> **2026-12-04 (D44′, T0's own sentence "va pour B …"):** AM-10 widens the C6 selector across the Tier-A register: X₃ (cooper_s7,
+> D = −3) selected, X₄ (cooper_s10, D = −4) its paired control arm; not a score (§4, D31′); ledger item 15. `SELECTOR.md` stays a DRAFT
+> until T0 gives the fallback's failure criterion and the Arm template.
+>
+> **2026-12-05, D3 run (record, not a gate):**
+> - The s10 curve is Γ₀(10)\*, the memo's "Γ₀(10)+" in Conway–Norton notation. The Fricke-only Γ₀(10)+10 fails Gauss–Bonnet.
+> - The fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40, two Γ₀(10)-classes).
+> - Brief: `briefs/STREAM2_D3_FRICKE_FALLBACK_2026_12_05.md`.
+>
 > **2026-11-29, Zenodo (D39′):** report + archive of WP-KK1/KK2/KK3 published as **10.5281/zenodo.24651646** (concept
 > 10.5281/zenodo.24651645) from commit `6ded3e6`, CI green. WP-KK2: CM product decompositions (Laface's counts reproduced; an
 > A–K remark not reproduced). WP-KK3: tr H at the heterotic Narain point of BKW eq. (95), saturated only at T_X = (1,0,1);
@@ -37,6 +46,12 @@
 
 ## 🔴 Open — needs a human
 
+- [x] **T0: the December 2026 selector decision — ANSWERED 2026-12-04, option B (D44′, AM-10, ledger item 15;
+      `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). Still open: the fallback's failure criterion and the Arm template (`SELECTOR.md`).**
+      Original entry: — the attractor selector coincides with AM-8 SEL-D within
+      cooper_s7 (D = −3, T = A₂); choosing X₃ over X₄ is a cross-family ordering that C6 and ledger items 8, 9, 13 bar. Answer
+      option A (pairing), B (AM-10 widening) or C (defer), plus the fallback's failure criterion and the Arm template:
+      `briefs/STREAM2_DEC2026_ATTRACTOR_SELECTOR_RECONCILIATION_2026_12_04.md`; `SELECTOR.md` is a DRAFT until then.
 - [x] **T0: v0.4.0 — ANSWERED (2026-07-27, D4′):** it still means "Gate E PASS", original
       meaning retained; stays parked until a valid empirical route exists (D1/E-012
       unchanged). Record: `briefs/T0_DECISIONS_2026_07_27_STREAM2.md`.
@@ -490,6 +505,10 @@ python3 checkers/check_C6_selector_comparison.py              # C6 selector comp
 python3 checkers/test_C6_selector_comparison_controls.py      # 13 controls
 python3 checkers/check_C6_selector_adopted.py                 # verifies AM-8's K3_CRITERIA.md prose against recomputation
 python3 checkers/test_C6_selector_adopted_controls.py         # 5 controls
+python3 checkers/check_C6_selector_crossfamily.py             # AM-10 (D44'): cross-family min |disc T| -> X3 selected, X4 control arm, vs the prose
+python3 checkers/test_C6_selector_crossfamily_controls.py     # 10 controls (tie, inverted rule, swapped claim, s18, curve count, F8, ...)
+python3 checkers/check_D3_fricke_fallback.py                  # D3 record: Gauss-Bonnet Gamma_0(7)+, Gamma_0(10)* (not +10); W_N-fixed elliptic points
+python3 checkers/test_D3_fricke_fallback_controls.py          # 8 controls (det tamper, +10 group, orders, non-involution, claim, curve count)
 python3 scripts/render_paper_tables.py --check                # papers/tables/*.tex match the certificates (papers 2026-09-29 and 2026-10-08)
 python3 checkers/test_render_paper_tables_controls.py         # 18 checks (P0 x9; tampered cert changes each table incl. fibration orders + advisory flag; stale fails --check)
 python3 scripts/check_tier_language.py papers/stream2_selection_geometry_2026_09_29.tex  # paper prose: 0 violations
