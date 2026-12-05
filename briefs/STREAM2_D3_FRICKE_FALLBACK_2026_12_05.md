@@ -6,15 +6,19 @@
 `checkers/test_D3_fricke_fallback_controls.py`. **Inputs:** `ELLIPTIC_POINTS_ARE_CM.json` (stabilisers, with their
 determinants) and `CM_COMPLETENESS.json`. No value is typed.
 
-## Correction to the memo's wording, first (standing rule 4)
+## Notation first (standing rule 4)
 
-The memo of 2026-12-02 asks for "Gauss–Bonnet pour Γ₀(7)+7 et Γ₀(10)+". **For N = 10 the group is Γ₀(10)\*, the quotient by
-all of W₂, W₅ and W₁₀, not Γ₀(10)+10.**
+The memo of 2026-12-02 asks for "Gauss–Bonnet pour Γ₀(7)+7 et Γ₀(10)+". The two conventions read "Γ₀(10)+" differently.
+- **The memo follows Conway–Norton.** There "N+" is Γ₀(N) extended by all its Atkin–Lehner involutions, and "N+e" by W_e alone, so
+  the memo's "Γ₀(10)+" is **Γ₀(10)\***, the quotient by W₂, W₅ and W₁₀.
+- **This repository writes Γ₀(n)+ for the Fricke extension alone** (Dolgachev/Doran; `DEEPTHINK_ALIGNMENT_BRIEF_S10_COMPOSITE_LEVEL_2026_08_01.md`).
+  In its notation the memo's group is Γ₀(10)\*, and Γ₀(10)+ would be Γ₀(10)+10.
+
+The computation uses Γ₀(10)\*, the group the memo names in Conway–Norton's notation.
 - With cooper_s10's elliptic orders (2, 2, 4), Γ₀(10)\* satisfies the exact orbifold identity (area/2π = 3/4 = 3/4).
-- Γ₀(10)+10 fails it (area/2π = 3/2, against 7/4 on the Euler side).
-- Audit clause F6 already recorded this on 2026-09-21, and this checker recomputes it.
-
-For N = 7 the memo's group is right: Γ₀(7)+ = Γ₀(7)\*, with orders (2, 2, 3) and area/2π = 2/3 = 2/3.
+- The Fricke-only Γ₀(10)+10 fails it (3/2 against 7/4). It is kept as a control so that the notation cannot be misread.
+- Audit clause F6 recorded this on 2026-09-21, and this checker recomputes it.
+- For N = 7 the two notations agree: Γ₀(7)+ = Γ₀(7)\*, orders (2, 2, 3), 2/3 = 2/3.
 
 ## The fixed points of W_N among the elliptic points
 

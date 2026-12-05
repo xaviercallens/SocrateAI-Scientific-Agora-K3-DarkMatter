@@ -12,7 +12,8 @@ Inputs, all existing certificates (no value typed):
 What it computes:
 1. Gauss-Bonnet: the exact orbifold identity, with the function of check_external_review_fable_2026_09_21.py (audit clause
    F6), for the quotient each family's group names (s7: Gamma_0(7)*, quotient order 2; s10: Gamma_0(10)*, quotient order 4).
-   As a control on the memo's wording "Gamma_0(10)+", the Fricke-only quotient Gamma_0(10)+10 (order 2) must FAIL with s10's
+   The memo's "Gamma_0(10)+" is Conway-Norton notation for Gamma_0(10)*. This repository writes Gamma_0(n)+ for the
+   Fricke extension, so the Fricke-only quotient Gamma_0(10)+10 (order 2) is kept as a control: it must FAIL with s10's
    elliptic orders.
 2. Fricke fixed points: an elliptic point is fixed by W_N on the family curve iff its stabiliser contains an element of
    determinant N. That element must be an involution: trace 0, order 2 in PSL2.

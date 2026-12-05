@@ -7,7 +7,7 @@
 > until T0 gives the fallback's failure criterion and the Arm template.
 >
 > **2026-12-05, D3 run (record, not a gate):**
-> - The s10 curve is Γ₀(10)\*, not the memo's Γ₀(10)+ (+10 fails Gauss–Bonnet).
+> - The s10 curve is Γ₀(10)\*, the memo's "Γ₀(10)+" in Conway–Norton notation. The Fricke-only Γ₀(10)+10 fails Gauss–Bonnet.
 > - The fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40, two Γ₀(10)-classes).
 > - Brief: `briefs/STREAM2_D3_FRICKE_FALLBACK_2026_12_05.md`.
 >

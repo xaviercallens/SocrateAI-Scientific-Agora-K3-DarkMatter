@@ -43,7 +43,7 @@ that could inform it.
 
 ## 4. What may start before the freeze
 
-D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+ and Γ₀(10)\* (not Γ₀(10)+10, which fails it). It needs no
+D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+ and Γ₀(10)\* (the memo's "Γ₀(10)+" in Conway–Norton notation; the Fricke-only Γ₀(10)+10 fails it). It needs no
 selector, and it was run on 2026-12-05 (§3). Nothing that uses X₃
 as "the" K3 starts before the freeze.
 
