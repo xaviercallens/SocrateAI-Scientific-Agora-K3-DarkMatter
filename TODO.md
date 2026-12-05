@@ -4,7 +4,12 @@
 
 > **2026-12-04 (D44′, T0's own sentence "va pour B …"):** AM-10 widens the C6 selector across the Tier-A register: X₃ (cooper_s7,
 > D = −3) selected, X₄ (cooper_s10, D = −4) its paired control arm; not a score (§4, D31′); ledger item 15. `SELECTOR.md` stays a DRAFT
-> until T0 gives the fallback's failure criterion and the Arm template. Next: D3 (fixed points of W_N, Gauss–Bonnet), which needs neither.
+> until T0 gives the fallback's failure criterion and the Arm template.
+>
+> **2026-12-05, D3 run (record, not a gate):**
+> - The s10 curve is Γ₀(10)\*, not the memo's Γ₀(10)+ (+10 fails Gauss–Bonnet).
+> - The fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40, two Γ₀(10)-classes).
+> - Brief: `briefs/STREAM2_D3_FRICKE_FALLBACK_2026_12_05.md`.
 >
 > **2026-11-29, Zenodo (D39′):** report + archive of WP-KK1/KK2/KK3 published as **10.5281/zenodo.24651646** (concept
 > 10.5281/zenodo.24651645) from commit `6ded3e6`, CI green. WP-KK2: CM product decompositions (Laface's counts reproduced; an
@@ -502,6 +507,8 @@ python3 checkers/check_C6_selector_adopted.py                 # verifies AM-8's 
 python3 checkers/test_C6_selector_adopted_controls.py         # 5 controls
 python3 checkers/check_C6_selector_crossfamily.py             # AM-10 (D44'): cross-family min |disc T| -> X3 selected, X4 control arm, vs the prose
 python3 checkers/test_C6_selector_crossfamily_controls.py     # 10 controls (tie, inverted rule, swapped claim, s18, curve count, F8, ...)
+python3 checkers/check_D3_fricke_fallback.py                  # D3 record: Gauss-Bonnet Gamma_0(7)+, Gamma_0(10)* (not +10); W_N-fixed elliptic points
+python3 checkers/test_D3_fricke_fallback_controls.py          # 8 controls (det tamper, +10 group, orders, non-involution, claim, curve count)
 python3 scripts/render_paper_tables.py --check                # papers/tables/*.tex match the certificates (papers 2026-09-29 and 2026-10-08)
 python3 checkers/test_render_paper_tables_controls.py         # 18 checks (P0 x9; tampered cert changes each table incl. fibration orders + advisory flag; stale fails --check)
 python3 scripts/check_tier_language.py papers/stream2_selection_geometry_2026_09_29.tex  # paper prose: 0 violations

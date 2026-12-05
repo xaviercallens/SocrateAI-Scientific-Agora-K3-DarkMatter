@@ -29,13 +29,22 @@ is a control, not a co-candidate, and it stays in the register (AM-10).
 **Symmetric selector:** the Fricke fixed point on the period modulus. It is known to be ambiguous at N = 7: W₇ gives two surfaces,
 D = −28 and D = −7 (C6, AM-6; audit clause F8).
 
+**D3 record (2026-12-05, `briefs/STREAM2_D3_FRICKE_FALLBACK_2026_12_05.md`, `D3_FRICKE_FALLBACK.json`):**
+- On X₀(7)\*, W₇ fixes two elliptic points, D = −28 and D = −7: ambiguous.
+- On X₀(10)\*, W₁₀ fixes one, D = −40, which has two Γ₀(10)-classes: unique on the quotient curve, not on X₀(10).
+- Neither X₃ nor X₄ is a Fricke point.
+
+The freeze therefore also needs: a tiebreak at N = 7, or the acceptance of two surfaces; the curve on which fixed points are
+counted; and the fallback's scope across families under AM-10.
+
 **Activated only if:** `TBD-AT-FREEZE` — the pre-registered failure criterion of the attractor arm against its paired control.
 It must name the observable or check, its threshold, and the verdicts "failed", "passed" and "inconclusive", before any computation
 that could inform it.
 
 ## 4. What may start before the freeze
 
-D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+7 and Γ₀(10)+. It needs no selector. Nothing that uses X₃
+D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+ and Γ₀(10)\* (not Γ₀(10)+10, which fails it). It needs no
+selector, and it was run on 2026-12-05 (§3). Nothing that uses X₃
 as "the" K3 starts before the freeze.
 
 ## 5. What this file does not do
