@@ -145,7 +145,9 @@ Verdicts of level 2:
 - Register version 0 states that no candidate can pass on the present data (its header and §4). It enables exclusion
   records only.
 - Two facts were seen before this protocol, so no later criterion may treat them as blind predictions:
-  - in the loop's Lean data the first flux row is (flux 3, (1,1,1), (1,1,1)) and the second (flux 4, (1,0,1), (1,0,1))
+  - in `KK1_K3xK3_FLUX_CENSUS.json` (`result.census`), the rows whose two forms are both (1,1,1) carry flux 3, 9, 12
+    and 21, and the rows whose two forms are both (1,0,1) carry flux 4, 8, 16 and 20; all eight have
+    `orientifold_reading = false`. The smallest of each (3 and 4) are the first two rows of the loop's Lean data
     (Simulator `vacua_filter/lean/VacuaFilter/K3K3Data.lean` l. 11–12). The census is a record, never a gate (ledger
     item 14), and its base-rate block is part of any citation;
   - in `KK4_NARAIN_POINTS_OF_A_LATTICE.json`, `result.table[0]` (T = (1,0,1)) has tr H = 4 with `saturates_bound = true`,
@@ -167,7 +169,9 @@ candidate that is not already certified:
 - **K3-SEL-F1**: the paired formal dossier of X₃, X₄ and the Fricke points is assembled from theorems already checked by
   the Lean kernel, with one new record of the flux rows ("certificates only, never scored");
 - **K3-SEL-T1**: a reading package that looks in the literature for a translation in which the arithmetic of T enters.
-  No computation.
+  No computation. *Returned the same day: none found*
+  (`briefs/STREAM2_K3_SEL_T1_READING_2026_12_07.md`; arXiv only, 43 papers fetched, not read cover to cover). Level 2
+  of §3 therefore stays "inconclusive".
 
 ## 5. What this file does not do
 
