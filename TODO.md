@@ -48,6 +48,8 @@
 
 - [x] **T0: the December 2026 selector decision — ANSWERED 2026-12-04, option B (D44′, AM-10, ledger item 15;
       `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). Still open: the fallback's failure criterion and the Arm template (`SELECTOR.md`).**
+      *(Dated note 2026-12-07: T0 chose the entries — D45′, `briefs/T0_DECISIONS_2026_12_07_STREAM2.md`. `SELECTOR.md` now carries them;
+      it is still not frozen: T0's reading and tag are owed, and the level-1 checker is to be written.)*
       Original entry: — the attractor selector coincides with AM-8 SEL-D within
       cooper_s7 (D = −3, T = A₂); choosing X₃ over X₄ is a cross-family ordering that C6 and ledger items 8, 9, 13 bar. Answer
       option A (pairing), B (AM-10 widening) or C (defer), plus the fallback's failure criterion and the Arm template:

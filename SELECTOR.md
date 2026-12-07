@@ -1,10 +1,15 @@
-# SELECTOR — DRAFT, NOT FROZEN
+# SELECTOR — ENTRIES DECIDED 2026-12-07, NOT YET FROZEN (no tag)
 
-**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen.**
+**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen: the freeze is
+T0's git tag on this file, and no tag exists.**
 - **Scope decided:** T0 chose option B the same day (D44′, `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). The selector of record is
   C6's AM-10, minimal |disc T| across the Tier-A register, verified by `C6_CROSSFAMILY_SELECTOR.json`. §1 and §2 below restate it
   and may be relied on.
-- **Still open:** §3's failure criterion and §2's arm template. T0 freezes this file, under a git tag, once both are given.
+- **Entries decided:** on 2026-12-07 T0 chose the arm template (§2), the curve, the N = 7 rule, the fallback's scope and the
+  two-level failure criterion (§3): D45′, `briefs/T0_DECISIONS_2026_12_07_STREAM2.md`. Each was chosen from written options
+  (`briefs/STREAM2_SELECTOR_FREEZE_OPTIONS_2026_12_07.md`, `briefs/STREAM2_SELECTOR_LOOP_PROPOSAL_2026_12_07.md`).
+- **Still open:** T0's reading of this text and the tag. Two checkers named in §3 do not exist yet; §3 says how the verdict is
+  read until they do.
 
 ## 1. Selector
 
@@ -22,7 +27,23 @@ X₄ = Inose(E_i × E_i), D = −4, T = ⟨2⟩ ⊕ ⟨2⟩: cooper_s10's SEL-D 
 is fixed by its T, Shioda–Inose, Tier L; named X₄ in `SELECTED_K3_IDENTIFICATION.json`). It runs beside X₃ with the same protocol. It
 is a control, not a co-candidate, and it stays in the register (AM-10).
 
-**Arm template** (Arm V / Arm P / Arm 0 of "the K3 review"): `TBD-AT-FREEZE` — the template was not found in the program repositories.
+**Arm template** (Arm V / Arm P / Arm 0 of the K3 review,
+`docs/literature/external_reviews/FABLE51_K3_SELECTION_REVIEW_2026_09_21.md` l. 404–412; cited as a protocol, not as
+evidence). *(Dated correction, 2026-12-07: the draft of 2026-12-04 said the template "was not found in the program
+repositories". It is in this repository, at the lines cited.)* For each surface S in {X₃ (selected), X₄ (paired control)}:
+- Arm V(S): S itself, the rank-20 CM point of its family (z = ∞).
+- Arm P(S): a nearby non-CM member of the same family, matched on every continuous quantity the model has, with no
+  rank jump.
+- Arm 0(S): a generic (non-CM) member of the same family, with the family's generic transcendental lattice as in its
+  C2 certificate (`C2_cooper_s7_v6.json`, `C2_cooper_s10_v5.json`).
+- Kill rule: if V and P cannot be matched, no claim.
+
+X₄ is a second V-type point (also CM, rank 20), run in parallel with X₃; it is not Arm P.
+
+**Status of the template: NOT POSABLE** (`briefs/EXTERNAL_REVIEW_FABLE51_AUDIT_AND_DIRECTIONS_2026_09_27.md` §3 item 4: the
+design needs an observable at a CM point; ledger item 4 / F5b; the lattice-only version is vacuous). No arm is run until
+the conditions of §3, level 2, are met. Until then the only operative arm rule is AM-10's: every checker-level computation
+that uses X₃ is run on X₄ with the same protocol.
 
 ## 3. Fallback
 
@@ -34,12 +55,106 @@ D = −28 and D = −7 (C6, AM-6; audit clause F8).
 - On X₀(10)\*, W₁₀ fixes one, D = −40, which has two Γ₀(10)-classes: unique on the quotient curve, not on X₀(10).
 - Neither X₃ nor X₄ is a Fricke point.
 
-The freeze therefore also needs: a tiebreak at N = 7, or the acceptance of two surfaces; the curve on which fixed points are
-counted; and the fallback's scope across families under AM-10.
+**Curve (decided, D45′).** Fixed points of W_N are counted on X₀(N)\* = X₀(N)/⟨all Atkin–Lehner involutions⟩, the curve
+the family's coordinate uniformises (T1):
+- for N = 7, X₀(7)\* = X₀(7)/⟨W₇⟩ (written Γ₀(7)+ in this repository, 7+ in Conway–Norton);
+- for N = 10, X₀(10)\* = X₀(10)/⟨W₂, W₅, W₁₀⟩ (Γ₀(10)\* here, 10+ in Conway–Norton; **not** Γ₀(10)+10 = X₀(10)/⟨W₁₀⟩).
 
-**Activated only if:** `TBD-AT-FREEZE` — the pre-registered failure criterion of the attractor arm against its paired control.
-It must name the observable or check, its threshold, and the verdicts "failed", "passed" and "inconclusive", before any computation
-that could inform it.
+This is the curve on which AM-8 and AM-10 count uniqueness (`CM_COMPLETENESS.json`, `points_on_X0n_star`).
+
+**N = 7 (decided, D45′): the fallback names two surfaces, not one.** They are the W₇-fixed points D = −28 (z = 1/27) and
+D = −7 (z = −1) on X₀(7)\* (`D3_FRICKE_FALLBACK.json`). No tiebreak is adopted. If the fallback is activated in cooper_s7,
+both are run with the same protocol, and nothing downstream may treat either as "the" K3 of the program. A tiebreak, if
+ever wanted, needs its own T0 text naming the extremised quantity, with the other selectors listed beside it (AM-6).
+
+**Scope (decided, D45′): paired.** The fallback keeps AM-10's pairing.
+- The selected arm is replaced by the Fricke point(s) of the family that carried the attractor pick (cooper_s7: W₇, the
+  N = 7 rule above).
+- The control arm is replaced by the Fricke point(s) of the control family (cooper_s10: W₁₀; at this commit one point,
+  D0 = −40, per `D3_FRICKE_FALLBACK.json` `result.cooper_s10.fricke_fixed_elliptic_points`).
+- Both are counted on X₀(N)\*.
+- The fallback's candidates are read from `D3_FRICKE_FALLBACK.json` **re-emitted** on the inputs that produced the failure
+  verdict, never from the copy at the tag: D3 reads the same input whose change would cause the failure.
+- A family removed by a failing hard gate contributes no arm. If only one family remains, its Fricke point(s) are run
+  without a control, flagged UNCONTROLLED, and T0 is asked before anything downstream relies on them.
+
+### Failure criterion (decided, D45′): two levels
+
+**Activated only if** the attractor arm fails at level 1 or at level 2 below. "Inconclusive" never activates the fallback;
+it is escalated to T0. The criterion is a gate, never a margin: it excludes or activates, and contributes no score term
+(K3_CRITERIA §4, D31′).
+
+**Level 1, integrity (evaluable now).** It tests that the attractor rule stays defined on certified inputs and that its
+pick survives the hard gates. It does not test that the attractor selector is physically right.
+
+Checks, each run on both arms with the same inputs at every re-emission of a certificate they read:
+- **(S) Separation.** `checkers/check_C6_selector_crossfamily.py` exits 0, and its certificate names
+  selected = cooper_s7 (D = −3, z = ∞) and control_arm = cooper_s10 (D = −4, z = ∞), as in
+  `data/certificates/C6_CROSSFAMILY_SELECTOR.json` (fields `selected.D`, `control_arm.D`).
+- **(H) Hard gates** (K3_CRITERIA.md §4 as it stands at the tag, plus T3 under AM-9). For the arm's family: no certificate
+  with a failing verdict for C1, C2 or C3-symbolic, and no `T3_DISAGREE`.
+
+Verdicts of level 1:
+- **failed**:
+  - (S) refuses for a reason that names cooper_s7 (not unique on its curve; the window does not realise its minimum);
+  - or (S) refuses on a tie between the two arms;
+  - or (S) names a selected surface other than cooper_s7 / D = −3;
+  - or (H) fails for cooper_s7 while (H) passes for cooper_s10.
+- **passed**: (S) exits 0 as stated and (H) passes on both arms.
+- **inconclusive**:
+  - (H) fails for cooper_s10 (the control is lost), or fails on both arms;
+  - or (S) refuses for a reason that does not single out cooper_s7 (for example AM-10's prose text missing);
+  - or a certificate that a check needs is absent or DRAFT (K3_CRITERIA.md §4: neither a pass nor a failure).
+
+*Disclosed prior knowledge.* When this text was written every input existed and every check passed, on both families:
+C1 `PASS(60)`, C2 LIVE (v6, v5), C3b `SYM2_OPERATOR_IDENTITY_PROVEN`, `T3_AGREE`, and
+`check_C6_selector_crossfamily.py` exit 0 (re-run on 2026-12-07). Level 1 therefore reads "passed" today, and it can only
+change through a re-emitted or retracted certificate.
+
+*Evaluator.* A dedicated checker with negative controls, to be written from this text alone; it does not exist yet. Until
+it does, the verdict is read by hand from the certificate fields listed above, and each reading is recorded in a brief as
+a manual reading. The extension of `check_D3_fricke_fallback.py` that tells which arm was removed does not exist either.
+
+**Level 2, loop clause (evaluable only in a registered campaign of the vacua-filter loop).** The loop is the programme
+`vacua_filter/` of the DualScaleSimulator repository; its register is `vacua_filter/REGISTER.md` (version 0 at Simulator
+commit `34412f1`). A campaign may evaluate this level only if all of the following hold, each recorded in the campaign's
+own registration before any real data vector is read:
+1. T0 has admitted, in writing, a translation layer (Layer T, version ≥ 1) in which the arithmetic of the transcendental
+   lattice enters. Every hypothesis set of that layer is pinned to its source by file and lines. Its tier is C.
+2. At least two hypothesis sets are registered (the loop's gate VF-R).
+3. The loop's identifiability gate VF-I passes: the share of the score's variance carried by the geometry is at least
+   0.5, with a permutation p-value at most 0.01. A translation that ignores the lattice is run as the control and must
+   fail this gate.
+4. The arms are those of §2: V(X₃) and V(X₄); for each, its arm P, matched on every continuous input of the
+   translation; and arm 0, the reference model of the loop's judge. Kill rule: if an arm P cannot be matched to its
+   arm V, there is no verdict.
+5. The statistic is the paired difference Δ = E(X₃) − E(X₄) of the campaign's exclusion statistic. Its null distribution
+   is measured on at least 1 000 mocks, and the threshold is the 99 % quantile, under the loop's rule N_null·(1 − q) ≥ 10.
+
+Verdicts of level 2:
+- **failed**: under at least two hypothesis sets, Δ exceeds the threshold (X₄ is preferred to X₃), and neither arm P
+  reproduces the preference.
+- **passed**: conditions 1–5 hold; an injection test finds that the campaign would detect a registered difference in at
+  least 80 % of realisations; and Δ does not exceed the threshold.
+- **inconclusive**: any other case. This includes: no admitted Layer T, gate VF-I failed, arms not matched, sensitivity
+  insufficient, judge out of scope.
+
+*Disclosed at the time of writing.*
+- No Layer T of version ≥ 1 exists. On Layer T version 0, gate VF-I fails (share 0.32, p = 0.999; Simulator
+  `vacua_filter/REGISTER.md` §5, `vacua_filter/VF_J0B_REPORT.md`). Level 2 therefore reads "inconclusive" today.
+- Register version 0 states that no candidate can pass on the present data (its header and §4). It enables exclusion
+  records only.
+- Two facts were seen before this protocol, so no later criterion may treat them as blind predictions:
+  - in the loop's Lean data the first flux row is (flux 3, (1,1,1), (1,1,1)) and the second (flux 4, (1,0,1), (1,0,1))
+    (Simulator `vacua_filter/lean/VacuaFilter/K3K3Data.lean` l. 11–12). The census is a record, never a gate (ledger
+    item 14), and its base-rate block is part of any citation;
+  - in `KK4_NARAIN_POINTS_OF_A_LATTICE.json`, `result.table[0]` (T = (1,0,1)) has tr H = 4 with `saturates_bound = true`,
+    and `result.table[6]` (T = (1,1,1)) has tr H = 16/3 with `saturates_bound = false`. The certificate's `not_claimed`
+    block bars reading this as a selection or as an ordering of the two candidates.
+
+A level-2 verdict is a record about a translation hypothesis (Tier C). It is not evidence that either surface is
+physical, and it attaches no observable to X₃ or X₄ outside the registered campaign. Admitting a Layer T is T0's own text
+under the pin protocol (ledger item 5); this file does not admit one.
 
 ## 4. What may start before the freeze
 
@@ -47,9 +162,19 @@ D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+ and
 selector, and it was run on 2026-12-05 (§3). Nothing that uses X₃
 as "the" K3 starts before the freeze.
 
+Started on 2026-12-07 on T0's decision (D45′), because neither uses X₃ as "the" K3 and neither computes anything about a
+candidate that is not already certified:
+- **K3-SEL-F1**: the paired formal dossier of X₃, X₄ and the Fricke points is assembled from theorems already checked by
+  the Lean kernel, with one new record of the flux rows ("certificates only, never scored");
+- **K3-SEL-T1**: a reading package that looks in the literature for a translation in which the arithmetic of T enters.
+  No computation.
+
 ## 5. What this file does not do
 
 It does not edit C6 or the ledger: AM-10 and ledger item 15 do that. It defines no score. It attaches no observable to X₃ or X₄
 (ledger item 4; F5b stands).
 
-*Generated-by: Claude (Opus 5.5), 2026-12-04 | Verified-by: the certificate fields quoted, read at `9ac7e1f` | Reviewed-by: T0 Y (scope, D44′), freeze N*
+*Generated-by: Claude (Opus 5.5), 2026-12-04; §2–§4 entries Claude (Fable 5.2), 2026-12-07 | Verified-by: the certificate
+fields quoted, read at `9ac7e1f` (2026-12-04) and re-read at `b320b3d` (2026-12-07; `check_C6_selector_crossfamily.py`
+re-run, exit 0); the loop's figures read at Simulator `34412f1`; producer = verifier | Reviewed-by: T0 Y (scope, D44′;
+choice of entries, D45′), reading of this text N, freeze N*
