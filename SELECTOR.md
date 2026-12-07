@@ -148,8 +148,11 @@ Verdicts of level 2:
   - in `KK1_K3xK3_FLUX_CENSUS.json` (`result.census`), the rows whose two forms are both (1,1,1) carry flux 3, 9, 12
     and 21, and the rows whose two forms are both (1,0,1) carry flux 4, 8, 16 and 20; all eight have
     `orientifold_reading = false`. The smallest of each (3 and 4) are the first two rows of the loop's Lean data
-    (Simulator `vacua_filter/lean/VacuaFilter/K3K3Data.lean` l. 11–12). The census is a record, never a gate (ledger
-    item 14), and its base-rate block is part of any citation;
+    (Simulator `vacua_filter/lean/VacuaFilter/K3K3Data.lean` l. 11–12). K3-SEL-F1 then checked in the Lean kernel that,
+    for each of the 19 reduced forms with D ≤ 24 in its box, the smallest flux of a row q × q is the discriminant of q
+    (`k3sel_diagonal_first_is_disc`, Simulator PR #27; new statement, not reviewed). So the order 3 < 4 of these flux
+    values is the order of the discriminants: it is forced, and it is not corroboration. The census is a record, never
+    a gate (ledger item 14), and its base-rate block is part of any citation;
   - in `KK4_NARAIN_POINTS_OF_A_LATTICE.json`, `result.table[0]` (T = (1,0,1)) has tr H = 4 with `saturates_bound = true`,
     and `result.table[6]` (T = (1,1,1)) has tr H = 16/3 with `saturates_bound = false`. The certificate's `not_claimed`
     block bars reading this as a selection or as an ordering of the two candidates.
@@ -167,7 +170,8 @@ as "the" K3 starts before the freeze.
 Started on 2026-12-07 on T0's decision (D45′), because neither uses X₃ as "the" K3 and neither computes anything about a
 candidate that is not already certified:
 - **K3-SEL-F1**: the paired formal dossier of X₃, X₄ and the Fricke points is assembled from theorems already checked by
-  the Lean kernel, with one new record of the flux rows ("certificates only, never scored");
+  the Lean kernel, with one new record of the flux rows ("certificates only, never scored"). *Returned the same day:*
+  `briefs/STREAM2_K3_SEL_F1_PAIRED_DOSSIER_2026_12_07.md`. T0's reading of the cited statements is owed;
 - **K3-SEL-T1**: a reading package that looks in the literature for a translation in which the arithmetic of T enters.
   No computation. *Returned the same day: none found*
   (`briefs/STREAM2_K3_SEL_T1_READING_2026_12_07.md`; arXiv only, 43 papers fetched, not read cover to cover). Level 2
