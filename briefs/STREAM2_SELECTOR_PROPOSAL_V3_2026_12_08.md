@@ -25,8 +25,9 @@ Le commentaire est en français ; les textes à coller sont en anglais, comme `S
 1. **La règle de sélection est celle du programme.** Moore imprime une application (charge → surface) et une formule
    d'aire ; aucune extrémisation sur les charges n'y a été trouvée (recherche plein texte, article non lu en entier).
    Le pas « prendre la charge de plus petit discriminant » est celui de LeanMaster (`smallest_black_hole`) et de AM-10.
-2. **Dans ce qui a été lu, l'ordre entre X₃ et X₄ est partout l'ordre des entiers 3 et 4**, ou bien il n'y a pas de
-   comparaison, ou bien elle dépend d'un choix libre (R1 §3 (iii)). R4 précise ce point pour la symétrie (§2.2).
+2. **Dans ce qui a été lu, l'ordre entre X₃ et X₄ est l'ordre des entiers 3 et 4**, ou bien il n'y a pas de
+   comparaison, ou bien elle dépend d'un choix libre (R1 §3 (iii)). Des théorèmes de caractérisation retournent X₃
+   seule ; chacun a un jumeau imprimé qui retourne X₄ seule (R4, §2.2).
 3. **Aucune quantité imprimée, dans ce qui a été lu, ne dépend de l'arithmétique de T tout en ayant une prise
    observationnelle** (R3 §B2). Le niveau 2 du critère d'échec reste « inconclusive » ; aucune route n'a été trouvée.
 4. **Le contrôle d'identification par comptage de points (P-ID), que la v2 recommandait, ne tient pas comme test.** Pour
@@ -58,7 +59,22 @@ pas refait cette recherche moi-même.
 
 ### 2.2 Symétrie maximale et « most algebraic » (R4)
 
-<!-- R4 -->
+R4 a lu la piste que le relecteur A signalait : la phrase « aucun principe ne retourne X₃ seule » **doit être affaiblie**.
+
+| énoncé | ce qu'il retourne | son jumeau | statut |
+|---|---|---|---|
+| Oguiso–Zhang 1996, Thm 3, cité par Zhang (math/0506612v1, Thm 3.16, l. 444–451) : un automorphisme d'ordre 3 agissant par ζ₃ sur la 2-forme, dont le lieu fixe contient au moins 6 courbes rationnelles | **X₃ seule**, à isomorphisme près | Thm 4 (Thm 3.15, l. 432–442) : une involution agissant par −1, au moins 10 courbes rationnelles fixes : **X₄ seule** | L, de seconde main (l'article de 1996 n'a pas été obtenu) ; les deux énoncés relus par le coordinateur |
+| surface de l'orbifold ℤ₃ de E_ζ × E_ζ (Budzik–Taormina–Ungureanu–Wendland–Zadeh, 2504.16248v2, l. 1252–1254) | réseau transcendant de forme (2 1 ; 1 2), donc X₃ | orbifold ℤ₄ du tore carré : X₄ (Vinberg p. 1 ; Wendland), d'après R4 | L ; la citation ℤ₃ relue par le coordinateur |
+| Gaberdiel–Volpato (1206.5143v1, l. 682–683) : le groupe de symétrie contient 3¹⁺⁴:ℤ₂ **si et seulement si** le modèle est un orbifold ℤ₃ d'un modèle de tore | une classe de modèles sigma ; aucune surface n'est nommée | — | L pour l'équivalence, relue par le coordinateur. Le lien avec X₃ est une composition (C) de trois énoncés. C'est une équivalence, pas une maximisation |
+| symétrie maximale : modèle sigma de groupe ℤ₂⁸:M₂₀ ; groupe fini d'ordre 3840 (Kondo, de seconde main) | surfaces de forme diag(4,4) : **ni X₃ ni X₄** ; « X₄ is not a Kummer surface » (Keum–Oguiso–Yu, 2608.18535, l. 190–191, relu par le coordinateur) | — | L |
+| 42 paires de Brandhorst–Hashimoto (actions symplectiques maximales étendues) | aucune n'a le réseau de X₃ ni celui de X₄, d'après R4 (tables lues sur image) | — | L, non relu par le coordinateur |
+
+**Forme qui tient après R4 :** aucun principe de sélection physique lu, et aucun critère de maximisation de symétrie lu,
+ne retourne X₃ seule. Les énoncés lus qui retournent X₃ seule sont des théorèmes de caractérisation, et chacun a un
+jumeau imprimé qui retourne X₄ seule. Passer de l'un à l'autre revient à choisir 3 plutôt que 2 ou 4 (lecture, C).
+
+Limites de R4 : 21 seulement des 124 travaux citant Vinberg (liste OpenAlex) ont été ouverts ; Oguiso–Zhang 1996, Kondo
+1999 et Shioda–Inose 1977 n'ont pas été obtenus.
 
 ### 2.3 Le niveau 2 (R3)
 
@@ -97,6 +113,9 @@ the Tier-A register. What the word "attractor" contributes, read at the source:
 - A printed statement of minimality is Vinberg's (Math. Ann. 265, 1983, p. 1; Tier L): X₃ and X₄ are the K3 surfaces
   of Picard number 20 with the smallest discriminants, 3 and 4. Brandhorst–Zach (arXiv:2311.11766v1, abstract) call X₃
   "Vinberg's most algebraic K3 surface". Both restate the order 3 < 4; neither is independent support.
+- Characterisation theorems return each surface alone, in twin pairs (Oguiso–Zhang 1996, Theorems 3 and 4, read second
+  hand in Zhang, arXiv:math/0506612v1, Thm 3.16 and 3.15): an automorphism of order 3 with at least 6 fixed rational
+  curves gives X₃; an involution with at least 10 gives X₄. No maximal-symmetry criterion read returns either surface.
 The sentence "The agreement is forced and is not corroboration (C6)" stands.
 Other published principles, each with what it returns and how it was read:
 `briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md` §2.
@@ -133,11 +152,12 @@ les certificats (pas sur la prose). Elle entre dans le checker de niveau 1 que j
 Texte à coller dans `SELECTOR.md` §4, sous la ligne K3-SEL-T1 :
 
 ```markdown
-*Dated note, 2026-12-08.* A second reading package (R3) and an adversarial review were run. In what was read, no printed
+*Dated note, 2026-12-08.* Further reading packages (R1 to R4) and two adversarial reviews were run. In what was read, no printed
 quantity both depends on the arithmetic of T and has an observational handle
 (`briefs/STREAM2_SELECTOR_R3_T1_GAPS_AND_JUDGES_2026_12_08.md` §B2). Level 2 stays "inconclusive", and no route to
 evaluating it was found. This is a statement about what was read, not a proof of absence. Papers fetched, counted by
-script on the directories: <COUNTS>. None was read cover to cover.
+script on the directories: 170 distinct paper directories over five packages (T1 43, R1 28, R2 24, R3 47, R4 39; not
+deduplicated against `docs/literature/`). None was read cover to cover.
 ```
 
 **Journal des hypothèses examinées** (tenu par la session, dans `briefs/`, hors `SELECTOR.md` ; il ne filtre rien à ta
@@ -228,7 +248,8 @@ le garder ne coûte rien tant que `SELECTOR.md` dit ce qui précède.
 - Il ne change pas le sélecteur, ne propose aucun score et n'ordonne rien (D31′). Il n'attache aucune observable à X₃ ni
   à X₄ (ledger 4 ; F5b).
 - Il ne dit pas que la littérature exclut un lien entre l'arithmétique de T et la cosmologie.
-- **Non vérifié par le coordinateur :** les tableaux de R1 à R4 au-delà des lignes citées en pied de page ; la
+- **Non vérifié par le coordinateur :** les tableaux de R1 à R4 au-delà des lignes citées en pied de page (pour R4 :
+  les tables de Brandhorst–Hashimoto, Kondo et Vinberg lus sur image ou de seconde main) ; la
   dérivation du relecteur B pour S_p ; ses constats sur R2, R3, R5, B1, N1, N3, N4 ; l'identification du point non ample de
   Dolgachev.
 - **Non vérifié par les relecteurs** (leurs propres listes) : les sources arithmétiques de R2 au-delà des formules ; la
@@ -248,6 +269,7 @@ le garder ne coûte rien tant que `SELECTOR.md` dit ce qui précède.
 Cor. 4.4.1 (hep-th/9807087v3, l. 1510–1511, 1581–1589) ; Kanno–Watari 2012.01111v3 l. 1887–1890 ; Berglund–Mayr
 hep-th/0504058v2 l. 1886–1888 ; Shioda MPIM 2007-137 l. 936–951 ; Schütt 0804.1558v3 l. 523–527 et 611–616 ; Dolgachev 1996 l. 1677–1681 ;
 Brandhorst–Zach
-2311.11766v1 l. 14–17 ; `K3_CRITERIA.md` l. 233–258 ; `SELECTOR.md` l. 16–19, 114–140, 166–180 ; deux identités du
+2311.11766v1 l. 14–17 ; Zhang math/0506612v1 l. 418–451 ; Budzik et al. 2504.16248v2 l. 1252–1254 ; Gaberdiel–Volpato
+1206.5143v1 l. 682–684 ; Keum–Oguiso–Yu 2608.18535 l. 190–191 ; `K3_CRITERIA.md` l. 233–258 ; `SELECTOR.md` l. 16–19, 114–140, 166–180 ; deux identités du
 relecteur B refaites à la main (§5). Comptes de répertoires par script. Tout le reste est repris des rapports R1–R4 et
 des deux relectures. Producteur = vérificateur pour la v3, sauf la passe du §9 | Reviewed-by: T0 N*
