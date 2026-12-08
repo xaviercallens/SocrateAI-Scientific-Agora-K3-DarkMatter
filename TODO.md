@@ -537,6 +537,8 @@ python3 checkers/check_selected_k3_dossier.py               # D26: seven certifi
 python3 checkers/test_selected_k3_dossier_controls.py        # 7 controls
 python3 checkers/check_selected_k3_identification.py         # identifies the AM-8 picks: s7 -> X_3, s10 -> X_4 (table parsed from pinned Takatsu text)
 python3 checkers/test_selected_k3_identification_controls.py  # 10 controls
+python3 checkers/check_pid_regression.py --check             # P-ID v2.1, CONTROLS ONLY (equation reader + point counter on non-candidates) vs the stored certificate; arm mode gated, never run before T0's tag
+python3 checkers/test_pid_regression_controls.py             # 66 controls (reader refusals, tampered line / count, G0 as an equality, RC as a record, arm gate refuses today)
 # slow (~70 s): python3 checkers/check_nodality_explicit_models.py   (Singular optional second CAS)
 # slow (~2.5 min), run before release: python3 checkers/check_CM_points_rho20.py
 ```

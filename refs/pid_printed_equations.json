@@ -1,0 +1,973 @@
+{
+ "schema": "pid_printed_equations/1",
+ "purpose": "Every equation and every literature value read by checkers/check_pid_regression.py (P-ID v2.1, briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_1_2026_12_08.md). Verbatim lines were cut from the text layers by line number by a script, not typed. Paths are relative to the R2 root named below, which is outside the repository; `python3 checkers/check_pid_regression.py --verify-source <R2 root>` compares every stored line with the file.",
+ "r2_root_at_build": "/mnt/disks/disk-socrateai-local-1/k3_sel_litreview_2026_12_08/R2",
+ "sources": {
+  "S08": {
+   "txt": "papers/0804.1558v3/paper.txt",
+   "pdf": "papers/0804.1558v3/paper.pdf",
+   "citation": "M. Schuett, 'K3 surfaces with Picard rank 20 over Q', arXiv:0804.1558v3",
+   "txt_sha256": "4481dda91e5b043438d080519861e487ab57d324d4d3f429ccfaeb146d6db045",
+   "pdf_sha256": "e77f7cd8c9e9f4d4106ca9caefb27e80717de2e9abb4b4f43394e49f141b2295",
+   "text_layer": "pdftotext -layout output stored beside the PDF; lines are numbered from 1 and split on LF only"
+  },
+  "S05": {
+   "txt": "papers/math_0511228v5/paper.txt",
+   "pdf": "papers/math_0511228v5/paper.pdf",
+   "citation": "M. Schuett, 'CM newforms with rational coefficients', arXiv:math/0511228v5",
+   "txt_sha256": "ce12bee250ae646f6ee3ad1b8e46f1e837cb854606eea8df36d79d507bce211e",
+   "pdf_sha256": "1ee6ca745927168c769b1a9672d32e7490db6362c9373c6f1dbe24174e481f15",
+   "text_layer": "pdftotext -layout output stored beside the PDF; lines are numbered from 1 and split on LF only"
+  }
+ },
+ "page_images": {
+  "S08_p12": {
+   "file": "pid2_scratch/author/img/s08-12.png",
+   "sha256": "5ed8f7b663208389dd4146f0d089b3b1e99345a53632145d032dee91d2b905d5",
+   "what": "page 12 of the S08 PDF, rendered by the protocol's author"
+  }
+ },
+ "ledger_item_10": "No fibre-type symbol is stored. Where a cited line carries one, only its sha256 (or a prefix) is kept. This is why the arm ranges l. 726-733 and l. 749-755 are stored as hashes except for the equation lines.",
+ "printed": {
+  "D11": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 670,
+     "text": "              y 2 = x3 + t2 (t2 + 3t + 1) x2 + t4 (2t + 4) x + t5 (t + 1).",
+     "sha256": "612f993f2765f6fecc85a0f6169d1ba0109afa03b2e0d6c8376b040aef2f841c"
+    }
+   ],
+   "role": "control",
+   "equation_line": 670,
+   "mw_trace": 0,
+   "d": {
+    "value": -11,
+    "line": {
+     "source": "S08",
+     "line": 668,
+     "text": "For d = −11, the following Weierstrass form was derived in [19]:",
+     "sha256": "89ece08a938e2004f32974123986292535c1c372a0c56667863279ca93efb9b1"
+    }
+   },
+   "mw_source": "S08 table of section 10, row d = -11: MW {0} (the row is not copied: it carries fibre-type symbols; its line hash is in `hash_only`)",
+   "note": "printed non-candidate model; the reader control proposed by the review (F3)"
+  },
+  "K27_TEXTLAYER": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 684,
+     "text": "                                                       \u00013",
+     "sha256": "52a03121499b2a7e17076f0e61e4b35a9e34597b8d61bfc4ba7b26a2ba1ebc34"
+    },
+    {
+     "source": "S08",
+     "line": 685,
+     "text": "                            y 2 + 3 2t2 + 1 xy + 1 − t2 y = x3 .",
+     "sha256": "aea0f34f48b5526e094bd062b9af7f8b58cbda2e3896d60dfe3b96967cb05599"
+    },
+    {
+     "source": "S08",
+     "line": 686,
+     "text": "                                           \u0001",
+     "sha256": "65160a5c013513638332426a05ba65d4db655a68f3c74e0fc48a0cfebf6405dd"
+    }
+   ],
+   "role": "control_refusal",
+   "equation_line": 685,
+   "note": "the text layer of the K27 equation: the large brackets are lost. The reader must REFUSE line 685. The equation is used through `transcribed_from_image.K27`."
+  },
+  "ARM_X4": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 729,
+     "text": "                               X:   y 2 = x3 − t3 (t − 1)2 x                           (19)",
+     "sha256": "d104a355b6e79935894be6b8d862e44d6872ec18d3f199fa389c02ff5cce1892"
+    }
+   ],
+   "role": "arm",
+   "equation_line": 729,
+   "parse": "gated",
+   "note": "S08 Lemma 25, equation (19). Stored; parsed in gated arm mode only."
+  },
+  "ARM_X4_FAMILY": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 738,
+     "text": "                        Xδ :    y 2 = x3 − δ t3 (t − 1)2 x     (δ ∈ Q∗ ).",
+     "sha256": "6b9086743ac67a4556455045eea9c9fedb867c06439bb267814caf95afb14a13"
+    }
+   ],
+   "role": "arm",
+   "equation_line": 738,
+   "parse": "gated",
+   "note": "S08, proof of Lemma 25: the twists X_delta. Stored; parsed in gated arm mode only."
+  },
+  "ARM_X3": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 752,
+     "text": "                             X:     y 2 = x3 − t5 (t + 1)2",
+     "sha256": "0a61922e68fda720399b2ccd71cfe1be712b36e3e9a005f515198113e187120b"
+    }
+   ],
+   "role": "arm",
+   "equation_line": 752,
+   "parse": "gated",
+   "note": "S08 Lemma 26. Stored; parsed in gated arm mode only."
+  }
+ },
+ "printed_statements": {
+  "S08_eq17": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 508,
+     "text": "f = an q n . We can rephrase Lemma 17 and its proof as follows: At every good split",
+     "sha256": "63ece3237e71bf0374de53d3e43b72ef7a70941d0d1be96c00ba98bd5035fb28"
+    },
+    {
+     "source": "S08",
+     "line": 509,
+     "text": "prime p, we can write (non-uniquely if D 6= D′ )",
+     "sha256": "3638bd6dfd1ee38e57514211561997f4ff0be8664f8606ebdec7bfc82c4a794a"
+    },
+    {
+     "source": "S08",
+     "line": 510,
+     "text": "         p = x2p + Dyp2 such that ap = 2(x2p − Dyp2 ) and 4Dyp2 = Mp2 |d|.         (17)",
+     "sha256": "7b988924bd3245c91fc8d81b7e9a6bdf7e3f36d55584595beae8a244838324b2"
+    },
+    {
+     "source": "S08",
+     "line": 511,
+     "text": "By construction, we have either dK = −4D and y ∈ N or dK = −D and y ∈ 12 N.",
+     "sha256": "00fb285e235b09d5840d25c71059dd0d50f0b6e17669170eff372caca4f1a3e4"
+    }
+   ],
+   "what": "S08 (17): the relation between a_p, y_p and d"
+  },
+  "S08_obs18": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 518,
+     "text": "Observation 18",
+     "sha256": "96788a8973b6ed231a0de9013d2868e7f726064b1246621a3fe9e91db0c98861"
+    },
+    {
+     "source": "S08",
+     "line": 519,
+     "text": "Let gcd denote the greatest common divisor in N if dK = −4D, resp. in 12 N if dK = −D.",
+     "sha256": "ed4bd46a5f8a562c0b25412cee179623d410eb537cf4f23bf4599e44d1ccfc26"
+    },
+    {
+     "source": "S08",
+     "line": 520,
+     "text": "Let yp be given by (17) at a good split prime p. Then",
+     "sha256": "8e403a0a5f05b65342eed3660797239314af04fa27a9e8ec2be0ec17b3232741"
+    },
+    {
+     "source": "S08",
+     "line": 522,
+     "text": "                          N | gcd(yp ; p good split prime for X).",
+     "sha256": "f706af1fb456398a7a870b94e5559ad11bff6ecf23e743e7146d22adaac85511"
+    },
+    {
+     "source": "S08",
+     "line": 524,
+     "text": "Hence, if for instance there was one yp = 1 resp. yp = 12 occurring, then d = dK (and",
+     "sha256": "7047a9f1d82a2dbd459116a09e436d36b6cc1f1363021eba2c87e6bfa56d62d0"
+    }
+   ],
+   "what": "S08 Observation 18: N divides the gcd of the y_p"
+  },
+  "S08_d12": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 665,
+     "text": "For d = −8, −12, it was shown in [20, §7] that the named fibrations are defined over Q.",
+     "sha256": "9cd89772947693dd381713e7847e7d6f92cc0e051834e70c4d3a42404736e485"
+    }
+   ],
+   "what": "d = -12 (and -8): the fibrations of the table are defined over Q"
+  },
+  "S08_d16": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 673,
+     "text": "For d = −16, we realise the surface as a quadratic base change of the extremal rational",
+     "sha256": "c9e737a3bc6d415ccfb241535866e1c944b5d56261a64da41008355f8e3b4e8c"
+    }
+   ],
+   "what": "d = -16: quadratic base change"
+  },
+  "S08_d27": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 680,
+     "text": "Example 23 (Discriminant d = −27)",
+     "sha256": "ffd0a95d7d028c94e58c939777912605664e81e6b7250e624e69017f9b071822"
+    }
+   ],
+   "what": "Example 23, d = -27"
+  },
+  "S08_K27_section": {
+   "source": "S08",
+   "file": "papers/0804.1558v3/paper.txt",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 691,
+     "text": "This elliptic surface has 3-torsion sections with zero x-coordinate and an independent",
+     "sha256": "dd6dd09bc66adc04f6f61ec4c70b622c443932d9e60db0951ceab22b7fdaf003"
+    },
+    {
+     "source": "S08",
+     "line": 692,
+     "text_prefix": "section P over Q with x-coordinate x(P ) = (t − 1)3 and height h(P ) = 3/2.",
+     "sha256": "7b9ab17437ff3d086ba8130405dfaba6d1227cb95e8f89113bd87b17e1c80ede",
+     "note": "prefix only: the rest of the line carries a fibre-type symbol and is not copied (ledger item 10); the sha256 is that of the whole line"
+    }
+   ],
+   "what": "K27 has an independent section P over Q: Mordell-Weil rank 1, trace +1"
+  }
+ },
+ "hash_only": {
+  "S08_arm_range_726_733": {
+   "source": "S08",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 726,
+     "sha256": "2e102e0695f16a59ba6db350a7d386ee00c7be76fe6b85ef1c6f364d0aa550c5"
+    },
+    {
+     "source": "S08",
+     "line": 727,
+     "sha256": "7ff9e4d002ebf0136661fee0afb69bc96c231e641c86d3803930480d840013a0"
+    },
+    {
+     "source": "S08",
+     "line": 728,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "source": "S08",
+     "line": 729,
+     "sha256": "d104a355b6e79935894be6b8d862e44d6872ec18d3f199fa389c02ff5cce1892"
+    },
+    {
+     "source": "S08",
+     "line": 730,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "source": "S08",
+     "line": 731,
+     "sha256": "f38d54b8ba21b02bdd72cfd085a7d8309a64985aa878615c6c88d1b499754594"
+    },
+    {
+     "source": "S08",
+     "line": 732,
+     "sha256": "926e61e95ae10d34dd4471b706334c51ef3556fcbc5d6485e1cbbbb6aca3af31"
+    },
+    {
+     "source": "S08",
+     "line": 733,
+     "sha256": "49528e633968d01541f30477029e1c94ea33ebfba546573ae6209d3a915f7593"
+    }
+   ]
+  },
+  "S08_arm_range_749_755": {
+   "source": "S08",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 749,
+     "sha256": "9929ec49a3d7f12b611462d21813ac40b60f0099083d113d9f79c09e47303ba0"
+    },
+    {
+     "source": "S08",
+     "line": 750,
+     "sha256": "8e5521c9618a969d730368cb3915cf3252c12409fe9ff976c648e5d804a5e3c5"
+    },
+    {
+     "source": "S08",
+     "line": 751,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "source": "S08",
+     "line": 752,
+     "sha256": "0a61922e68fda720399b2ccd71cfe1be712b36e3e9a005f515198113e187120b"
+    },
+    {
+     "source": "S08",
+     "line": 753,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "source": "S08",
+     "line": 754,
+     "sha256": "174920b6e13cd5a83199ed98bef31ff22d0693f39ff99fb27820c887c9f00bcb"
+    },
+    {
+     "source": "S08",
+     "line": 755,
+     "sha256": "1cf97a9aa5a8675862332ad9b8cda36a2868856003417a2caac27d33646bfba2"
+    }
+   ]
+  },
+  "S08_table_rows_647_663": {
+   "source": "S08",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 647,
+     "sha256": "64234cd821f01b33b37d616e04885e2213bfb45219adc4ffbe880786fbb8b5c1"
+    },
+    {
+     "source": "S08",
+     "line": 648,
+     "sha256": "a4b695ae4efd9b6593d90626ec8c4a27cb94c9c5b7f4445a49dfc8a02c3d3ce5"
+    },
+    {
+     "source": "S08",
+     "line": 649,
+     "sha256": "839775f1f685f2852cdbeb0bdc7af8ddb7086f175b501792fb78e14d5c168a85"
+    },
+    {
+     "source": "S08",
+     "line": 650,
+     "sha256": "521cb67715f07655b47f809551e5003f972197d8eab0dbf645b3a428216f2ac5"
+    },
+    {
+     "source": "S08",
+     "line": 651,
+     "sha256": "d92e650e259d827051a378120b85fddefaadcb01fc8088c04b4175a9f4987469"
+    },
+    {
+     "source": "S08",
+     "line": 652,
+     "sha256": "0ba6c58e027fe29d36e2bd3ba46e9818c4fa810ad50c80c88ebae1761bcb6039"
+    },
+    {
+     "source": "S08",
+     "line": 653,
+     "sha256": "34f45609c37f866f751c871f0048d1784ab9563c032e368f8787288a3b78eae7"
+    },
+    {
+     "source": "S08",
+     "line": 654,
+     "sha256": "83e0cf87a6f909bc3cdf03396da0c1b1b5195539b1f134927ff6f954f36de503"
+    },
+    {
+     "source": "S08",
+     "line": 655,
+     "sha256": "e971f0c6087d57842dbbc2e3be5c7387d95f82c20203abfd401fc28a4a07357e"
+    },
+    {
+     "source": "S08",
+     "line": 656,
+     "sha256": "4014206e1a4cd86125298721ee3084ec27f19665b8dbdf6c7a46f5845f1142c5"
+    },
+    {
+     "source": "S08",
+     "line": 657,
+     "sha256": "e4d52939d2195425233bb4e0b1a3d66b04ed024d26458b4a8a285ed926e344b3"
+    },
+    {
+     "source": "S08",
+     "line": 658,
+     "sha256": "237db5c06edc612ed613845b3b34c562f236393a1376342df8f08ee264c69621"
+    },
+    {
+     "source": "S08",
+     "line": 659,
+     "sha256": "ce1db591edab5b07ccf4f3f6007d42a5a3564d6dd18601d3095f30f5db9d10d6"
+    },
+    {
+     "source": "S08",
+     "line": 660,
+     "sha256": "0f2b835cd2ce6fada560de67b116fef779a6fcc27e06d02af7f7dcdb264845f7"
+    },
+    {
+     "source": "S08",
+     "line": 661,
+     "sha256": "b0caf801ebe7283c531735e4fb963a7906bb60ba608bda17746adef25a04a7ba"
+    },
+    {
+     "source": "S08",
+     "line": 662,
+     "sha256": "48a700e7924f25cdab759a03cd257b06b7fac8bf23d2a5ffa54b84c5b8d53a2c"
+    },
+    {
+     "source": "S08",
+     "line": 663,
+     "sha256": "18bbde1aa9a255994543cecd0c6748c1bcc46fe2d8d8984ebcdb66c4863ef0a0"
+    }
+   ]
+  },
+  "S08_d11_fibres_672": {
+   "source": "S08",
+   "lines": [
+    {
+     "source": "S08",
+     "line": 672,
+     "sha256": "4a248990a798bbba371893d87ef450fa3857a8ea5aa281cff402eb3993063d02"
+    }
+   ]
+  }
+ },
+ "printed_tables": {
+  "S05_TABLE1": {
+   "source": "S05",
+   "file": "papers/math_0511228v5/paper.txt",
+   "what": "S05 Table 1: weight-3 CM newforms with rational coefficients, one per field, up to twisting (S05 l. 29). First column: the level N. Then a_p at the primes of the header.",
+   "header": {
+    "source": "S05",
+    "line": 701,
+    "text": "\f N        2   3    5     7    11    13    17     19   23    29     31    37    41    43    47     53",
+    "sha256": "cd994e25884cc81adaa213b09ef117f9763461b1fa8163e91753c5a21fa71c89"
+   },
+   "rows": {
+    "11": {
+     "source": "S05",
+     "line": 704,
+     "text": " 11       0   -5   -1    0    -11    0     0     0    35      0   -37   -25    0     0     50    -70",
+     "sha256": "677fcff9bb8f50e9f45bfe028a6d1b9b9f8623ce0431618d5ae1dfc65cf608cb"
+    },
+    "16": {
+     "source": "S05",
+     "line": 706,
+     "text": " 16       0   0    -6    0      0   10    -30    0     0    42      0   -70    18    0     0      90",
+     "sha256": "f88f68852447caa3836ba29dfb8847ed581173ada6c42d235d7c0c69cffaaf8d"
+    },
+    "27": {
+     "source": "S05",
+     "line": 710,
+     "text": " 27       0   0    0    -13     0    -1    0     11    0      0   -46   47     0    -22    0      0",
+     "sha256": "cb78ef6ddcb7d5d6204e3c2afacb3ed7c5d02f2acb8d40558e28010868a7426f"
+    }
+   },
+   "parse_rule": "split on white space; the header is 'N' followed by the primes; a row is the level followed by one integer per prime; a row of another length is refused"
+  }
+ },
+ "transcribed_from_image": {
+  "K27": {
+   "text": "y 2 + 3 (2t2 + 1) xy + (1 − t2)3 y = x3",
+   "role": "control",
+   "mw_trace": 1,
+   "image": "S08_p12",
+   "printed_at": "S08 l. 684-687 (text layer unusable, see printed.K27_TEXTLAYER)",
+   "d": {
+    "value": -27,
+    "line": {
+     "source": "S08",
+     "line": 680,
+     "text": "Example 23 (Discriminant d = −27)",
+     "sha256": "ffd0a95d7d028c94e58c939777912605664e81e6b7250e624e69017f9b071822"
+    }
+   },
+   "mw_source": "printed_statements.S08_K27_section",
+   "typed_by": "Claude (Fable 5.2), 2026-12-08, from the page image; same reading as the protocol's author and the adversarial reviewer (controls.sage, rt_count.sage)",
+   "note": "TYPED, in the reader's flattened convention, from the page image. Not a text-layer line."
+  }
+ },
+ "derived": {
+  "_note": "Equations NOT printed in any source. Typed in the reader's flattened convention so that one reader serves every equation. `derivation` says where each was derived. `operation` entries are built by the checker from another entry.",
+  "K12": {
+   "text": "y 2 = x3 − 3 t3 (5t + 4) x + 2 t5 (2t2 + 5t + 20)",
+   "mw_trace": 0,
+   "d": {
+    "value": -12,
+    "line": {
+     "source": "S08",
+     "line": 665,
+     "text": "For d = −8, −12, it was shown in [20, §7] that the named fibrations are defined over Q.",
+     "sha256": "9cd89772947693dd381713e7847e7d6f92cc0e051834e70c4d3a42404736e485"
+    }
+   },
+   "registered_signature": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    [
+     3,
+     5,
+     9
+    ],
+    [
+     4,
+     5,
+     10
+    ]
+   ],
+   "derivation": "protocol v2 section 5; pid2_scratch/author/derive_k12.sage and controls.sage; the three steps from the script's output to this equation are in no script (review F9); confirmed by the review section 3 (signature, SZ no. 324, traces = level-12 newform)"
+  },
+  "K16": {
+   "text": "y 2 + 4 (t2 − 1) xy + 4 t2 (t2 − 1)2 y = x3 + t2 (t2 − 1) x2",
+   "mw_trace": 0,
+   "d": {
+    "value": -16,
+    "line": {
+     "source": "S08",
+     "line": 673,
+     "text": "For d = −16, we realise the surface as a quadratic base change of the extremal rational",
+     "sha256": "c9e737a3bc6d415ccfb241535866e1c944b5d56261a64da41008355f8e3b4e8c"
+    }
+   },
+   "registered_signature": [
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     8
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     3,
+     7
+    ]
+   ],
+   "derivation": "protocol v2 section 5; controls.sage; base change of the rational surface with a section of order 4 described at S08 l. 673-678; review section 3 (rt_struct.log)"
+  },
+  "E1": {
+   "text": "y 2 = x3 − t4 (t + 1)3",
+   "mw_trace": 0,
+   "registered_signature": [
+    [
+     "inf",
+     3,
+     6
+    ],
+    [
+     "inf",
+     4,
+     8
+    ],
+    [
+     "inf",
+     5,
+     10
+    ]
+   ],
+   "derivation": "protocol v2 section 5: exponents (4,3) in place of (5,2); |disc NS| = 12 (SZ no. 323, review section 3)"
+  },
+  "E1m": {
+   "text": "y 2 = x3 + t4 (t + 1)3",
+   "mw_trace": 0,
+   "registered_signature": [
+    [
+     "inf",
+     3,
+     6
+    ],
+    [
+     "inf",
+     4,
+     8
+    ],
+    [
+     "inf",
+     5,
+     10
+    ]
+   ],
+   "derivation": "protocol v2 section 5; controls2.sage"
+  },
+  "E1m3": {
+   "text": "y 2 = x3 + 9 t4 (t + 1)3",
+   "mw_trace": 0,
+   "registered_signature": [
+    [
+     "inf",
+     3,
+     6
+    ],
+    [
+     "inf",
+     4,
+     8
+    ],
+    [
+     "inf",
+     5,
+     10
+    ]
+   ],
+   "derivation": "protocol v2 section 5; controls2.sage"
+  },
+  "NC1": {
+   "text": "y 2 = x3 + t5 (t2 − 4t + 1)",
+   "mw_trace": 0,
+   "derivation": "protocol v2 section 5: Sh (1.2), (alpha, beta) = (0, 2); rho = 18 (author's reading)"
+  },
+  "NC2": {
+   "text": "y 2 = x3 − 3 t4 x + t5 (t2 − 4t + 1)",
+   "mw_trace": 0,
+   "derivation": "protocol v2 section 5: Sh (1.2), (alpha, beta) = (1, 2); rho = 19 (author's reading), equal to the rank of the trivial lattice read from the signature, so no Mordell-Weil term"
+  },
+  "NC3": {
+   "text": "y 2 = x3 − 6 t4 x + t5 (t2 + 1)",
+   "mw_trace": 0,
+   "derivation": "protocol v2 section 5: Sh (1.2), (alpha, beta) = (2, 0); rho = 18 (author's reading)"
+  },
+  "NC4": {
+   "text": "y 2 = x3 − (t3 − t − 1)2 x",
+   "mw_trace": 0,
+   "registered_signature": [
+    [
+     2,
+     "inf",
+     6
+    ],
+    [
+     2,
+     "inf",
+     6
+    ],
+    [
+     2,
+     "inf",
+     6
+    ],
+    [
+     2,
+     "inf",
+     6
+    ]
+   ],
+   "derivation": "ADDED in v2.1 (not in v2, not in the review): with q = t^3 - t - 1 this is the quotient of (y^2 = x^3 - x) x (s^2 = q) by -1; the second curve has j = -6912/23, not an integer, so no CM and rho = 18 (my reading, not reviewed). Signature by hand: c4 = 48 q^2, c6 = 0, Delta = 64 q^6, degree 6 in the a4 slot. Used for the a4 slot of gate G0, for the closed-form control S_p = a_p(y^2=x^3-x) a_p(s^2=q), and as a stand-in in the dry run"
+  },
+  "NC4_FAMILY": {
+   "text": "Xδ :    y 2 = x3 − δ (t3 − t − 1)2 x     (δ ∈ Q∗ ).",
+   "mw_trace": 0,
+   "derivation": "ADDED in v2.1: NC4 with a parameter, to exercise the reader's parameter path on a non-candidate. The label and the declaration of the parameter are typed in the layout of the text layer"
+  },
+  "K16x2": {
+   "operation": {
+    "of": "K16",
+    "quadratic_twist": 2
+   },
+   "mw_trace": 0,
+   "derivation": "review F1, F2 (rt_count.sage, qtwist)"
+  },
+  "K12x-1": {
+   "operation": {
+    "of": "K12",
+    "quadratic_twist": -1
+   },
+   "mw_trace": 0,
+   "derivation": "review section 2 (rt_count.sage, qtwist)"
+  },
+  "E1m4": {
+   "operation": {
+    "of": "E1m",
+    "scale": {
+     "slot": "a6",
+     "factor": 4
+    }
+   },
+   "mw_trace": 0,
+   "derivation": "review F1: cubic twist c = 2 of E1m"
+  },
+  "E1m36": {
+   "operation": {
+    "of": "E1m",
+    "scale": {
+     "slot": "a6",
+     "factor": 36
+    }
+   },
+   "mw_trace": 0,
+   "derivation": "review F1: cubic twist c = 6 of E1m"
+  },
+  "NC4x4": {
+   "operation": {
+    "of": "NC4",
+    "scale": {
+     "slot": "a4",
+     "factor": 4
+    }
+   },
+   "mw_trace": 0,
+   "derivation": "ADDED in v2.1: the a4 slot scaled by the square 4, for the dry run"
+  }
+ },
+ "registered_pairs": {
+  "_note": "The record gate G0 compares a read equation with. `arms` is typed from the protocol (v2 section 2, kept in v2.1): coefficient lists are low degree first. The arm records are read in gated mode only. `stand_ins` are non-candidates with the same shape, used before the tag to run the same code.",
+  "arms": {
+   "X3": {
+    "arm": "X3",
+    "entry": "ARM_X3",
+    "side": 3,
+    "slot": "a6",
+    "twist_factor": 9,
+    "twist_reading": "cubic twist, c = 3: a6 -> c^2 a6",
+    "registered_coefficients": {
+     "a1": [],
+     "a2": [],
+     "a3": [],
+     "a4": [],
+     "a6": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -2,
+      -1
+     ]
+    },
+    "registered_signature": [
+     [
+      "inf",
+      2,
+      4
+     ],
+     [
+      "inf",
+      5,
+      10
+     ],
+     [
+      "inf",
+      5,
+      10
+     ]
+    ],
+    "T_gram": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "calibration_primes": [
+     7,
+     13
+    ]
+   },
+   "X4": {
+    "arm": "X4",
+    "entry": "ARM_X4",
+    "family_entry": "ARM_X4_FAMILY",
+    "side": 4,
+    "slot": "a4",
+    "twist_factor": 4,
+    "twist_reading": "X_delta with delta = 4: a4 -> delta a4",
+    "registered_coefficients": {
+     "a1": [],
+     "a2": [],
+     "a3": [],
+     "a4": [
+      0,
+      0,
+      0,
+      -1,
+      2,
+      -1
+     ],
+     "a6": []
+    },
+    "registered_signature": [
+     [
+      2,
+      "inf",
+      6
+     ],
+     [
+      3,
+      "inf",
+      9
+     ],
+     [
+      3,
+      "inf",
+      9
+     ]
+    ],
+    "T_gram": [
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "calibration_primes": [
+     5,
+     13
+    ],
+    "refused_twist": {
+     "delta": 2,
+     "what": "N4': delta = 2 is not a square; G0 must refuse"
+    }
+   }
+  },
+  "stand_ins": {
+   "E1m_as_X3": {
+    "arm": "STAND-IN (E1m, not a candidate)",
+    "entry": "E1m",
+    "side": 3,
+    "slot": "a6",
+    "twist_factor": 9,
+    "twist_reading": "a6 -> 9 a6 (this is E1m3)",
+    "registered_coefficients": {
+     "a1": [],
+     "a2": [],
+     "a3": [],
+     "a4": [],
+     "a6": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    "registered_signature": [
+     [
+      "inf",
+      3,
+      6
+     ],
+     [
+      "inf",
+      4,
+      8
+     ],
+     [
+      "inf",
+      5,
+      10
+     ]
+    ],
+    "T_gram": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "calibration_primes": [
+     7,
+     13
+    ]
+   },
+   "NC4_as_X4": {
+    "arm": "STAND-IN (NC4, not a candidate)",
+    "entry": "NC4",
+    "family_entry": "NC4_FAMILY",
+    "side": 4,
+    "slot": "a4",
+    "twist_factor": 4,
+    "twist_reading": "a4 -> 4 a4",
+    "registered_coefficients": {
+     "a1": [],
+     "a2": [],
+     "a3": [],
+     "a4": [
+      -1,
+      -2,
+      -1,
+      2,
+      2,
+      0,
+      -1
+     ],
+     "a6": []
+    },
+    "registered_signature": [
+     [
+      2,
+      "inf",
+      6
+     ],
+     [
+      2,
+      "inf",
+      6
+     ],
+     [
+      2,
+      "inf",
+      6
+     ],
+     [
+      2,
+      "inf",
+      6
+     ]
+    ],
+    "T_gram": null,
+    "calibration_primes": [
+     5,
+     13
+    ],
+    "refused_twist": {
+     "delta": 2,
+     "what": "delta = 2 is not a square; G0 must refuse"
+    }
+   }
+  }
+ },
+ "provenance": "Generated-by: Claude (Fable 5.2), subagent, 2026-12-08 | Verified-by: checkers/test_pid_regression_controls.py (line hashes; source comparison when the R2 root is mounted) | Reviewed-by: T0 N"
+}

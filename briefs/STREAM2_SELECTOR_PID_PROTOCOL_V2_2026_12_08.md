@@ -1,6 +1,8 @@
 # P-ID v2 — protocole corrigé de non-régression des équations de X₃ et X₄ (PROTOCOLE SEUL)
 
 > **BANDEAU — état au 2026-12-08, après relecture adverse (coordinateur). NE PAS EXÉCUTER TEL QU'ÉCRIT.**
+> **Suite (2026-12-08, plus tard).** T0 a choisi « Réparer en test de non-régression ». La version réparée est
+> `briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_1_2026_12_08.md` ; ce fichier-ci reste tel que relu.
 > Relecture : `briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_REDTEAM_2026_12_08.md`. Verdict : *exécutable après réparations*,
 > trois défauts bloquants. Le texte ci-dessous est laissé tel que relu ; les réparations ne sont pas appliquées.
 > 1. **RC ne peut pas échouer une fois RB passée** (relecture F1). La phrase du §4 « deux tordues d'un même bras ne
