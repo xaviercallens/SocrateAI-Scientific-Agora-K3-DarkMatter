@@ -29,6 +29,10 @@ def render():
     wz = load("S10_LAURENT_WEIERSTRASS.json")
     npr = len(wz["probes"])
     v4 = wz["V4_fibre_types"]
+    gm = wz["generic_member"]
+    w1 = gm["W1_identity_in_h"]
+    assert all(gm["W0"]["substitution"].values()) and gm["W0"]["orders_A_exact"] and gm["W0"]["orders_B_exact"]
+    assert w1["equal_at_x_deck"] and not w1["equal_at_x_h"] and w1["L_times_c^2"] == "1"
     j1, j3, j4, j5 = (jn[k] for k in ("G1_pullback", "G3_lattice", "G4_two_fibres_of_order_10", "G5_frobenius"))
     ex = j4["exhibited"]
     ncl = sum(j3["classes"].values())
@@ -113,10 +117,12 @@ def render():
       "échouent comme prévu (§7).")
     a(f"7. **Raccord avec W_x (§6).** Une fibration à deux fibres d'ordre 10 et une section est exhibée sur le "
       f"pinceau, en courbes explicites, avec son paramètre elliptique. Ses deux invariants de forme normale sont "
-      f"**égaux, exactement, à ceux de W_x en x = −h/(h+1)**, aux {npr} valeurs de h essayées "
-      f"(`{wz['verdict']}`, §6.5). À chacune, le membre du pinceau et W_x sont donc isomorphes sur une clôture "
-      f"algébrique. Pour tout h, c'est un `PASS({npr})` : aucune borne de degré n'est démontrée. Les traces de "
-      f"Frobenius s'accordent par ailleurs sur {j5['pairs_total'] + j5['held_out']['pairs_total']} couples (p, h) (§6.4).")
+      f"**égaux à ceux de W_x en x = −h/(h+1), comme identité dans ℚ(h)** (membre générique, §6.5), et aussi, par "
+      f"un second calcul, aux {npr} valeurs de h essayées (`{wz['verdict']}`). Le membre générique du pinceau et "
+      f"W_x sont donc isomorphes sur une clôture algébrique. Réserves : l'énoncé vaut au point générique, pas en "
+      f"chaque h ; les parties symboliques ne sont calculées que par SageMath ; producteur = vérificateur. Les "
+      f"traces de Frobenius s'accordent par ailleurs sur {j5['pairs_total'] + j5['held_out']['pairs_total']} "
+      f"couples (p, h) (§6.4).")
     a("")
     a("## 2. Épinglage (Tier L)")
     a("")
@@ -450,7 +456,7 @@ def render():
     a(f"**Image par l'involution.** Avec x = −h/(h+1) la règle sans signe tient aussi ({dk['ok']} / {dk['total']}). "
       "Le test ne sépare donc pas h de son image : il ne dit pas à laquelle des deux la fibration du §6.3 correspond.")
     a("")
-    a("### 6.5 Les invariants de la fibration sont ceux de W_x (Tier B, exact aux sondes)")
+    a("### 6.5 Les invariants de la fibration sont ceux de W_x (Tier B ; identité dans ℚ(h), et exact aux sondes)")
     a("")
     a("Certificat : `data/certificates/S10_LAURENT_WEIERSTRASS.json` (`checkers/check_s10_laurent_weierstrass.py`, "
       "jambe SageMath `checkers/s10_laurent_weierstrass_leg.sage`). Sur réponse de T0 du 2026-12-08 "
@@ -505,6 +511,40 @@ def render():
           f"l'autre en x = {hs[0]} : les surfaces W_x en ces deux points sont isomorphes à ce même membre, donc "
           "entre elles, sur une clôture algébrique.")
         a("")
+    d = gm["W0"]["degrees_in_h"]
+    a("**Membre générique : h symbolique.** Fichier témoin "
+      f"`{gm['witness_file']}` : les formes A et B à coefficients dans ℤ[h], et les quatre points critiques de u "
+      "écrits (X(t), Y(t), Z(t)) pour Q(t) = 0, à coefficients dans ℚ(h) (degrés en h, numérateur et "
+      f"dénominateur : X {tuple(d['X'])}, Y {tuple(d['Y'])}, Z {tuple(d['Z'])}, Q {tuple(d['Q'])}). Ces données ont "
+      "été trouvées par interpolation (noyaux à h entier ; bases de Gröbner sur des corps finis, puis reconstruction "
+      "rationnelle) : une exploration non versionnée, sur laquelle rien ne repose. Le checker vérifie, exactement :")
+    a("")
+    a(f"- *(SageMath, h et le paramètre de courbe symboliques)* A et B s'annulent le long de chacune des "
+      f"{gm['W0']['curves_checked'][0]} courbes de F₁ + R, resp. F₂ + R, à l'ordre enregistré exactement ; u est de "
+      "degré 1 sur la section ;")
+    a("- *(SageMath, dans ℚ(h)[t]/(Q))* les points enregistrés sont sur la surface, sur la fibre u = t, et sont des "
+      "points critiques de u ; B, x, y, z et une dérivée partielle de F y sont inversibles ; Q est une quartique "
+      "sans facteur carré, Q(0) ≠ 0. Les quatre racines de Q sont donc quatre fibres singulières hors de u = 0 et "
+      "u = ∞ : toutes, par le nombre d'Euler ;")
+    a(f"- *(sympy, second système)* à partir de Q seul : c⁴ = q₀, `c² = {w1['c^2']}` = 1/L, et")
+    a("")
+    a(f"  `α³ = {w1['alpha^3']}`")
+    a("")
+    a(f"  `β² = {w1['beta^2']}`")
+    a("")
+    a("  égaux à π(x′) et π(x′) − σ(x′) + 1 du modèle en x′ = −h/(h+1), comme fractions rationnelles en h ; et "
+      "différents de ceux en x = h ;")
+    a(f"- *(fractions exactes en Python, second système, à h numérique)* la même substitution à "
+      f"{gm['W2_numeric_substitution']['n']} valeurs de h ;")
+    a("- *(lien entre les deux calculs)* à chaque sonde, Q spécialisée est l'éliminant obtenu par saturation et "
+      "élimination, et A, B spécialisées sont proportionnelles aux formes trouvées à la sonde.")
+    a("")
+    a("**Portée de l'énoncé générique.** Ce sont des identités dans ℚ(h). Elles se spécialisent en une valeur de h "
+      "hors d'un ensemble fini que ce module ne détermine pas (zéros de dénominateurs, racine multiple de Q, "
+      "dégénérescence de la configuration). Les nombres d'intersection qui donnent div(A) = F₁ + R sont lus aux "
+      "trois sondes du §6.2 ; qu'ils soient ceux du membre générique est la constance des nombres d'intersection "
+      "dans une famille : un argument, pas un calcul.")
+    a("")
     assert v4["authorisation"].startswith("D46' extended to the pencil member, T0, 2026-12-08")
     a("**Types de fibres de la fibration exhibée** (D46′ étendue au membre du pinceau, T0, 2026-12-08). Par la table épinglée "
       f"et les ordres de la forme normale : {v4['type_at_0_and_infinity']} en u = 0 et en u = ∞ "
@@ -519,18 +559,18 @@ def render():
     a("")
     a("### 6.6 Ce que le raccord établit, et ce qu'il laisse ouvert")
     a("")
-    a("- **Établi (B, exact, aux sondes).** Le pinceau de Laurent de cooper_s10, tiré en arrière sur la droite de "
-      "J₁₀⁺, porte un réseau primitif de courbes isométrique à M₁₀ = U ⊕ E8(−1)² ⊕ ⟨−20⟩ et une fibration "
-      "elliptique à deux fibres d'ordre 10 avec section, dont les invariants sont ceux de W_x en x = −h/(h+1). "
-      "À ces valeurs de h, le membre du pinceau et W_x sont isomorphes sur une clôture algébrique. La question du "
-      "mémo (« M₁₀-polarisée, ou relèvement d'indice 2 ? ») reçoit la réponse du §4.3, cette fois calculée : le "
-      "réseau M₁₀ apparaît après revêtement double de la base, pas comme sous-réseau d'indice 2.")
-    a(f"- **Observé (`PASS(n)`).** La même égalité pour tout h : {npr} sondes, sans borne de degré. Les traces de "
-      "Frobenius de la partie transcendante de S_L et celles de W_h, tordu par −3h, coïncident à ±p près sur tous "
-      "les couples testés.")
-    a("- **Ouvert.** L'égalité des invariants comme identité en h ; un isomorphisme sur ℚ, et l'origine de la "
-      "torsion par −3h ; le nombre de Picard d'un membre ; l'indépendance en h de la matrice d'intersection "
-      "au-delà des sondes.")
+    a("- **Établi (B, exact).** Le pinceau de Laurent de cooper_s10, tiré en arrière sur la droite de J₁₀⁺, porte "
+      "un réseau primitif de courbes isométrique à M₁₀ = U ⊕ E8(−1)² ⊕ ⟨−20⟩ (aux sondes) et une fibration "
+      "elliptique à deux fibres d'ordre 10 avec section, dont les invariants sont ceux de W_x en x = −h/(h+1) : "
+      "identité dans ℚ(h). Le membre générique et W_x sont isomorphes sur une clôture algébrique ; h et −h/(h+1) "
+      "donnant le même membre, W_x et W_{−x/(x+1)} le sont aussi. La question du mémo (« M₁₀-polarisée, ou "
+      "relèvement d'indice 2 ? ») reçoit la réponse du §4.3, cette fois calculée : le réseau M₁₀ apparaît après "
+      "revêtement double de la base, pas comme sous-réseau d'indice 2.")
+    a("- **Observé (`PASS(n)`).** Les traces de Frobenius de la partie transcendante de S_L et celles de W_h, tordu "
+      "par −3h, coïncident à ±p près sur tous les couples testés.")
+    a("- **Ouvert.** L'ensemble fini des h où l'énoncé générique ne se spécialise pas ; un isomorphisme sur ℚ, et "
+      "l'origine de la torsion par −3h ; le nombre de Picard d'un membre ; l'indépendance en h de la matrice "
+      "d'intersection, calculée et non argumentée ; un second système pour les ordres d'annulation symboliques.")
     a("")
     a("## 7. Contrôles")
     a("")
@@ -551,7 +591,8 @@ def render():
     a("| `checkers/test_s10_laurent_weierstrass_controls.py` | certificat reproduit sans SageMath ; formules "
       "d'extraction sur des quartiques choisies ; diviseur résiduel altéré ; courbes échangées dans une fibre ; "
       "éliminant altéré (relation c⁴ = q₀, puis invariants) ; **modèle en x = h et x = h + 1** ; formes d'une "
-      "sonde sur un autre membre ; un ordre d'annulation de trop (aucune forme) |")
+      "sonde sur un autre membre ; un ordre d'annulation de trop (aucune forme) ; **membre générique** : point "
+      "critique altéré, quartique altérée (deux façons), forme A altérée, points pris en h + 1, A et B échangées |")
     a("| `checkers/test_s10_laurent_junction_controls.py` | comptages refaits par force brute (p = 7, 11) ; réseau sans "
       "les coniques (rang 18) ; fibre xy = t₀ hors des deux valeurs ; nombre d'intersection altéré ; courbe "
       "remplacée dans la fibre exhibée ; **mauvais paramètre x = h + 1** ; mauvaise torsion ; 18 classes au lieu "
@@ -566,9 +607,10 @@ def render():
     a("")
     a("## 8. Ce que ce module ne prouve pas")
     a("")
-    a(f"1. **Que le verrou 3 est levé pour tout h.** L'identification du membre du pinceau avec W_x est exacte à "
-      f"{npr} valeurs de h (§6.5) et c'est tout : comme énoncé sur la famille, c'est un `PASS({npr})`. Il manque "
-      "soit le même calcul avec h symbolique, soit une borne sur le degré des invariants en h.")
+    a("1. **Que le verrou 3 est levé sans réserve.** L'identification du membre du pinceau avec W_x est une "
+      "identité dans ℚ(h) (§6.5), donc un énoncé sur le membre générique, de Tier B. Elle n'est pas établie en "
+      "chaque h (l'ensemble exceptionnel n'est pas déterminé), elle n'a été relue par aucun tiers, ses parties "
+      "symboliques ne sont calculées que par un système, et elle n'est pas une preuve noyau.")
     a("2. Un isomorphisme sur ℚ, ou une application explicite entre le membre du pinceau et W_x. L'équation de "
       "Weierstrass du membre n'est pas écrite par changement de coordonnées : ses deux invariants sont lus sur "
       "les positions des fibres singulières (§6.5), en passant par la classification de Kodaira. L'égalité des "
@@ -578,8 +620,8 @@ def render():
       "pinceau, ou de W_x. Le §6.2 donne un sous-réseau primitif de rang 19 ; U ⊕ ⟨20⟩ reste ce que dit "
       "`C2_cooper_s10_v5.json` (Tier B). Que le réseau transcendant soit l'orthogonal attendu n'est pas calculé.")
     a("4. L'opérateur de Picard–Fuchs de W_x. Le §5.4 est une identité entre formes modulaires, plus une lecture.")
-    a("5. Que W_x et W_x′ sont isomorphes comme surfaces pour tout x, x′ = −x/(x+1). C'est calculé pour les "
-      "paires que deux sondes atteignent (§6.5), sur une clôture algébrique ; pas au-delà.")
+    a("5. Que W_x et W_x′, x′ = −x/(x+1), sont isomorphes en chaque x, ou sur ℚ. C'est établi au point "
+      "générique, sur une clôture algébrique (§6.5, §6.6).")
     a("6. Les identités entre séries en q au-delà de l'ordre indiqué. Ce sont des `PASS(N)`. Entre fonctions "
       "modulaires de poids et de pôles bornés un ordre fini suffirait, mais la borne n'est pas calculée ici.")
     a("7. La récurrence au sens du noyau Lean. B2 est une identité polynomiale vérifiée par sympy.")
@@ -602,8 +644,8 @@ def render():
     a("")
     a("## 9. Suites possibles (aucune n'est engagée)")
     a("")
-    a("- Raccord pour tout h : refaire le calcul du §6.5 avec h symbolique (formes A et B dans ℚ(h), élimination "
-      "sur ℚ(h)), ou borner le degré en h des deux invariants et multiplier les sondes.")
+    a("- Déterminer l'ensemble fini des h où l'énoncé générique du §6.5 ne se spécialise pas ; refaire les ordres "
+      "d'annulation symboliques dans un second système ; expliquer la torsion par −3h du §6.4.")
     a("- Période de W_x : intégration numérique sur un 2-cycle, comparée à f₁₀/(144x⁶)^(1/4).")
     a("- Tier A : l'identité polynomiale de B2 est un candidat direct pour une preuve noyau (Stream 1).")
     a("- Épingler la source de « période d'une surface d'Inose = produit des périodes ».")

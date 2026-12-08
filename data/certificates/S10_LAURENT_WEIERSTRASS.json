@@ -3,13 +3,15 @@
  "checker": "checkers/check_s10_laurent_weierstrass.py",
  "date": "2026-12-08",
  "family": "cooper_s10",
- "tier": "B (exact at each probe); PASS(n) over the probes",
+ "tier": "B (exact identities over Q(h) on the generic member; exact at each probe by a second method)",
  "status": "record, not a gate",
  "authorisation": "T0 answers of 2026-12-08 (briefs/T0_DECISIONS_2026_12_08_STREAM2.md)",
  "inputs": {
   "INOSE_MODEL_M10.json": "920200b455a7c342deb0a15f457342437b63559b8859906fb2fd2741d1a15ed2",
   "S10_LAURENT_JUNCTION.json": "287b2a8b7e61d4bc52fd7a64814fd4dc167f186d5a467e1f1f86eb418ea96b07",
-  "s10_laurent_weierstrass_leg.sage": "dc1dce2f10c2bba6c84727ff75d039ee5e9f9fd596e168bc881ab9f180d7888f"
+  "s10_laurent_weierstrass_leg.sage": "dc1dce2f10c2bba6c84727ff75d039ee5e9f9fd596e168bc881ab9f180d7888f",
+  "s10_laurent_weierstrass_generic_leg.sage": "90a523b2feaf58685c576cafb3aa62e89b1b99cb76f882ee8eefca0fc46d3a2d",
+  "S10_LAURENT_WEIERSTRASS_QH_WITNESS.json": "52429eade41e66bb4dede90e93d3758ab40a4413000e9b034708e2fba5f7e01d"
  },
  "witness": {
   "degree": [
@@ -301,10 +303,109 @@
   "type_at_the_four_simple_roots": "I1",
   "table": "b9bbeedcd0aec099f77643e95de87da2d8dcfcbc4430c1fc10f9afeb8b0b92e0"
  },
- "finding": "at each probe the exhibited fibration of S_L has the normal-form invariants of W_x at x = -h/(h+1); where two probes h, -h/(h+1) give the same member, that member carries two such fibrations, with the invariants of W at both points",
- "verdict": "S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS(4)",
+ "generic_member": {
+  "witness_file": "data/certificates/S10_LAURENT_WEIERSTRASS_QH_WITNESS.json",
+  "W0": {
+   "degree": [
+    1,
+    4,
+    7
+   ],
+   "sage": "SageMath version 9.5, Release Date: 2022-01-30",
+   "tri_degree_ok": true,
+   "orders_A_exact": true,
+   "orders_B_exact": true,
+   "curves_checked": [
+    18,
+    18
+   ],
+   "u_on_section_degree": 1,
+   "substitution": {
+    "on_the_surface": true,
+    "on_the_fibre_u_eq_t": true,
+    "critical_point_of_u": true,
+    "B_invertible": true,
+    "smooth_point_of_the_surface": true,
+    "x_y_z_invertible": true,
+    "Q_squarefree": true,
+    "Q_at_0_nonzero": true
+   },
+   "invariants": {
+    "c^2": "h^-2 * (h + 1)",
+    "beta^2": "(1/2985984) * (h + 1)^-11 * h^2 * (h^2 + 2*h + 2)^2 * (h^2 + 20*h + 20)^2 * (h^4 - 34*h^3 + 146*h^2 - 144*h - 324)^2",
+    "alpha^3": "(1/2985984) * (h + 1)^-11 * (h^6 - 8*h^5 + 200*h^4 + 320*h^3 - 80*h^2 - 48*h + 144)^3",
+    "c^4_eq_q0": true,
+    "equal_at_x_deck": true,
+    "equal_at_x_h": false
+   },
+   "degrees_in_h": {
+    "X": [
+     32,
+     30
+    ],
+    "Y": [
+     32,
+     29
+    ],
+    "Z": [
+     28,
+     26
+    ],
+    "Q": [
+     15,
+     11
+    ]
+   }
+  },
+  "W1_identity_in_h": {
+   "c^2": "(h + 1)/h**2",
+   "alpha^3": "(h**6 - 8*h**5 + 200*h**4 + 320*h**3 - 80*h**2 - 48*h + 144)**3/(2985984*(h + 1)**11)",
+   "beta^2": "h**2*(h**2 + 2*h + 2)**2*(h**2 + 20*h + 20)**2*(h**4 - 34*h**3 + 146*h**2 - 144*h - 324)**2/(2985984*(h + 1)**11)",
+   "L_times_c^2": "1",
+   "equal_at_x_deck": true,
+   "equal_at_x_h": false
+  },
+  "W2_numeric_substitution": {
+   "values_of_h": [
+    "3",
+    "-3/4",
+    "5/2",
+    "-5",
+    "2",
+    "7",
+    "-3",
+    "11/3"
+   ],
+   "tests_per_value": [
+    "on_the_surface",
+    "on_the_fibre_u_eq_t",
+    "critical_point_of_u",
+    "B_not_zero"
+   ],
+   "n": 8
+  },
+  "W3_link_with_the_probes": {
+   "probes": [
+    "3",
+    "-3/4",
+    "5/2",
+    "-5"
+   ],
+   "quartic_equals_eliminant": true,
+   "forms_proportional": true
+  },
+  "statement": "over Q(h): u = A/B has divisor F1 - F2, the other singular fibres are at the four roots of Q, and the normal-form invariants are (pi, pi - sigma + 1) of W_x at x = -h/(h+1); c^2 = 1/L",
+  "limits": [
+   "identities on the generic member; they specialise to a given h outside a finite set not determined here",
+   "the intersection numbers used to conclude div(A) = F1 + R are read at three values of h; that they are those of the generic member is an argument (constancy in a family), not a computation",
+   "the orders of vanishing and the substitution over Q(h) are computed by SageMath only; sympy re-derives the invariants from Q, and exact fractions re-do the substitution at numeric h",
+   "producer = verifier"
+  ]
+ },
+ "finding": "on the generic member (identities over Q(h)) and at each probe (by elimination), the exhibited fibration of S_L has the normal-form invariants of W_x at x = -h/(h+1); since h and -h/(h+1) give the same member, that member carries two such fibrations, with the invariants of W at both points",
+ "verdict": "S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS(4)",
  "not_claimed": [
-  "the identity for every h: it is exact at each probe, and a PASS(n) over the probes",
+  "the statement at every individual h: the identities are over Q(h); the exceptional set is not determined",
   "an isomorphism over Q: equality of (alpha^3, beta^2) gives one over an algebraic closure",
   "the Picard-Fuchs operator of W_x computed from W_x",
   "any Kodaira type for a locus of the cooper line, any statement at a special member",

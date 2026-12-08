@@ -5,8 +5,13 @@ fibres of order 10 on the Laurent pencil of cooper_s10, compared with those of t
 Inose model W_x (T0's answer of 2026-12-08, "Oui, calculer l'equation";
 briefs/T0_DECISIONS_2026_12_08_STREAM2.md).
 
-STATUS: record, not a gate. Tier B, exact rational arithmetic at each probe value of
-h. The statement "for every h" is a PASS(n) over n probes: no degree bound is proved.
+STATUS: record, not a gate. Tier B. Two layers:
+  - at each probe value of h, exact rational arithmetic, with the eliminant computed by
+    saturation and elimination (legs V1-V3);
+  - on the generic member, h symbolic: exact identities over Q(h) (legs W0-W3). The
+    forms A, B and the four critical points are registered in a witness file and
+    verified by substitution; they were found by interpolation, and nothing rests on
+    how they were found.
 No physical reading, nothing about the selector, nothing about X_3 or X_4.
 
 Objects (as in check_s10_laurent_junction.py). S_L: closure of
@@ -49,6 +54,32 @@ Legs.
       exhibited fibration, from the pinned table and the vanishing orders of the
       normal form: (4, 5, 10) at 0 and infinity, (0, 0, 1) at the four simple roots.
 
+Generic member (h symbolic; data/certificates/S10_LAURENT_WEIERSTRASS_QH_WITNESS.json).
+  W0  (SageMath, checkers/s10_laurent_weierstrass_generic_leg.sage) with h and the
+      curve parameter both symbolic, A and B vanish along every curve of F1 + R, resp.
+      F2 + R, to exactly the registered order; u has degree 1 on the section. In
+      Q(h)[t]/(Q): the registered points (X(t), Y(t), Z(t)) lie on the surface, on the
+      fibre u = t, and are critical points of u; B, x, y, z and a partial derivative
+      of F are invertible there; Q is a squarefree quartic with Q(0) != 0. So the four
+      roots of Q are four singular fibres other than u = 0, infinity, hence all of
+      them (Euler number 24 = 10 + 10 + 4).
+  W1  (sympy, second system for the last step) from the registered Q alone: c^4 = q0
+      and (alpha^3, beta^2) = (pi, pi - sigma + 1)(-h/(h+1)), as identities in Q(h);
+      and not the same at x = h.
+  W2  (pure Python, exact fractions; second system for W0's substitution, at numeric h
+      only) at each probe and at further values of h, the registered points
+      specialised satisfy the same equations in Q[t]/(Q_h).
+  W3  (link between the two layers) at each probe, the specialised Q equals the
+      eliminant of V1, obtained there by saturation and elimination, and the
+      specialised A and B are proportional to the forms V1 found.
+What the generic statement is: identities in Q(h), i.e. on the generic member. For a
+given value of h they specialise outside a finite set which this module does not
+determine (zeros of denominators, values where Q acquires a multiple root, where the
+configuration of curves degenerates). The probes are verified on their own.
+What W0 does not re-do: the intersection numbers (V0 reads them on the junction
+certificate, computed at three values of h; that they are those of the generic member
+is the constancy of intersection numbers in a family, an argument, not a computation).
+
 What is NOT computed: the Weierstrass equation of the fibration by an explicit change
 of coordinates on the cubic fibre. Its normal form is determined by the fibre
 configurations at u = 0, infinity (Kodaira's classification gives the orders
@@ -58,12 +89,12 @@ What equality of (alpha^3, beta^2) gives: the two surfaces carry elliptic fibrat
 with section and the same normal form, hence are isomorphic over an algebraic closure
 (the scalings use a square root and a cube root). Nothing over Q is claimed.
 
-NOT claimed: the identity for every h (n probes, exact at each); an isomorphism over
+NOT claimed: the statement at every individual h (see above); an isomorphism over
 Q; the Picard-Fuchs operator of W_x; anything at a special member; any Kodaira type
 for a locus of the cooper line (ledger item 3 stands); any physical reading.
 
-If SageMath is not installed the checker re-verifies V0, V2, V3, V4 from the stored
-outputs of V1 and says so (clause `sage_leg_not_rerun`).
+If SageMath is not installed the checker re-verifies V0, V2, V3, V4, W1, W2, W3 from
+the stored outputs of V1 and W0 and says so (clause `sage_leg_not_rerun`).
 
 Controls: checkers/test_s10_laurent_weierstrass_controls.py.
 
@@ -88,6 +119,9 @@ import check_inose_model_M10_fibre_types as FT  # noqa: E402
 
 OUT = REPO / "data" / "certificates" / "S10_LAURENT_WEIERSTRASS.json"
 LEG = REPO / "checkers" / "s10_laurent_weierstrass_leg.sage"
+GLEG = REPO / "checkers" / "s10_laurent_weierstrass_generic_leg.sage"
+QH_WITNESS = REPO / "data" / "certificates" / "S10_LAURENT_WEIERSTRASS_QH_WITNESS.json"
+EXTRA_H = ["2", "7", "-3", "11/3"]          # further values of h for the numeric substitution W2
 AUDIT_DATE = "2026-12-08"
 H_PROBES = ["3", "-3/4", "5/2", "-5"]
 
@@ -280,25 +314,198 @@ def leg_V4():
             "table": J.sha256(FT.TABLE)}
 
 
+# ---------------------------------------------------------------- generic member
+H = sp.Symbol("h")
+
+
+def load_qh(path=QH_WITNESS):
+    return json.loads(Path(path).read_text())
+
+
+def sage_generic_leg(w=WITNESS, qw=None, timeout=3000):
+    exe = shutil.which("sage")
+    if not exe:
+        return None
+    qw = load_qh() if qw is None else qw
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "witness.json").write_text(json.dumps(w))
+        (Path(d) / "qh.json").write_text(json.dumps(qw))
+        script = Path(d) / GLEG.name
+        script.write_text(GLEG.read_text())
+        r = subprocess.run([exe, str(script), "witness.json", "qh.json", str(J.MODEL)], capture_output=True, text=True,
+                           timeout=timeout, cwd=d)
+    line = [ln for ln in r.stdout.splitlines() if ln.startswith("JSON")]
+    chk(r.returncode == 0 and line, f"W0: SageMath generic leg failed: {(r.stderr or r.stdout)[-400:]}")
+    return json.loads(line[0][4:])
+
+
+def check_W0(o):
+    chk(o["tri_degree_ok"], "W0: A or B is not of the registered tri-degree")
+    chk(o["orders_A_exact"] and o["orders_B_exact"], "W0: an order of vanishing is not the registered one (h symbolic)")
+    chk(o["u_on_section_degree"] == 1, "W0: u is not of degree 1 on the section")
+    bad = [k for k, v in o["substitution"].items() if v is not True]
+    chk(not bad, f"W0: substitution over Q(h) fails: {bad}")
+    inv = o["invariants"]
+    chk(inv["c^4_eq_q0"] and inv["equal_at_x_deck"], "W0: the invariants are not those of W at x = -h/(h+1)")
+
+
+def _rf(txt):
+    return sp.sympify(txt.replace("^", "**"), locals={"h": H})
+
+
+def leg_W1(qw):
+    """from the registered quartic alone: identities in Q(h), by sympy."""
+    q0, q1, q2, q3 = [_rf(c) for c in qw["Q"]]
+    c2 = sp.cancel(q1 / q3)
+    chk(sp.cancel(c2 ** 2 - q0) == 0, "W1: the registered quartic does not satisfy c^4 = q0")
+    b2 = sp.cancel(q3 ** 2 / (16 * c2))
+    a3 = sp.cancel((2 + 4 * b2 - q2 / c2) / 4)
+    x = sp.Symbol("x")
+    m = json.loads(J.MODEL.read_text())
+    Np = sp.sympify(m["M3_algebra"]["N"], locals={"x": x})
+    Mp = sp.sympify(m["M3_algebra"]["M_factored"], locals={"x": x})
+    den = sp.Integer(12) ** 6 * (x + 1) ** 7
+    pi_, pms = Np ** 3 / den, Mp ** 2 / den
+    eq = {}
+    for name, xv in (("x_deck", -H / (H + 1)), ("x_h", H)):
+        eq[name] = bool(sp.cancel(a3 - pi_.subs(x, xv)) == 0 and sp.cancel(b2 - pms.subs(x, xv)) == 0)
+    return {"c^2": str(sp.factor(c2)), "alpha^3": str(sp.factor(a3)), "beta^2": str(sp.factor(b2)),
+            "L_times_c^2": str(sp.cancel(c2 * H ** 2 / (1 + H))),
+            "equal_at_x_deck": eq["x_deck"], "equal_at_x_h": eq["x_h"]}
+
+
+def _tmul(a, b, q):
+    """product in Q[t]/(t^4 + q3 t^3 + q2 t^2 + q1 t + q0); a, b, q lists of 4 Fractions."""
+    r = [Fraction(0)] * 7
+    for i, ai in enumerate(a):
+        if ai:
+            for j, bj in enumerate(b):
+                r[i + j] += ai * bj
+    for k in (6, 5, 4):
+        c = r[k]
+        if c:
+            for j in range(4):
+                r[k - 4 + j] -= c * q[j]
+    return r[:4]
+
+
+def _affine(form_txt, hv):
+    """the form at h = hv in the chart x0 = y0 = z0 = 1, as a sympy Poly in (x, y, z)."""
+    loc = {str(v): v for v in (J.X0, J.X1, J.Y0, J.Y1, J.Z0, J.Z1)}
+    loc["h"] = H
+    e = sp.sympify(form_txt.replace("^", "**"), locals=loc).subs(H, hv).subs({J.X0: 1, J.Y0: 1, J.Z0: 1})
+    return sp.Poly(sp.expand(e), J.X1, J.Y1, J.Z1)
+
+
+def numeric_substitution(qw, hv):
+    """W2 at one value of h: the registered points, specialised, in Q[t]/(Q_h). Returns the list of failed tests."""
+    hv = sp.Rational(hv)
+    fr = lambda e: Fraction(int(sp.Rational(e).p), int(sp.Rational(e).q))
+    spec = {}
+    for k in ("X", "Y", "Z", "Q"):
+        vals = []
+        for c in qw[k]:
+            n, d = sp.fraction(sp.together(_rf(c)))
+            dv = d.subs(H, hv)
+            chk(dv != 0, f"W2: a denominator vanishes at h = {hv}")
+            vals.append(fr(n.subs(H, hv) / dv))
+        spec[k] = vals
+    q = spec["Q"]
+    one, tb = [Fraction(1), 0, 0, 0], [Fraction(0), Fraction(1), 0, 0]
+    pw = {}
+    for name, n in (("X", 3), ("Y", 12), ("Z", 12)):
+        lst = [one]
+        for _ in range(n):
+            lst.append(_tmul(lst[-1], spec[name], q))
+        pw[name] = lst
+
+    def ev(P):
+        acc = [Fraction(0)] * 4
+        for (i, j, k), c in P.terms():
+            term = _tmul(_tmul(pw["X"][i], pw["Y"][j], q), pw["Z"][k], q)
+            cf = fr(c)
+            acc = [a + cf * b for a, b in zip(acc, term)]
+        return acc
+    sub = lambda u, v: [a - b for a, b in zip(u, v)]
+    zero = lambda u: all(c == 0 for c in u)
+    x, y, z = J.X1, J.Y1, J.Z1
+    F = sp.Poly(sp.expand((1 + hv) * (1 + x) * (1 + y) * (1 + z) * (1 + x * y * z) - hv ** 2 * x * y * z), x, y, z)
+    A, B = _affine(qw["A"], hv), _affine(qw["B"], hv)
+    a, b = ev(A), ev(B)
+    gF = [ev(F.diff(v)) for v in (x, y, z)]
+    gU = [sub(_tmul(b, ev(A.diff(v)), q), _tmul(a, ev(B.diff(v)), q)) for v in (x, y, z)]
+    failed = []
+    if not zero(ev(F)):
+        failed.append("on_the_surface")
+    if not zero(sub(a, _tmul(tb, b, q))):
+        failed.append("on_the_fibre_u_eq_t")
+    if not all(zero(sub(_tmul(gF[i], gU[j], q), _tmul(gF[j], gU[i], q))) for i, j in ((0, 1), (0, 2), (1, 2))):
+        failed.append("critical_point_of_u")
+    if zero(b):
+        failed.append("B_not_zero")
+    return failed, [str(c) for c in q]
+
+
+def leg_W2(qw, hs):
+    res = {}
+    for hv in hs:
+        failed, _ = numeric_substitution(qw, hv)
+        chk(not failed, f"W2: at h = {hv} the registered points fail: {failed}")
+        res[str(hv)] = "ok"
+    return {"values_of_h": list(res), "tests_per_value": ["on_the_surface", "on_the_fibre_u_eq_t", "critical_point_of_u",
+                                                         "B_not_zero"], "n": len(res)}
+
+
+def _proportional(P1, P2):
+    d1, d2 = dict(P1.terms()), dict(P2.terms())
+    if set(d1) != set(d2) or not d1:
+        return False
+    m0 = next(iter(d1))
+    return all(sp.Rational(d1[m]) * sp.Rational(d2[m0]) == sp.Rational(d2[m]) * sp.Rational(d1[m0]) for m in d1)
+
+
+def leg_W3(qw, probes):
+    """the specialised generic data against what V1 computed at each probe by another method."""
+    for p in probes:
+        hv = sp.Rational(p["h"])
+        el = [Fraction(v) for v in p["V1"]["eliminant"]]
+        qs = [Fraction(int(v.p), int(v.q)) for v in (sp.Rational(sp.cancel(_rf(c).subs(H, hv))) for c in qw["Q"])]
+        chk([v / el[4] for v in el[:4]] == qs, f"W3: the registered quartic at h = {p['h']} is not the eliminant of V1")
+        for nm in ("A", "B"):
+            loc = {str(v): v for v in (J.X0, J.X1, J.Y0, J.Y1, J.Z0, J.Z1)}
+            mine = sp.Poly(sp.expand(sp.sympify(p["V1"][nm].replace("^", "**"), locals=loc).subs({J.X0: 1, J.Y0: 1, J.Z0: 1})),
+                           J.X1, J.Y1, J.Z1)
+            chk(_proportional(_affine(qw[nm], hv), mine),
+                f"W3: the registered form {nm} at h = {p['h']} is not proportional to the form V1 found")
+    return {"probes": [p["h"] for p in probes], "quartic_equals_eliminant": True, "forms_proportional": True}
+
+
 # ---------------------------------------------------------------- run
 def run(h_probes=H_PROBES, stored=None, use_sage=True):
     out = {"certificate": "S10_LAURENT_WEIERSTRASS", "checker": "checkers/check_s10_laurent_weierstrass.py",
-           "date": AUDIT_DATE, "family": "cooper_s10", "tier": "B (exact at each probe); PASS(n) over the probes",
+           "date": AUDIT_DATE, "family": "cooper_s10",
+           "tier": "B (exact identities over Q(h) on the generic member; exact at each probe by a second method)",
            "status": "record, not a gate",
            "authorisation": "T0 answers of 2026-12-08 (briefs/T0_DECISIONS_2026_12_08_STREAM2.md)",
            "inputs": {"INOSE_MODEL_M10.json": J.sha256(J.MODEL), "S10_LAURENT_JUNCTION.json": J.sha256(J.OUT),
-                      "s10_laurent_weierstrass_leg.sage": J.sha256(LEG)},
+                      "s10_laurent_weierstrass_leg.sage": J.sha256(LEG),
+                      "s10_laurent_weierstrass_generic_leg.sage": J.sha256(GLEG),
+                      "S10_LAURENT_WEIERSTRASS_QH_WITNESS.json": J.sha256(QH_WITNESS)},
            "witness": WITNESS, "h_probes": list(h_probes)}
     out["V0_witness"] = leg_V0()
     out["V3_normal_form"] = normal_form_formulas()
     have_sage = use_sage and shutil.which("sage") is not None
     if have_sage:
-        with ThreadPoolExecutor(max_workers=len(h_probes)) as ex:
+        with ThreadPoolExecutor(max_workers=len(h_probes) + 1) as ex:
+            fut = ex.submit(sage_generic_leg)
             legs = list(ex.map(sage_leg, h_probes))
+            w0 = fut.result()
         out["V1_clause"] = None
     else:
         chk(stored is not None, "SageMath is not installed and no stored certificate is available")
         legs = [p["V1"] for p in stored["probes"]]
+        chk("generic_member" in stored, "the stored certificate has no generic-member block")
+        w0 = stored["generic_member"]["W0"]
         chk([p["h"] for p in legs] == [str(sp.Rational(h)) for h in h_probes], "stored probes do not match")
         out["V1_clause"] = "sage_leg_not_rerun"
     probes = []
@@ -314,13 +521,34 @@ def run(h_probes=H_PROBES, stored=None, use_sage=True):
         same.setdefault(p["L"], []).append(p["h"])
     out["members_reached_by_two_probes"] = {L: hs for L, hs in same.items() if len(hs) > 1}
     out["V4_fibre_types"] = leg_V4()
+    qw = load_qh()
+    check_W0(w0)
+    w1 = leg_W1(qw)
+    chk(w1["equal_at_x_deck"] and not w1["equal_at_x_h"], "W1: the identity in h does not hold at x = -h/(h+1), or holds at x = h")
+    chk(w1["L_times_c^2"] == "1", "W1: c^2 is not 1/L")
+    out["generic_member"] = {
+        "witness_file": "data/certificates/S10_LAURENT_WEIERSTRASS_QH_WITNESS.json",
+        "W0": w0, "W1_identity_in_h": w1,
+        "W2_numeric_substitution": leg_W2(qw, list(h_probes) + EXTRA_H),
+        "W3_link_with_the_probes": leg_W3(qw, probes),
+        "statement": ("over Q(h): u = A/B has divisor F1 - F2, the other singular fibres are at the four roots of Q, "
+                      "and the normal-form invariants are (pi, pi - sigma + 1) of W_x at x = -h/(h+1); c^2 = 1/L"),
+        "limits": ["identities on the generic member; they specialise to a given h outside a finite set not "
+                   "determined here",
+                   "the intersection numbers used to conclude div(A) = F1 + R are read at three values of h; that "
+                   "they are those of the generic member is an argument (constancy in a family), not a computation",
+                   "the orders of vanishing and the substitution over Q(h) are computed by SageMath only; sympy "
+                   "re-derives the invariants from Q, and exact fractions re-do the substitution at numeric h",
+                   "producer = verifier"],
+    }
     n = len(probes)
-    out["finding"] = ("at each probe the exhibited fibration of S_L has the normal-form invariants of W_x at "
-                      "x = -h/(h+1); where two probes h, -h/(h+1) give the same member, that member carries two "
-                      "such fibrations, with the invariants of W at both points")
-    out["verdict"] = f"S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS({n})"
+    out["finding"] = ("on the generic member (identities over Q(h)) and at each probe (by elimination), the exhibited "
+                      "fibration of S_L has the normal-form invariants of W_x at x = -h/(h+1); since h and -h/(h+1) "
+                      "give the same member, that member carries two such fibrations, with the invariants of W at "
+                      "both points")
+    out["verdict"] = f"S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS({n})"
     out["not_claimed"] = [
-        "the identity for every h: it is exact at each probe, and a PASS(n) over the probes",
+        "the statement at every individual h: the identities are over Q(h); the exceptional set is not determined",
         "an isomorphism over Q: equality of (alpha^3, beta^2) gives one over an algebraic closure",
         "the Picard-Fuchs operator of W_x computed from W_x",
         "any Kodaira type for a locus of the cooper line, any statement at a special member",
@@ -334,7 +562,7 @@ def run(h_probes=H_PROBES, stored=None, use_sage=True):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-write", action="store_true")
-    ap.add_argument("--no-sage", action="store_true", help="re-verify V0, V2, V3, V4 from the stored outputs of V1")
+    ap.add_argument("--no-sage", action="store_true", help="re-verify the pure-Python legs from the stored outputs of the SageMath legs")
     args = ap.parse_args()
     stored = json.loads(OUT.read_text()) if OUT.exists() else None
     try:
@@ -346,6 +574,11 @@ def main():
     for p in out["probes"]:
         print(f"  h = {p['h']}: alpha^3 = {p['V3']['alpha^3']}, beta^2 = {p['V3']['beta^2']}, "
               f"equal at x = {p['V3']['x_deck']}: {p['V3']['equal_at_x_deck']}, at x = h: {p['V3']['equal_at_x_h']}")
+    g = out["generic_member"]
+    print("  generic member, over Q(h): orders exact:", g["W0"]["orders_A_exact"] and g["W0"]["orders_B_exact"],
+          "| substitution:", all(g["W0"]["substitution"].values()), "| invariants at x = -h/(h+1):",
+          g["W1_identity_in_h"]["equal_at_x_deck"], "| at x = h:", g["W1_identity_in_h"]["equal_at_x_h"],
+          "| c^2 =", g["W1_identity_in_h"]["c^2"])
     print("  fibre types:", out["V4_fibre_types"]["type_at_0_and_infinity"], out["V4_fibre_types"]["type_at_the_four_simple_roots"])
     if not args.no_write and out["V1_clause"] is None:
         OUT.write_text(json.dumps(out, indent=1) + "\n")

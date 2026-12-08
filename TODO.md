@@ -507,9 +507,9 @@ python3 checkers/check_inose_model_M10_fibre_types.py         # fibre types of W
 python3 checkers/test_inose_model_M10_fibre_types_controls.py # 10 controls (non-minimal, inconsistent orders, non-uniform, table swap)
 python3 checkers/check_s10_laurent_junction.py                # several minutes: Laurent pencil over the J10+ line: rank-19 lattice of curves = U+E8^2+<-20>, two extended-E8 fibres; Frobenius traces vs W_x, PASS(n)
 python3 checkers/test_s10_laurent_junction_controls.py        # 22 controls (no conics -> rank 18, tampered intersection, wrong parameter/twist/rank must fail)
-python3 checkers/check_s10_laurent_weierstrass.py --no-sage   # pencil member vs W_x at the level of equations: normal-form invariants equal at x = -h/(h+1), PASS(n); from the stored SageMath outputs
+python3 checkers/check_s10_laurent_weierstrass.py --no-sage   # pencil member vs W_x at the level of equations: normal-form invariants equal at x = -h/(h+1), identity over Q(h) on the generic member + exact at the probes; pure-Python legs, from the stored SageMath outputs
 python3 checkers/check_s10_laurent_weierstrass.py --no-write  # the same with the SageMath leg re-run (several minutes; needs sage)
-python3 checkers/test_s10_laurent_weierstrass_controls.py     # controls (tampered witness, tampered eliminant, x = h and x = h + 1, forms on another member, one order too many -> no form)
+python3 checkers/test_s10_laurent_weierstrass_controls.py     # controls (tampered witness, tampered eliminant, x = h and x = h + 1, forms on another member, one order too many -> no form; generic member: tampered point, quartic, form, wrong h, A and B exchanged)
 python3 scripts/render_cooper_s10_k3_audit.py --check         # docs/COOPER_S10_K3_AUDIT.md matches the six certificates
 python3 checkers/check_inose_fibration_multiplicities.py      # ~10 s: KS J9 equation (transcription verified) -> Inose K3; orders {10,10,2,1,1} at both loci
 python3 checkers/test_inose_fibration_multiplicities_controls.py # 7 controls (transcription errors refused; exceptional set discriminating)

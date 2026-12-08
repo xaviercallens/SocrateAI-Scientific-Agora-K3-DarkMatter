@@ -106,13 +106,22 @@ Three questions were put to T0 with a recommendation each. The answers, verbatim
 - *Found (Tier B, exact, at the probes h = 3, -3/4, 5/2, -5).* On the pencil member, an explicit elliptic parameter
   u = A/B of tri-degree (1, 4, 7) with divisor F₁ − F₂ (two nine-curve fibres in the extended E8 diagram), of degree 1
   on a section. The two normal-form invariants of that fibration are **equal, exactly, to those of W_x at
-  x = −h/(h+1)**, and not to those at x = h. Verdict `S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS(4)`.
+  x = −h/(h+1)**, and not to those at x = h.
 - *Consequence at those probes.* The pencil member and W_x, x = −h/(h+1), are isomorphic over an algebraic closure.
-  Two probes reach the same member (h = 3 and h = -3/4 (L = 9/4)); that member carries two such fibrations, with the
-  invariants of W at both points, so the two W surfaces are isomorphic to each other over an algebraic closure.
-- *Not established.* The equality as an identity in h: it is a `PASS(4)` over the probes, and no degree bound is
-  proved. An isomorphism over ℚ; the origin of the twist by −3h seen on the Frobenius traces. Lock 3 is lifted at
-  4 values of h, not for the family.
+  Two probes reach the same member; that member carries two such fibrations, with the invariants of W at both points.
+- *Then, the same day, on the generic member (h symbolic).* The forms A, B over ℤ[h] and the four critical points of
+  u, written (X(t), Y(t), Z(t)) for Q(t) = 0 over ℚ(h), are registered in
+  `data/certificates/S10_LAURENT_WEIERSTRASS_QH_WITNESS.json` and verified exactly: orders of vanishing with h and the
+  curve parameter symbolic; substitution in ℚ(h)[t]/(Q); and, from Q alone, `c² = (h + 1)/h**2` = 1/L and the two
+  invariants **equal to those of W_x at x = −h/(h+1) as rational functions of h** (sympy), not at x = h. At each
+  probe the specialised Q is the eliminant found by elimination. Verdict `S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS(4)`.
+- *What that is, and is not.* An identity over ℚ(h): a statement on the generic member, Tier B. It specialises to a
+  given h outside a finite set this module does not determine. The witness was found by interpolation (not
+  versioned); nothing rests on how. The symbolic orders and the substitution over ℚ(h) are computed by SageMath only;
+  exact fractions redo the substitution at 8 numeric values of h. The intersection
+  numbers are read at three values of h; that they are those of the generic member is an argument, not a computation.
+  No isomorphism over ℚ; the twist by −3h seen on the Frobenius traces is not explained. Lock 3 is lifted at the
+  generic member under those reservations; it is not a kernel proof and no third party has read it.
 - *Not done as worded in the option.* The option said "puis la forme de Weierstrass". The Weierstrass equation of the
   pencil member was **not** written by an explicit change of coordinates. Its two invariants are read from the positions
   of the four other singular fibres, given the two extended-E8 fibres (Kodaira's classification, then a normal form

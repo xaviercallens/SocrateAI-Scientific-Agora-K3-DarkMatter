@@ -12,6 +12,16 @@ test_s10_laurent_weierstrass_controls.py -- controls for checkers/check_s10_laur
   N6  the forms A, B of the probe h = 3 on the curves of the member h = 5/2: not zero -> refused
   N7  (SageMath, skipped if absent) one more order of vanishing demanded along a curve of F1:
       no form exists (kernel of dimension 0) -> refused
+Generic member (h symbolic):
+  P2  the stored outputs of the generic SageMath leg pass the checks; the identity in h is recomputed by sympy
+  N8  one coefficient of a registered critical point changed: the substitution at numeric h fails
+  N9  the t^2 coefficient of the registered quartic changed: c^4 = q0 still holds, the invariants are no longer
+      those of the model, and the quartic is no longer the eliminant of the probes
+  N10 the constant coefficient of the registered quartic changed: the relation c^4 = q0 fails -> refused
+  N11 one coefficient of the registered form A changed: not proportional to the form found at the probes -> refused
+  N12 the registered points of the generic member at the wrong value of h (h + 1): the substitution fails
+  N13 (SageMath, skipped if absent) A and B exchanged in the witness: the orders of vanishing, h symbolic, are
+      not the registered ones -> refused
 """
 import copy
 import json
@@ -106,6 +116,55 @@ if shutil.which("sage"):
     refused("N7b and the checker refuses it", lambda: W.check_V1(o7), "not unique")
 else:
     print("  skip  N7 (SageMath not installed)")
+
+# ---- generic member
+qw = W.load_qh()
+g = cert["generic_member"]
+try:
+    W.check_W0(g["W0"])
+    ok = True
+except W.Refuse as e:
+    ok = False
+check("P2a stored outputs of the generic leg pass", ok)
+check("P2b identity in h recomputed (sympy) equals the stored block", fresh["generic_member"]["W1_identity_in_h"] == g["W1_identity_in_h"]
+      and g["W1_identity_in_h"]["equal_at_x_deck"] and not g["W1_identity_in_h"]["equal_at_x_h"])
+check("P2c Sage and sympy give the same alpha^3 and beta^2 at h = 7",
+      all(W._rf(g["W0"]["invariants"][k].replace(" ", "")).subs(W.H, 7) == W._rf(g["W1_identity_in_h"][k]).subs(W.H, 7)
+          for k in ("alpha^3", "beta^2")))
+
+q8 = copy.deepcopy(qw)
+q8["Y"][1] = "(" + q8["Y"][1] + ") + 1"
+f8, _ = W.numeric_substitution(q8, "3")
+check("N8 a coefficient of a registered point changed: substitution fails", "on_the_surface" in f8, str(f8))
+
+q9 = copy.deepcopy(qw)
+q9["Q"][2] = "(" + q9["Q"][2] + ") + 1"
+w9 = W.leg_W1(q9)
+check("N9a t^2 coefficient of the quartic changed: invariants no longer those of the model", not w9["equal_at_x_deck"])
+refused("N9b and the quartic is no longer the eliminant of the probes", lambda: W.leg_W3(q9, cert["probes"]), "is not the eliminant")
+
+q10 = copy.deepcopy(qw)
+q10["Q"][0] = "(" + q10["Q"][0] + ") + 1"
+refused("N10 constant coefficient of the quartic changed", lambda: W.leg_W1(q10), "c^4 = q0")
+
+q11 = copy.deepcopy(qw)
+q11["A"] = q11["A"] + " + h*x0*y0^4*z0^7"
+refused("N11 a coefficient of the registered form A changed", lambda: W.leg_W3(q11, cert["probes"]), "not proportional")
+
+q12 = copy.deepcopy(qw)
+for k in ("X", "Y", "Z", "Q"):
+    q12[k] = [c.replace("h", "(h+1)") for c in q12[k]]
+f12, _ = W.numeric_substitution(q12, "3")
+check("N12 registered points taken at h + 1: substitution fails", bool(f12), str(f12))
+
+if shutil.which("sage"):
+    q13 = copy.deepcopy(qw)
+    q13["swap_for_control"] = True
+    o13 = W.sage_generic_leg(qw=q13)
+    check("N13a A and B exchanged: orders of vanishing (h symbolic) not the registered ones", not (o13["orders_A_exact"] and o13["orders_B_exact"]))
+    refused("N13b and the checker refuses it", lambda: W.check_W0(o13), "order of vanishing")
+else:
+    print("  skip  N13 (SageMath not installed)")
 
 print("FAILURES:", failures if failures else "none")
 sys.exit(1 if failures else 0)

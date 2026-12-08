@@ -16,7 +16,7 @@
 4. **Le test décisif de la voie 1 est tranché au niveau du réseau (§6).** Tiré en arrière sur la droite de J₁₀⁺, le pinceau porte 39 classes de courbes explicites dont le réseau est U ⊕ E8(−1)² ⊕ ⟨−20⟩, de rang 19 (B, exact, aux sondes h = 3, 5/2, -5). Sur la droite de cooper_s10 elle-même, deux des courbes nécessaires sont échangées.
 5. **Voie 2.** Un modèle de Weierstrass explicite, à coefficients dans ℤ[x], est écrit sur la droite x = J₁₀⁺ (B, `PASS(90)` pour ses invariants). Ses ordres de fibres, ses points spéciaux et leur image sur la droite de cooper_s10 sont calculés exactement. La période de cooper_s10 lui est reliée par une identité exacte entre formes modulaires ; le passage du modèle à sa période n'est pas établi ici.
 6. **Contrôles.** Le contrôle positif de niveau 7 reproduit le modèle M₇ déjà certifié, coefficient par coefficient. Les contrôles négatifs (suite M₅, mauvais niveau, mauvaise substitution, certificat altéré) échouent comme prévu (§7).
-7. **Raccord avec W_x (§6).** Une fibration à deux fibres d'ordre 10 et une section est exhibée sur le pinceau, en courbes explicites, avec son paramètre elliptique. Ses deux invariants de forme normale sont **égaux, exactement, à ceux de W_x en x = −h/(h+1)**, aux 4 valeurs de h essayées (`S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS(4)`, §6.5). À chacune, le membre du pinceau et W_x sont donc isomorphes sur une clôture algébrique. Pour tout h, c'est un `PASS(4)` : aucune borne de degré n'est démontrée. Les traces de Frobenius s'accordent par ailleurs sur 698 couples (p, h) (§6.4).
+7. **Raccord avec W_x (§6).** Une fibration à deux fibres d'ordre 10 et une section est exhibée sur le pinceau, en courbes explicites, avec son paramètre elliptique. Ses deux invariants de forme normale sont **égaux à ceux de W_x en x = −h/(h+1), comme identité dans ℚ(h)** (membre générique, §6.5), et aussi, par un second calcul, aux 4 valeurs de h essayées (`S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS(4)`). Le membre générique du pinceau et W_x sont donc isomorphes sur une clôture algébrique. Réserves : l'énoncé vaut au point générique, pas en chaque h ; les parties symboliques ne sont calculées que par SageMath ; producteur = vérificateur. Les traces de Frobenius s'accordent par ailleurs sur 698 couples (p, h) (§6.4).
 
 ## 2. Épinglage (Tier L)
 
@@ -237,7 +237,7 @@ Cette comparaison a été faite avant le calcul du §6.5 et en est indépendante
 
 **Image par l'involution.** Avec x = −h/(h+1) la règle sans signe tient aussi (368 / 368). Le test ne sépare donc pas h de son image : il ne dit pas à laquelle des deux la fibration du §6.3 correspond.
 
-### 6.5 Les invariants de la fibration sont ceux de W_x (Tier B, exact aux sondes)
+### 6.5 Les invariants de la fibration sont ceux de W_x (Tier B ; identité dans ℚ(h), et exact aux sondes)
 
 Certificat : `data/certificates/S10_LAURENT_WEIERSTRASS.json` (`checkers/check_s10_laurent_weierstrass.py`, jambe SageMath `checkers/s10_laurent_weierstrass_leg.sage`). Sur réponse de T0 du 2026-12-08 (« Oui, calculer l'équation »).
 
@@ -263,15 +263,31 @@ Certificat : `data/certificates/S10_LAURENT_WEIERSTRASS.json` (`checkers/check_s
 
 **Deux fibrations sur le même membre.** Les sondes h = 3 et h = -3/4 donnent le même membre L = 9/4. Ce membre porte donc deux fibrations de ce type, l'une aux invariants de W en x = -3/4, l'autre en x = 3 : les surfaces W_x en ces deux points sont isomorphes à ce même membre, donc entre elles, sur une clôture algébrique.
 
+**Membre générique : h symbolique.** Fichier témoin `data/certificates/S10_LAURENT_WEIERSTRASS_QH_WITNESS.json` : les formes A et B à coefficients dans ℤ[h], et les quatre points critiques de u écrits (X(t), Y(t), Z(t)) pour Q(t) = 0, à coefficients dans ℚ(h) (degrés en h, numérateur et dénominateur : X (32, 30), Y (32, 29), Z (28, 26), Q (15, 11)). Ces données ont été trouvées par interpolation (noyaux à h entier ; bases de Gröbner sur des corps finis, puis reconstruction rationnelle) : une exploration non versionnée, sur laquelle rien ne repose. Le checker vérifie, exactement :
+
+- *(SageMath, h et le paramètre de courbe symboliques)* A et B s'annulent le long de chacune des 18 courbes de F₁ + R, resp. F₂ + R, à l'ordre enregistré exactement ; u est de degré 1 sur la section ;
+- *(SageMath, dans ℚ(h)[t]/(Q))* les points enregistrés sont sur la surface, sur la fibre u = t, et sont des points critiques de u ; B, x, y, z et une dérivée partielle de F y sont inversibles ; Q est une quartique sans facteur carré, Q(0) ≠ 0. Les quatre racines de Q sont donc quatre fibres singulières hors de u = 0 et u = ∞ : toutes, par le nombre d'Euler ;
+- *(sympy, second système)* à partir de Q seul : c⁴ = q₀, `c² = (h + 1)/h**2` = 1/L, et
+
+  `α³ = (h**6 - 8*h**5 + 200*h**4 + 320*h**3 - 80*h**2 - 48*h + 144)**3/(2985984*(h + 1)**11)`
+
+  `β² = h**2*(h**2 + 2*h + 2)**2*(h**2 + 20*h + 20)**2*(h**4 - 34*h**3 + 146*h**2 - 144*h - 324)**2/(2985984*(h + 1)**11)`
+
+  égaux à π(x′) et π(x′) − σ(x′) + 1 du modèle en x′ = −h/(h+1), comme fractions rationnelles en h ; et différents de ceux en x = h ;
+- *(fractions exactes en Python, second système, à h numérique)* la même substitution à 8 valeurs de h ;
+- *(lien entre les deux calculs)* à chaque sonde, Q spécialisée est l'éliminant obtenu par saturation et élimination, et A, B spécialisées sont proportionnelles aux formes trouvées à la sonde.
+
+**Portée de l'énoncé générique.** Ce sont des identités dans ℚ(h). Elles se spécialisent en une valeur de h hors d'un ensemble fini que ce module ne détermine pas (zéros de dénominateurs, racine multiple de Q, dégénérescence de la configuration). Les nombres d'intersection qui donnent div(A) = F₁ + R sont lus aux trois sondes du §6.2 ; qu'ils soient ceux du membre générique est la constance des nombres d'intersection dans une famille : un argument, pas un calcul.
+
 **Types de fibres de la fibration exhibée** (D46′ étendue au membre du pinceau, T0, 2026-12-08). Par la table épinglée et les ordres de la forme normale : II* en u = 0 et en u = ∞ (ordres (4, 5, 10)), I1 aux quatre racines simples. Ce sont les fibres d'une fibration elliptique sur un membre ; aucun type n'est attaché à un lieu de la droite de cooper_s10 (ledger 3).
 
 **Second système, partiel.** Le checker relit A et B comme chaînes et vérifie avec sympy, sur des courbes reconstruites par le constructeur du §6.2, que A est nulle sur les droites et coniques de F₁, B sur celles de F₂, et que u est de degré 1 sur la section. Les ordres supérieurs à 1, les courbes exceptionnelles et l'élimination ne sont calculés que par SageMath.
 
 ### 6.6 Ce que le raccord établit, et ce qu'il laisse ouvert
 
-- **Établi (B, exact, aux sondes).** Le pinceau de Laurent de cooper_s10, tiré en arrière sur la droite de J₁₀⁺, porte un réseau primitif de courbes isométrique à M₁₀ = U ⊕ E8(−1)² ⊕ ⟨−20⟩ et une fibration elliptique à deux fibres d'ordre 10 avec section, dont les invariants sont ceux de W_x en x = −h/(h+1). À ces valeurs de h, le membre du pinceau et W_x sont isomorphes sur une clôture algébrique. La question du mémo (« M₁₀-polarisée, ou relèvement d'indice 2 ? ») reçoit la réponse du §4.3, cette fois calculée : le réseau M₁₀ apparaît après revêtement double de la base, pas comme sous-réseau d'indice 2.
-- **Observé (`PASS(n)`).** La même égalité pour tout h : 4 sondes, sans borne de degré. Les traces de Frobenius de la partie transcendante de S_L et celles de W_h, tordu par −3h, coïncident à ±p près sur tous les couples testés.
-- **Ouvert.** L'égalité des invariants comme identité en h ; un isomorphisme sur ℚ, et l'origine de la torsion par −3h ; le nombre de Picard d'un membre ; l'indépendance en h de la matrice d'intersection au-delà des sondes.
+- **Établi (B, exact).** Le pinceau de Laurent de cooper_s10, tiré en arrière sur la droite de J₁₀⁺, porte un réseau primitif de courbes isométrique à M₁₀ = U ⊕ E8(−1)² ⊕ ⟨−20⟩ (aux sondes) et une fibration elliptique à deux fibres d'ordre 10 avec section, dont les invariants sont ceux de W_x en x = −h/(h+1) : identité dans ℚ(h). Le membre générique et W_x sont isomorphes sur une clôture algébrique ; h et −h/(h+1) donnant le même membre, W_x et W_{−x/(x+1)} le sont aussi. La question du mémo (« M₁₀-polarisée, ou relèvement d'indice 2 ? ») reçoit la réponse du §4.3, cette fois calculée : le réseau M₁₀ apparaît après revêtement double de la base, pas comme sous-réseau d'indice 2.
+- **Observé (`PASS(n)`).** Les traces de Frobenius de la partie transcendante de S_L et celles de W_h, tordu par −3h, coïncident à ±p près sur tous les couples testés.
+- **Ouvert.** L'ensemble fini des h où l'énoncé générique ne se spécialise pas ; un isomorphisme sur ℚ, et l'origine de la torsion par −3h ; le nombre de Picard d'un membre ; l'indépendance en h de la matrice d'intersection, calculée et non argumentée ; un second système pour les ordres d'annulation symboliques.
 
 ## 7. Contrôles
 
@@ -281,7 +297,7 @@ Certificat : `data/certificates/S10_LAURENT_WEIERSTRASS.json` (`checkers/check_s
 | `checkers/test_s10_newton_polytope_controls.py` | simplexe de P³ (contrôle positif, décompte calculé) ; 2Δ ; cube ; sommet déplacé ; entrée coplanaire |
 | `checkers/test_inose_model_M10_controls.py` | **contrôle positif M₇ : le même ajusteur, au niveau 7, reproduit σ(z), π(z) de `INOSE_MODEL_M7.json`** ; paire (J(τ), J(5τ)) ; paire de niveau 10 sur la coordonnée de niveau 7 ; exposant du dénominateur abaissé ; x(q) brouillé ; x⁵ au lieu de x⁶ ; σ décalé de 10⁻¹⁰ ; motifs de multiplicité sur quatre quartiques synthétiques |
 | `checkers/test_inose_model_M10_fibre_types_controls.py` | deux surfaces elliptiques rationnelles de manuel (contrôles positifs) ; variante non minimale ; triplet d'ordres incohérent ; ordre d'annulation non uniforme ; module réductible ; lignes II et III de la table échangées |
-| `checkers/test_s10_laurent_weierstrass_controls.py` | certificat reproduit sans SageMath ; formules d'extraction sur des quartiques choisies ; diviseur résiduel altéré ; courbes échangées dans une fibre ; éliminant altéré (relation c⁴ = q₀, puis invariants) ; **modèle en x = h et x = h + 1** ; formes d'une sonde sur un autre membre ; un ordre d'annulation de trop (aucune forme) |
+| `checkers/test_s10_laurent_weierstrass_controls.py` | certificat reproduit sans SageMath ; formules d'extraction sur des quartiques choisies ; diviseur résiduel altéré ; courbes échangées dans une fibre ; éliminant altéré (relation c⁴ = q₀, puis invariants) ; **modèle en x = h et x = h + 1** ; formes d'une sonde sur un autre membre ; un ordre d'annulation de trop (aucune forme) ; **membre générique** : point critique altéré, quartique altérée (deux façons), forme A altérée, points pris en h + 1, A et B échangées |
 | `checkers/test_s10_laurent_junction_controls.py` | comptages refaits par force brute (p = 7, 11) ; réseau sans les coniques (rang 18) ; fibre xy = t₀ hors des deux valeurs ; nombre d'intersection altéré ; courbe remplacée dans la fibre exhibée ; **mauvais paramètre x = h + 1** ; mauvaise torsion ; 18 classes au lieu de 19 ; membre L + 1 du pinceau |
 
 Le contrôle négatif demandé par le mémo (la famille M₅ ne doit pas redonner cooper_s10) est tenu sous deux formes : la suite c₅ de (A.1) est refusée par B3, et la paire (J(τ), J(5τ)) n'est pas une fonction du type voulu sur la droite de J₁₀⁺.
@@ -290,11 +306,11 @@ Un premier choix de contrôle négatif pour le polytope s'est révélé être lu
 
 ## 8. Ce que ce module ne prouve pas
 
-1. **Que le verrou 3 est levé pour tout h.** L'identification du membre du pinceau avec W_x est exacte à 4 valeurs de h (§6.5) et c'est tout : comme énoncé sur la famille, c'est un `PASS(4)`. Il manque soit le même calcul avec h symbolique, soit une borne sur le degré des invariants en h.
+1. **Que le verrou 3 est levé sans réserve.** L'identification du membre du pinceau avec W_x est une identité dans ℚ(h) (§6.5), donc un énoncé sur le membre générique, de Tier B. Elle n'est pas établie en chaque h (l'ensemble exceptionnel n'est pas déterminé), elle n'a été relue par aucun tiers, ses parties symboliques ne sont calculées que par un système, et elle n'est pas une preuve noyau.
 2. Un isomorphisme sur ℚ, ou une application explicite entre le membre du pinceau et W_x. L'équation de Weierstrass du membre n'est pas écrite par changement de coordonnées : ses deux invariants sont lus sur les positions des fibres singulières (§6.5), en passant par la classification de Kodaira. L'égalité des invariants donne un isomorphisme sur une clôture algébrique (les changements d'échelle prennent une racine carrée et une racine cubique) ; la torsion par −3h du §6.4 est observée, pas expliquée.
 3. Le rang de Picard générique, le réseau de Néron–Severi entier ou le réseau transcendant d'un membre du pinceau, ou de W_x. Le §6.2 donne un sous-réseau primitif de rang 19 ; U ⊕ ⟨20⟩ reste ce que dit `C2_cooper_s10_v5.json` (Tier B). Que le réseau transcendant soit l'orthogonal attendu n'est pas calculé.
 4. L'opérateur de Picard–Fuchs de W_x. Le §5.4 est une identité entre formes modulaires, plus une lecture.
-5. Que W_x et W_x′ sont isomorphes comme surfaces pour tout x, x′ = −x/(x+1). C'est calculé pour les paires que deux sondes atteignent (§6.5), sur une clôture algébrique ; pas au-delà.
+5. Que W_x et W_x′, x′ = −x/(x+1), sont isomorphes en chaque x, ou sur ℚ. C'est établi au point générique, sur une clôture algébrique (§6.5, §6.6).
 6. Les identités entre séries en q au-delà de l'ordre indiqué. Ce sont des `PASS(N)`. Entre fonctions modulaires de poids et de pôles bornés un ordre fini suffirait, mais la borne n'est pas calculée ici.
 7. La récurrence au sens du noyau Lean. B2 est une identité polynomiale vérifiée par sympy.
 8. Un type de fibre de Kodaira en dehors du modèle W_x et de la fibration exhibée du §6.5. Ces types ne disent rien des lieux singuliers de l'opérateur (ledger 3) ni du modèle de niveau 7 (ledger 10). Aucun second système ne les a recalculés.
@@ -307,7 +323,7 @@ Limite de méthode : producteur = vérificateur pour tout ce module. Les contrô
 
 ## 9. Suites possibles (aucune n'est engagée)
 
-- Raccord pour tout h : refaire le calcul du §6.5 avec h symbolique (formes A et B dans ℚ(h), élimination sur ℚ(h)), ou borner le degré en h des deux invariants et multiplier les sondes.
+- Déterminer l'ensemble fini des h où l'énoncé générique du §6.5 ne se spécialise pas ; refaire les ordres d'annulation symboliques dans un second système ; expliquer la torsion par −3h du §6.4.
 - Période de W_x : intégration numérique sur un 2-cycle, comparée à f₁₀/(144x⁶)^(1/4).
 - Tier A : l'identité polynomiale de B2 est un candidat direct pour une preuve noyau (Stream 1).
 - Épingler la source de « période d'une surface d'Inose = produit des périodes ».
