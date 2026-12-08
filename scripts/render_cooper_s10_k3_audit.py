@@ -24,6 +24,7 @@ def load(name):
 
 def render():
     br, im, npo = load("S10_DPS_BRIDGE.json"), load("INOSE_MODEL_M10.json"), load("S10_NEWTON_POLYTOPE.json")
+    ft = load("INOSE_MODEL_M10_FIBRE_TYPES.json")
     dps = json.loads((REPO / "refs" / "dps_2408_02994_level10.json").read_text())
     pr = json.loads((REPO / "refs" / "level10_printed_cooper_gorodetsky.json").read_text())
     N, NI = br["order"], im["order"]
@@ -62,8 +63,10 @@ def render():
       "séparées : épinglage, voie 1 (polynôme de Laurent), voie 2 (Weierstrass de Shioda–Inose), avec contrôles.")
     a("")
     a("**Règle d'engagement, tenue.** Ce document ne dit rien de la physique, rien du sélecteur, rien de X₃ ni de X₄. "
-      "Il porte sur un objet géométrique et sur son lien arithmétique avec cooper_s10. Aucun type de fibre de Kodaira "
-      "n'est écrit (ledger, points 3 et 10) : seuls des **ordres** de racines du discriminant sont donnés.")
+      "Il porte sur un objet géométrique et sur son lien arithmétique avec cooper_s10. Les types de fibres de Kodaira "
+      f"ne sont écrits que pour le modèle W_x (§5.5), par décision T0 {ft['authorisation']['decision']} du "
+      f"{ft['authorisation']['date']} ; partout ailleurs, seuls des **ordres** de racines du discriminant sont "
+      "donnés (ledger, points 3 et 10).")
     a("")
     a("**Niveaux.** L = imprimé dans une source épinglée, avec page. B = calculé ici en arithmétique exacte, avec "
       "contrôles négatifs ; les identités entre séries en q sont des `PASS(N)` à ordre fini. C = lecture, non établie. "
@@ -285,6 +288,28 @@ def render():
       "Picard–Fuchs seraient conjugués par une fonction algébrique de x. L'opérateur de W_x n'a **pas** été calculé "
       "à partir de W_x.")
     a("")
+    a(f"### 5.5 Types de fibres de W_x (décision T0 {ft['authorisation']['decision']})")
+    a("")
+    a(f"Le point 10 du ledger est « réversible par une phrase de T0 qui nomme la dérivation acceptée ». T0 a choisi le "
+      f"{ft['authorisation']['date']} : « {ft['authorisation']['T0_choice_verbatim']} » "
+      f"(`{ft['authorisation']['brief']}`). Portée : {ft['authorisation']['scope'].replace('the model W_x of', 'le modèle W_x de').replace(' only', ' seulement')}. "
+      "Le point 3 reste en vigueur (aucun type lu sur un exposant de L₂ ou L₃), ainsi que le point 10 pour le "
+      "modèle de niveau 7.")
+    a("")
+    a("`checkers/check_inose_model_M10_fibre_types.py` → `INOSE_MODEL_M10_FIBRE_TYPES.json`. En caractéristique 0 "
+      "l'algorithme de Tate se réduit à la table des ordres d'annulation (v(a), v(b), v(Δ)) : Schütt–Shioda, "
+      "arXiv:0907.0298, §4.5, Table 1 (Tier L, `refs/kodaira_table_schuett_shioda.json`). Types géométriques ; les "
+      "formes déployées ou non sur ℚ(x) ne sont pas calculées.")
+    a("")
+    a("| x | z | Fibres de W_x |")
+    a("|---|---|---|")
+    a(f"| générique (sondes x = {', '.join(ft['generic_x']['probes'])}) | — | {', '.join(ft['generic_x']['types'])} |")
+    for r in ft["special_x"]:
+        a(f"| racines de `{r['x_factor']}` | {r['z']} | {', '.join(r['types'])} |")
+    a("")
+    a("Ce sont les fibres d'**une** fibration elliptique sur chaque surface W_x. Ce ne sont pas des « dégénérescences "
+      "de la famille », et elles ne qualifient pas les lieux singuliers z = −1/4 et z = 1/16 de l'opérateur.")
+    a("")
     a("## 6. Contrôles")
     a("")
     a("| Fichier | Contenu |")
@@ -298,6 +323,9 @@ def render():
       "reproduit σ(z), π(z) de `INOSE_MODEL_M7.json`** ; paire (J(τ), J(5τ)) ; paire de niveau 10 sur la coordonnée "
       "de niveau 7 ; exposant du dénominateur abaissé ; x(q) brouillé ; x⁵ au lieu de x⁶ ; σ décalé de 10⁻¹⁰ ; "
       "motifs de multiplicité sur quatre quartiques synthétiques |")
+    a("| `checkers/test_inose_model_M10_fibre_types_controls.py` | deux surfaces elliptiques rationnelles de manuel "
+      "(contrôles positifs) ; variante non minimale ; triplet d'ordres incohérent ; ordre d'annulation non uniforme ; "
+      "module réductible ; lignes II et III de la table échangées |")
     a("")
     a("Le contrôle négatif demandé par le mémo (la famille M₅ ne doit pas redonner cooper_s10) est tenu sous deux "
       "formes : la suite c₅ de (A.1) est refusée par B3, et la paire (J(τ), J(5τ)) n'est pas une fonction du type "
@@ -321,7 +349,9 @@ def render():
     a("6. Les identités entre séries en q au-delà de l'ordre indiqué. Ce sont des `PASS(N)`. Entre fonctions "
       "modulaires de poids et de pôles bornés un ordre fini suffirait, mais la borne n'est pas calculée ici.")
     a("7. La récurrence au sens du noyau Lean. B2 est une identité polynomiale vérifiée par sympy.")
-    a("8. Un type de fibre de Kodaira, en aucun lieu. Seuls des ordres sont donnés (ledger 3 et 10).")
+    a("8. Un type de fibre de Kodaira en dehors du modèle W_x. Les types du §5.5 ne disent rien des lieux "
+      "singuliers de l'opérateur (ledger 3) ni du modèle de niveau 7 (ledger 10). Aucun second système ne les a "
+      "recalculés.")
     a("9. Que le numéro de la base de Sage est le numéro de Kreuzer–Skarke d'une autre table.")
     a("10. Quoi que ce soit sur la physique, sur le sélecteur, sur X₃ ou X₄.")
     a("")
@@ -337,11 +367,12 @@ def render():
     a("- Période de W_x : intégration numérique sur un 2-cycle, comparée à f₁₀/(144x⁶)^(1/4).")
     a("- Tier A : l'identité polynomiale de B2 est un candidat direct pour une preuve noyau (Stream 1).")
     a("- Épingler la source de « période d'une surface d'Inose = produit des périodes ».")
-    a("- Décision T0 sur les types de Kodaira du modèle W_x (ledger 10 : réversible par une phrase de T0 qui "
-      "nomme la dérivation acceptée).")
+    a("- Note datée sous le point 10 du ledger pour D46′ : texte proposé dans le brief T0 ; `CLAUDE.md` est à "
+      "modifier par T0.")
     a("")
     a("Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_s10_dps_bridge_controls.py, "
-      "test_s10_newton_polytope_controls.py, test_inose_model_M10_controls.py | Reviewed-by: T0 N")
+      "test_s10_newton_polytope_controls.py, test_inose_model_M10_controls.py, "
+      "test_inose_model_M10_fibre_types_controls.py | Reviewed-by: T0 N")
     return "\n".join(A) + "\n"
 
 

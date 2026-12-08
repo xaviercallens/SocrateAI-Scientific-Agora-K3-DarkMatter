@@ -1,0 +1,70 @@
+{
+ "_what": "Table 1 of Schütt–Shioda, 'Elliptic surfaces' (arXiv:0907.0298), §4.5 'Additive fibres in characteristics different from 2,3': fibre type from the vanishing orders of a4, a6 and Delta of a Weierstrass form y^2 = x^3 + a4 x + a6 at a place with v(Delta) = n > 0. Transcribed on 2026-12-08 from the pinned text layer (docs/literature/schuett_shioda_0907.0298.txt, lines 578-594, page 14 of the PDF); the layout of the text layer puts braces across rows, read as: 'I0: (0, >=0) or (>=0, 0)' and 'I0*: (2, >=3) or (>=2, 3)'. The source's sentence: 'A single entry means equality, while otherwise we will indicate the possible range of valuations.'",
+ "source": {
+  "arxiv": "0907.0298",
+  "authors": "Matthias Schütt, Tetsuji Shioda",
+  "title": "Elliptic surfaces",
+  "pinned_text": "docs/literature/schuett_shioda_0907.0298.txt",
+  "pinned_text_sha256": "b65f3b2e301d0c41ae0910dfc1254a0e20a0c4933f9ef45cc2e55d253daba79d",
+  "pdf_sha256_in_docs_literature_MANIFEST": "eeac47d53b52e96a1d2457a131dcce474332dd6b226e4dcd944575e995aa44b1",
+  "lines": "578-594",
+  "page": 14,
+  "condition": "characteristic different from 2 and 3"
+ },
+ "rows": [
+  {
+   "type": "In",
+   "a4": "=0",
+   "a6": "=0",
+   "n": ">0"
+  },
+  {
+   "type": "II",
+   "a4": ">=1",
+   "a6": "=1"
+  },
+  {
+   "type": "III",
+   "a4": "=1",
+   "a6": ">=2"
+  },
+  {
+   "type": "IV",
+   "a4": ">=2",
+   "a6": "=2"
+  },
+  {
+   "type": "I0*",
+   "a4": "=2",
+   "a6": ">=3",
+   "n": "=6"
+  },
+  {
+   "type": "I0*",
+   "a4": ">=2",
+   "a6": "=3",
+   "n": "=6"
+  },
+  {
+   "type": "I(n-6)*",
+   "a4": "=2",
+   "a6": "=3",
+   "n": ">6"
+  },
+  {
+   "type": "IV*",
+   "a4": ">=3",
+   "a6": "=4"
+  },
+  {
+   "type": "III*",
+   "a4": "=3",
+   "a6": ">=5"
+  },
+  {
+   "type": "II*",
+   "a4": ">=4",
+   "a6": "=5"
+  }
+ ]
+}
