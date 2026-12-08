@@ -1,0 +1,314 @@
+{
+ "certificate": "S10_LAURENT_WEIERSTRASS",
+ "checker": "checkers/check_s10_laurent_weierstrass.py",
+ "date": "2026-12-08",
+ "family": "cooper_s10",
+ "tier": "B (exact at each probe); PASS(n) over the probes",
+ "status": "record, not a gate",
+ "authorisation": "T0 answers of 2026-12-08 (briefs/T0_DECISIONS_2026_12_08_STREAM2.md)",
+ "inputs": {
+  "INOSE_MODEL_M10.json": "920200b455a7c342deb0a15f457342437b63559b8859906fb2fd2741d1a15ed2",
+  "S10_LAURENT_JUNCTION.json": "287b2a8b7e61d4bc52fd7a64814fd4dc167f186d5a467e1f1f86eb418ea96b07",
+  "s10_laurent_weierstrass_leg.sage": "dc1dce2f10c2bba6c84727ff75d039ee5e9f9fd596e168bc881ab9f180d7888f"
+ },
+ "witness": {
+  "degree": [
+   1,
+   4,
+   7
+  ],
+  "F1": {
+   "L[y=inf,z=0]": 6,
+   "C[yz,0]": 3,
+   "L[x=inf,z=0]": 4,
+   "Einf/m1/0": 2,
+   "Em1/inf/0": 5,
+   "L[x=m1,z=0]": 4,
+   "L[x=m1,y=0]": 3,
+   "L[y=0,z=m1]": 2,
+   "Einf/0/m1": 1
+  },
+  "F2": {
+   "E0/m1/inf": 6,
+   "L[x=0,y=m1]": 3,
+   "L[x=0,z=inf]": 4,
+   "L[y=0,z=inf]": 2,
+   "L[y=m1,z=inf]": 5,
+   "L[x=m1,z=inf]": 4,
+   "C[xy,1]": 3,
+   "E0/inf/m1": 2,
+   "L[y=inf,z=m1]": 1
+  },
+  "R": {
+   "L[x=inf,y=m1]": 1,
+   "L[x=m1,z=0]": 1,
+   "L[x=0,z=m1]": 1,
+   "L[y=m1,z=0]": 5,
+   "L[y=0,z=inf]": 2,
+   "L[y=inf,z=m1]": 1,
+   "C[xz,3]": 2,
+   "C[yz,1]": 1,
+   "Em1/0/inf": 4,
+   "Em1/inf/0": 1,
+   "E0/inf/m1": 1,
+   "Einf/m1/0": 4
+  },
+  "section": "L[x=inf,z=m1]"
+ },
+ "h_probes": [
+  "3",
+  "-3/4",
+  "5/2",
+  "-5"
+ ],
+ "V0_witness": {
+  "F_dot_D": [
+   11,
+   11,
+   6
+  ],
+  "junction_certificate": "287b2a8b7e61d4bc52fd7a64814fd4dc167f186d5a467e1f1f86eb418ea96b07"
+ },
+ "V3_normal_form": {
+  "quartic_in_t": "-4*alpha3*t**2 + 4*beta**2*t**2 - 4*beta*t**3 - 4*beta*t + t**4 + 2*t**2 + 1",
+  "relation": "c^4 = q0 with c^2 = q1/q3",
+  "beta^2": "q3^2/(16 c^2)",
+  "alpha^3": "(2 + 4 beta^2 - q2/c^2)/4"
+ },
+ "V1_clause": null,
+ "probes": [
+  {
+   "h": "3",
+   "L": "9/4",
+   "V1": {
+    "h": "3",
+    "L": "9/4",
+    "degree": [
+     1,
+     4,
+     7
+    ],
+    "kernel_dim_A": 1,
+    "kernel_dim_B": 1,
+    "conditions_A": 1620,
+    "conditions_B": 1620,
+    "unknowns": 80,
+    "A": "z1^4 * (4*y0*z0 - y1*z1) * (16*x0*y0^3*z0^2 + 16*x1*y0^3*z0^2 + 32*x0*y0^2*y1*z0^2 + 32*x1*y0^2*y1*z0^2 + 16*x0*y0*y1^2*z0^2 + 16*x1*y0*y1^2*z0^2 + 16*x0*y0^3*z0*z1 + 16*x1*y0^3*z0*z1 + 16*x0*y0^2*y1*z0*z1 - 20*x1*y0^2*y1*z0*z1 + 8*x0*y0*y1^2*z0*z1 - 28*x1*y0*y1^2*z0*z1 - x0*y1^3*z0*z1 + 8*x1*y1^3*z0*z1 - 16*x0*y0^2*y1*z1^2 - 16*x1*y0^2*y1*z1^2 - 8*x0*y0*y1^2*z1^2 - 8*x1*y0*y1^2*z1^2 - x0*y1^3*z1^2 + 8*x1*y1^3*z1^2)",
+    "B": "(y0 + y1) * z0^4 * (y0*z0 + y1*z0 + 4*y0*z1 + y1*z1)^2 * (4*x0*y0*z0 + 4*x1*y0*z0 + 4*x0*y1*z0 + 4*x1*y1*z0 + 4*x0*y0*z1 + 16*x1*y0*z1 + 4*x0*y1*z1 + 7*x1*y1*z1)",
+    "orders_A_ok": true,
+    "orders_B_ok": true,
+    "orders_A_exact": true,
+    "orders_B_exact": true,
+    "u_on_section_degree": 1,
+    "critical_locus_dimension": 0,
+    "eliminant": [
+     "67108864",
+     "-144086016",
+     "-200186811",
+     "-324193536",
+     "339738624"
+    ],
+    "eliminant_squarefree": true,
+    "sage": "SageMath version 9.5, Release Date: 2022-01-30"
+   },
+   "V2": {
+    "curves_of_F1_checked": 6,
+    "curves_of_F2_checked": 7,
+    "u_on_section_degree": 1
+   },
+   "V3": {
+    "alpha^3": "16484028625/17179869184",
+    "beta^2": "2199891409/17179869184",
+    "c^2": "4/9",
+    "x_deck": "-3/4",
+    "equal_at_x_deck": true,
+    "equal_at_x_h": false,
+    "model_pi_at_x_deck": "16484028625/17179869184",
+    "model_pi_minus_sigma_plus_1_at_x_deck": "2199891409/17179869184"
+   }
+  },
+  {
+   "h": "-3/4",
+   "L": "9/4",
+   "V1": {
+    "h": "-3/4",
+    "L": "9/4",
+    "degree": [
+     1,
+     4,
+     7
+    ],
+    "kernel_dim_A": 1,
+    "kernel_dim_B": 1,
+    "conditions_A": 1620,
+    "conditions_B": 1620,
+    "unknowns": 80,
+    "A": "z1^4 * (y0*z0 - 4*y1*z1) * (4*x0*y0^3*z0^2 + 4*x1*y0^3*z0^2 + 8*x0*y0^2*y1*z0^2 + 8*x1*y0^2*y1*z0^2 + 4*x0*y0*y1^2*z0^2 + 4*x1*y0*y1^2*z0^2 + 4*x0*y0^3*z0*z1 + 4*x1*y0^3*z0*z1 + 4*x0*y0^2*y1*z0*z1 - 5*x1*y0^2*y1*z0*z1 - 28*x0*y0*y1^2*z0*z1 - 37*x1*y0*y1^2*z0*z1 - 64*x0*y1^3*z0*z1 - 28*x1*y1^3*z0*z1 - 4*x0*y0^2*y1*z1^2 - 4*x1*y0^2*y1*z1^2 - 32*x0*y0*y1^2*z1^2 - 32*x1*y0*y1^2*z1^2 - 64*x0*y1^3*z1^2 - 28*x1*y1^3*z1^2)",
+    "B": "(-1) * (y0 + y1) * z0^4 * (4*y0*z0 + 4*y1*z0 + y0*z1 + 4*y1*z1)^2 * (-4*x0*y0*z0 - 4*x1*y0*z0 - 4*x0*y1*z0 - 4*x1*y1*z0 - 4*x0*y0*z1 - x1*y0*z1 - 4*x0*y1*z1 + 8*x1*y1*z1)",
+    "orders_A_ok": true,
+    "orders_B_ok": true,
+    "orders_A_exact": true,
+    "orders_B_exact": true,
+    "u_on_section_degree": 1,
+    "critical_locus_dimension": 0,
+    "eliminant": [
+     "65536",
+     "-246267984",
+     "49041261",
+     "-554102964",
+     "331776"
+    ],
+    "eliminant_squarefree": true,
+    "sage": "SageMath version 9.5, Release Date: 2022-01-30"
+   },
+   "V2": {
+    "curves_of_F1_checked": 6,
+    "curves_of_F2_checked": 7,
+    "u_on_section_degree": 1
+   },
+   "V3": {
+    "alpha^3": "26317335668625/67108864",
+    "beta^2": "26322881919889/67108864",
+    "c^2": "4/9",
+    "x_deck": "3",
+    "equal_at_x_deck": true,
+    "equal_at_x_h": false,
+    "model_pi_at_x_deck": "26317335668625/67108864",
+    "model_pi_minus_sigma_plus_1_at_x_deck": "26322881919889/67108864"
+   }
+  },
+  {
+   "h": "5/2",
+   "L": "25/14",
+   "V1": {
+    "h": "5/2",
+    "L": "25/14",
+    "degree": [
+     1,
+     4,
+     7
+    ],
+    "kernel_dim_A": 1,
+    "kernel_dim_B": 1,
+    "conditions_A": 1620,
+    "conditions_B": 1620,
+    "unknowns": 80,
+    "A": "z1^4 * (7*y0*z0 - 2*y1*z1) * (98*x0*y0^3*z0^2 + 98*x1*y0^3*z0^2 + 196*x0*y0^2*y1*z0^2 + 196*x1*y0^2*y1*z0^2 + 98*x0*y0*y1^2*z0^2 + 98*x1*y0*y1^2*z0^2 + 98*x0*y0^3*z0*z1 + 98*x1*y0^3*z0*z1 + 98*x0*y0^2*y1*z0*z1 - 77*x1*y0^2*y1*z0*z1 + 42*x0*y0*y1^2*z0*z1 - 133*x1*y0*y1^2*z0*z1 - 8*x0*y1^3*z0*z1 + 42*x1*y1^3*z0*z1 - 98*x0*y0^2*y1*z1^2 - 98*x1*y0^2*y1*z1^2 - 56*x0*y0*y1^2*z1^2 - 56*x1*y0*y1^2*z1^2 - 8*x0*y1^3*z1^2 + 42*x1*y1^3*z1^2)",
+    "B": "(y0 + y1) * z0^4 * (2*y0*z0 + 2*y1*z0 + 7*y0*z1 + 2*y1*z1)^2 * (14*x0*y0*z0 + 14*x1*y0*z0 + 14*x0*y1*z0 + 14*x1*y1*z0 + 14*x0*y0*z1 + 49*x1*y0*z1 + 14*x0*y1*z1 + 24*x1*y1*z1)",
+    "orders_A_ok": true,
+    "orders_B_ok": true,
+    "orders_A_exact": true,
+    "orders_B_exact": true,
+    "u_on_section_degree": 1,
+    "critical_locus_dimension": 0,
+    "eliminant": [
+     "54669129790464",
+     "-114623966894500",
+     "32815718869825",
+     "-204685655168750",
+     "174327582240000"
+    ],
+    "eliminant_squarefree": true,
+    "sage": "SageMath version 9.5, Release Date: 2022-01-30"
+   },
+   "V2": {
+    "curves_of_F1_checked": 6,
+    "curves_of_F2_checked": 7,
+    "u_on_section_degree": 1
+   },
+   "V3": {
+    "alpha^3": "430644255790238281/755746050223374336",
+    "beta^2": "116281460350455625/755746050223374336",
+    "c^2": "14/25",
+    "x_deck": "-5/7",
+    "equal_at_x_deck": true,
+    "equal_at_x_h": false,
+    "model_pi_at_x_deck": "430644255790238281/755746050223374336",
+    "model_pi_minus_sigma_plus_1_at_x_deck": "116281460350455625/755746050223374336"
+   }
+  },
+  {
+   "h": "-5",
+   "L": "-25/4",
+   "V1": {
+    "h": "-5",
+    "L": "-25/4",
+    "degree": [
+     1,
+     4,
+     7
+    ],
+    "kernel_dim_A": 1,
+    "kernel_dim_B": 1,
+    "conditions_A": 1614,
+    "conditions_B": 1620,
+    "unknowns": 80,
+    "A": "z1^4 * (4*y0*z0 + y1*z1) * (16*x0*y0^3*z0^2 + 16*x1*y0^3*z0^2 + 32*x0*y0^2*y1*z0^2 + 32*x1*y0^2*y1*z0^2 + 16*x0*y0*y1^2*z0^2 + 16*x1*y0*y1^2*z0^2 + 16*x0*y0^3*z0*z1 + 16*x1*y0^3*z0*z1 + 16*x0*y0^2*y1*z0*z1 + 116*x1*y0^2*y1*z0*z1 + 24*x0*y0*y1^2*z0*z1 + 124*x1*y0*y1^2*z0*z1 - x0*y1^3*z0*z1 + 24*x1*y1^3*z0*z1 - 16*x0*y0^2*y1*z1^2 - 16*x1*y0^2*y1*z1^2 + 8*x0*y0*y1^2*z1^2 + 8*x1*y0*y1^2*z1^2 - x0*y1^3*z1^2 + 24*x1*y1^3*z1^2)",
+    "B": "(y0 + y1) * z0^4 * (y0*z0 + y1*z0 - 4*y0*z1 + y1*z1)^2 * (4*x0*y0*z0 + 4*x1*y0*z0 + 4*x0*y1*z0 + 4*x1*y1*z0 + 4*x0*y0*z1 - 16*x1*y0*z1 + 4*x0*y1*z1 + 9*x1*y1*z1)",
+    "orders_A_ok": true,
+    "orders_B_ok": true,
+    "orders_A_exact": true,
+    "orders_B_exact": true,
+    "u_on_section_degree": 1,
+    "critical_locus_dimension": 0,
+    "eliminant": [
+     "1811939328",
+     "-213533056000",
+     "-629115730775",
+     "1334581600000",
+     "70778880000"
+    ],
+    "eliminant_squarefree": true,
+    "sage": "SageMath version 9.5, Release Date: 2022-01-30"
+   },
+   "V2": {
+    "curves_of_F1_checked": 6,
+    "curves_of_F2_checked": 7,
+    "u_on_section_degree": 1
+   },
+   "V3": {
+    "alpha^3": "-1907039182132729/12524124635136",
+    "beta^2": "-1739363327205625/12524124635136",
+    "c^2": "-4/25",
+    "x_deck": "-5/4",
+    "equal_at_x_deck": true,
+    "equal_at_x_h": false,
+    "model_pi_at_x_deck": "-1907039182132729/12524124635136",
+    "model_pi_minus_sigma_plus_1_at_x_deck": "-1739363327205625/12524124635136"
+   }
+  }
+ ],
+ "members_reached_by_two_probes": {
+  "9/4": [
+   "3",
+   "-3/4"
+  ]
+ },
+ "V4_fibre_types": {
+  "authorisation": "D46' extended to the pencil member, T0, 2026-12-08 (AskUserQuestion: 'Etendre D46' au pinceau')",
+  "scope": "the exhibited fibration on S_L only; no type is attached to a locus of the cooper line",
+  "orders_at_0_and_infinity": [
+   4,
+   5,
+   10
+  ],
+  "type_at_0_and_infinity": "II*",
+  "orders_at_the_four_simple_roots": [
+   0,
+   0,
+   1
+  ],
+  "type_at_the_four_simple_roots": "I1",
+  "table": "b9bbeedcd0aec099f77643e95de87da2d8dcfcbc4430c1fc10f9afeb8b0b92e0"
+ },
+ "finding": "at each probe the exhibited fibration of S_L has the normal-form invariants of W_x at x = -h/(h+1); where two probes h, -h/(h+1) give the same member, that member carries two such fibrations, with the invariants of W at both points",
+ "verdict": "S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS(4)",
+ "not_claimed": [
+  "the identity for every h: it is exact at each probe, and a PASS(n) over the probes",
+  "an isomorphism over Q: equality of (alpha^3, beta^2) gives one over an algebraic closure",
+  "the Picard-Fuchs operator of W_x computed from W_x",
+  "any Kodaira type for a locus of the cooper line, any statement at a special member",
+  "any physical reading, anything about the selector"
+ ],
+ "provenance": "Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_s10_laurent_weierstrass_controls.py | Reviewed-by: N"
+}

@@ -1,4 +1,4 @@
-# T0 decisions 2026-12-08 — D46′: fibre types allowed for the level-10 Inose model W_x; three further choices
+# T0 decisions 2026-12-08 — D46′: fibre types allowed for the level-10 Inose model W_x; three further choices; a second round of three answers
 
 **Date:** 2026-12-08 · **Owner:** T0 (Xavier Callens) · **Taken by:** T0, by choosing among written options in session
 (`AskUserQuestion`). Not delegated: the session only executes.
@@ -86,8 +86,64 @@ by script.
 - *Not established.* An isomorphism between the pencil member and W_h; the Picard number of a member; which of h and
   −h/(h+1) the exhibited fibration corresponds to. Lock 3 is reduced a second time, not lifted.
 
-**Wording, for T0 to check.** On the pencil member the audit writes "extended E8 diagram" and "fibre of order 10" for a
-computed configuration of curves, and no Kodaira symbol: D46′ covers W_x only, and the session did not read it as
-covering a second surface. If T0 wants the symbol there too, that is one more sentence under item 10.
+**Wording.** Superseded by the third answer below: T0 extended D46′ to the pencil member.
+
+## Second round of answers (2026-12-08, later the same day, via `AskUserQuestion`)
+
+Three questions were put to T0 with a recommendation each. The answers, verbatim:
+
+1. P-ID: **« Réparer en test de non-régression »** (not the session's recommendation). Recorded and executed on the
+   selector branch (PR #108), not here.
+2. Junction: **« Oui, calculer l'équation (Recommandé) »**.
+3. Vocabulary: **« Étendre D46′ au pinceau »** (not the session's recommendation).
+
+### Answer 2 — the equation-level comparison, executed
+
+`checkers/check_s10_laurent_weierstrass.py` (SageMath leg `checkers/s10_laurent_weierstrass_leg.sage`) →
+`data/certificates/S10_LAURENT_WEIERSTRASS.json`, controls `checkers/test_s10_laurent_weierstrass_controls.py`; audit
+§6.5. The numbers below are copied from the certificate by script.
+
+- *Found (Tier B, exact, at the probes h = 3, -3/4, 5/2, -5).* On the pencil member, an explicit elliptic parameter
+  u = A/B of tri-degree (1, 4, 7) with divisor F₁ − F₂ (two nine-curve fibres in the extended E8 diagram), of degree 1
+  on a section. The two normal-form invariants of that fibration are **equal, exactly, to those of W_x at
+  x = −h/(h+1)**, and not to those at x = h. Verdict `S10_LAURENT_WEIERSTRASS_EXACT_AT_PROBES_PASS(4)`.
+- *Consequence at those probes.* The pencil member and W_x, x = −h/(h+1), are isomorphic over an algebraic closure.
+  Two probes reach the same member (h = 3 and h = -3/4 (L = 9/4)); that member carries two such fibrations, with the
+  invariants of W at both points, so the two W surfaces are isomorphic to each other over an algebraic closure.
+- *Not established.* The equality as an identity in h: it is a `PASS(4)` over the probes, and no degree bound is
+  proved. An isomorphism over ℚ; the origin of the twist by −3h seen on the Frobenius traces. Lock 3 is lifted at
+  4 values of h, not for the family.
+- *Not done as worded in the option.* The option said "puis la forme de Weierstrass". The Weierstrass equation of the
+  pencil member was **not** written by an explicit change of coordinates. Its two invariants are read from the positions
+  of the four other singular fibres, given the two extended-E8 fibres (Kodaira's classification, then a normal form
+  derived in the audit, not sourced). One relation on the eliminant is a test that can fail; it holds at every probe.
+- *Limits.* Producer = verifier. The orders of vanishing above 1, the exceptional curves and the elimination are
+  computed by SageMath only; a sympy leg re-checks the vanishing of A and B on the lines and conics and the degree on
+  the section. The registered configuration was found by an integer programme that is not versioned; every property
+  of it is re-verified by the checker.
+
+### Answer 3 — D46′ extended to the pencil member
+
+**T0's choice.** The option chosen reads: « Autoriser le symbole de Kodaira pour les fibres de la fibration exhibée sur
+le membre du pinceau. Je l'ajoute au brief de décision ; la note datée dans CLAUDE.md reste à écrire par vous. »
+
+**Scope, as the session reads it (narrow).** Fibre types may be written for the fibres of the elliptic fibration
+exhibited on a member S_L of the Laurent pencil of cooper_s10 (audit §6.3, §6.5), when they are computed from the
+vanishing orders of its Weierstrass normal form and the pinned table `refs/kodaira_table_schuett_shioda.json`. Nothing
+else is covered: no type for a locus of the cooper line or of the J₁₀⁺ line (item 3 stands), none for the level-7
+model (item 10 stands), none read from an exponent of L₂ or L₃.
+
+**What was written under it.** `II*` at u = 0 and u = ∞ (orders (4, 5, 10)) and
+`I1` at the four simple roots of the discriminant, in the certificate block `V4_fibre_types` and in audit §6.5.
+The types sit in one block of one certificate; a reversal removes that block and one paragraph of the audit.
+
+**Owed by T0 (the session may not edit `CLAUDE.md`).** A second dated note under ledger item 10. Proposed text:
+
+> *(Dated note 2026-12-08, D46′ extended, T0's own choice: fibre types may also be written for the elliptic fibration
+> exhibited on a member of the Laurent pencil of cooper_s10 (`S10_LAURENT_WEIERSTRASS.json`, block `V4_fibre_types`),
+> computed from its Weierstrass normal form. Item 3 is unchanged: no type is attached to a locus of the cooper line.
+> Reversible by one T0 sentence.)*
+
+**Reversible by one T0 sentence.**
 
 Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the checkers named above | Reviewed-by: T0 pending (the choices are T0's; the wording of this brief is the session's)
