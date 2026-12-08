@@ -1,6 +1,6 @@
 # Audit — la surface K3 associée à cooper_s10 (verrou 3)
 
-*Stream 2, 2026-12-08. Document généré par `scripts/render_cooper_s10_k3_audit.py` à partir de `S10_DPS_BRIDGE.json`, `S10_NEWTON_POLYTOPE.json` et `INOSE_MODEL_M10.json` : aucun nombre n'est saisi à la main.*
+*Stream 2, 2026-12-08. Document généré par `scripts/render_cooper_s10_k3_audit.py` à partir de `S10_DPS_BRIDGE.json`, `S10_NEWTON_POLYTOPE.json`, `INOSE_MODEL_M10.json`, `INOSE_MODEL_M10_FIBRE_TYPES.json` et `S10_LAURENT_JUNCTION.json` : aucun nombre n'est saisi à la main.*
 
 **Objet.** Le mémo du 8 décembre demande s'il existe une équation explicite de famille de surfaces K3 pour cooper_s10 (suite A005260, s₁₀(n) = Σ_k C(n,k)⁴), de réseau transcendant attendu U ⊕ ⟨20⟩, par trois étapes séparées : épinglage, voie 1 (polynôme de Laurent), voie 2 (Weierstrass de Shioda–Inose), avec contrôles.
 
@@ -8,14 +8,15 @@
 
 **Niveaux.** L = imprimé dans une source épinglée, avec page. B = calculé ici en arithmétique exacte, avec contrôles négatifs ; les identités entre séries en q sont des `PASS(N)` à ordre fini. C = lecture, non établie. Rien n'est promu en Tier A : aucune preuve noyau Lean n'a été produite dans ce module.
 
-## 1. Résultat en six lignes
+## 1. Résultat en sept lignes
 
 1. **Aucune équation de famille K3 pour m = 10 n'est imprimée** dans les neuf sources lues (L, §2). Le verrou 3 n'est donc pas levé par la littérature épinglée.
 2. **cooper_s10 et la période f₁₀ de Doran–Pioline–Schimannek sont la même série en q**, mais dans deux coordonnées : z = u(1 + u) avec u = 1/J₁₀⁺ (B, `PASS(80)`). La droite de cooper_s10 est un **quotient de degré 2** de la droite de J₁₀⁺. C'est le sens inverse de celui que le mémo envisageait (« relèvement d'indice 2 »).
 3. **Voie 1.** Le polytope de Newton est réflexif (14 sommets, 15 points entiers ; indice **2355** dans la base de SageMath des 4319 polytopes réflexifs de dimension 3 (liste de Kreuzer–Skarke en forme normale PALP ; SageMath version 9.5, Release Date: 2022-01-30)). Le terme constant de Pⁿ vaut s₁₀(n) jusqu'à n = 20. La récurrence est démontrée pour tout n par un certificat de télescopage créatif vérifié comme identité polynomiale (sympy, pas le noyau Lean).
-4. **Le test décisif de la voie 1 n'est pas tranché ici.** Ni le rang de Picard générique du pinceau, ni son réseau transcendant, ni une M₁₀-polarisation ne sont calculés à partir du pinceau (§4.3).
+4. **Le test décisif de la voie 1 est tranché au niveau du réseau (§6).** Tiré en arrière sur la droite de J₁₀⁺, le pinceau porte 39 classes de courbes explicites dont le réseau est U ⊕ E8(−1)² ⊕ ⟨−20⟩, de rang 19 (B, exact, aux sondes h = 3, 5/2, -5). Sur la droite de cooper_s10 elle-même, deux des courbes nécessaires sont échangées.
 5. **Voie 2.** Un modèle de Weierstrass explicite, à coefficients dans ℤ[x], est écrit sur la droite x = J₁₀⁺ (B, `PASS(90)` pour ses invariants). Ses ordres de fibres, ses points spéciaux et leur image sur la droite de cooper_s10 sont calculés exactement. La période de cooper_s10 lui est reliée par une identité exacte entre formes modulaires ; le passage du modèle à sa période n'est pas établi ici.
-6. **Contrôles.** Le contrôle positif de niveau 7 reproduit le modèle M₇ déjà certifié, coefficient par coefficient. Les contrôles négatifs (suite M₅, mauvais niveau, mauvaise substitution, certificat altéré) échouent comme prévu (§6).
+6. **Contrôles.** Le contrôle positif de niveau 7 reproduit le modèle M₇ déjà certifié, coefficient par coefficient. Les contrôles négatifs (suite M₅, mauvais niveau, mauvaise substitution, certificat altéré) échouent comme prévu (§7).
+7. **Raccord avec W_x (§6).** Une fibration à deux fibres d'ordre 10 et une section est exhibée sur le pinceau, en courbes explicites. Son équation de Weierstrass n'est pas calculée : la comparaison avec W_x n'est donc pas faite au niveau des équations. Elle est faite au niveau des traces de Frobenius : une règle exacte tient sur 368 couples (p, h), puis sur 330 couples de premiers tenus à l'écart (`PASS(368 pairs, 14 primes) + held-out PASS(330 pairs, 5 primes)`). Ce n'est pas une preuve d'isomorphisme.
 
 ## 2. Épinglage (Tier L)
 
@@ -77,11 +78,11 @@ La période du pinceau 1 − tP = 0 est Σ CT(Pⁿ)tⁿ. Par B1 et B2 ses coeffi
 
 **Ce qui est acquis avant ce module.** `C2_cooper_s10_v5.json` : le réseau invariant par la monodromie de l'opérateur est U ⊕ ⟨20⟩ (Tier B ; l'identification avec T repose sur Dolgachev/Doran, ledger point 11).
 
-**Ce que ce module ajoute.** Le pinceau a bien cet opérateur (B1, B2). Le polytope ne donne ni le rang de Picard ni T : le pinceau est une droite dans un système linéaire à 11 paramètres (15 coefficients moins le tore et l'échelle).
+**Ce que ce module ajoute par le polytope.** Le pinceau a bien cet opérateur (B1, B2). Le polytope ne donne ni le rang de Picard ni T : le pinceau est une droite dans un système linéaire à 11 paramètres (15 coefficients moins le tore et l'échelle).
 
 **Règle d'arrêt du mémo.** Δ est réflexif et le réseau de monodromie certifié n'est pas différent de U ⊕ ⟨20⟩ : la règle d'arrêt ne se déclenche pas. La voie 2 a été faite quand même, parce que la question de la polarisation reste ouverte.
 
-**Lecture (Tier C, non établie ici).** D'après Dolgachev 1996 (épinglé) cité par DHNT, l'espace de modules des K3 M_n-polarisées est Γ₀(n)⁺\H. La droite de cooper_s10 est le quotient de cette courbe par l'involution d'Atkin–Lehner restante. Une famille au-dessus de la droite z ne pourrait donc porter une M₁₀-polarisation qu'après changement de base vers la droite x. La question du mémo « X_t est-elle M₁₀-polarisée ou un relèvement d'indice 2 ? » se reformulerait ainsi : il ne s'agirait pas d'un sous-réseau d'indice 2, mais d'un revêtement double de la **base**. Ce qui le testerait : calculer NS d'un membre du pinceau, ou exhiber sur le pinceau tiré en arrière une fibration elliptique à deux fibres d'ordre 10 et la comparer au modèle du §5.
+**Lecture (Tier C, non établie ici).** D'après Dolgachev 1996 (épinglé) cité par DHNT, l'espace de modules des K3 M_n-polarisées est Γ₀(n)⁺\H. La droite de cooper_s10 est le quotient de cette courbe par l'involution d'Atkin–Lehner restante. Une famille au-dessus de la droite z ne pourrait donc porter une M₁₀-polarisation qu'après changement de base vers la droite x. La question du mémo « X_t est-elle M₁₀-polarisée ou un relèvement d'indice 2 ? » se reformulerait ainsi : il ne s'agirait pas d'un sous-réseau d'indice 2, mais d'un revêtement double de la **base**. Ce qui le testerait : calculer NS d'un membre du pinceau, ou exhiber sur le pinceau tiré en arrière une fibration elliptique à deux fibres d'ordre 10 et la comparer au modèle du §5. **C'est ce que fait le §6**, sur décision T0 du 2026-12-08 : le revêtement double de la base y est calculé, et il est celui de la droite de J₁₀⁺.
 
 ## 5. Voie 2 — modèle de Weierstrass de Shioda–Inose sur la droite de J₁₀⁺
 
@@ -169,7 +170,80 @@ Le point 10 du ledger est « réversible par une phrase de T0 qui nomme la déri
 
 Ce sont les fibres d'**une** fibration elliptique sur chaque surface W_x. Ce ne sont pas des « dégénérescences de la famille », et elles ne qualifient pas les lieux singuliers z = −1/4 et z = 1/16 de l'opérateur.
 
-## 6. Contrôles
+## 6. Raccord géométrique (choix T0 n° 4 du 2026-12-08)
+
+Certificat : `data/certificates/S10_LAURENT_JUNCTION.json`, produit par `checkers/check_s10_laurent_junction.py`. Notation : S_L est l'adhérence dans P¹×P¹×P¹ de (1+x)(1+y)(1+z)(1+xyz) = L·xyz, le membre t = 1/L du pinceau 1 − tP = 0. Dans ce paragraphe x, y, z sont les coordonnées du tore et h désigne la coordonnée J₁₀⁺ (notée x au §5).
+
+### 6.1 Le revêtement double est celui de la droite de J₁₀⁺ (Tier B, exact en h)
+
+La fibration (x, y, z) ↦ xy de S_L a deux fibres réductibles hors de 0 et ∞, au-dessus des racines de t² − (L+2)t + 1. Le discriminant de ce trinôme est L(L+4). Avec L = h²/(1+h) :
+
+- L(L+4) = `h**2*(h + 2)**2/(h + 1)**2`, un carré ; les deux racines sont 1+h et 1/(1+h) ;
+- chacune des deux fibres se scinde en deux coniques, par exemple pour xy = 1+h : `h*z + x*z + x + z + 1 = 0` et `h*x*z + h*z + h + x*z + x + z + 1 = 0` ;
+- 1/L = (1+h)/h² = u(1+u) avec u = 1/h : c'est la coordonnée z de cooper_s10 du §3, h étant J₁₀⁺ ;
+- points de branchement : L = 0 (z = ∞, h = 0) et L = −4 (z = −1/4, h = −2) ; l'involution h ↦ −h/(h+1) fixe L.
+
+Les coniques sont donc définies sur la droite de J₁₀⁺ et échangées au-dessus de la droite de cooper_s10. Le revêtement double que le §4.3 attendait par lecture est ici calculé sur le pinceau lui-même, et ses points de branchement sont ceux du §3.
+
+### 6.2 Un réseau de courbes de rang 19 (Tier B, exact, aux sondes)
+
+**Surface.** Pour h = 3, 5/2, -5, S_L a exactement 6 points singuliers, les permutations de (−1, 0, ∞), tous doubles ordinaires (hessienne de rang 3) ; calcul par bases de Gröbner dans les huit cartes affines.
+
+**Classes sur la résolution minimale.** 3 diviseurs tirés en arrière des trois facteurs, 18 droites, 12 coniques (celles du §6.1 pour les trois paires de coordonnées), 6 courbes exceptionnelles. Les nombres d'intersection sont calculés à partir des paramétrisations ; la matrice est la même aux trois sondes.
+
+| Quantité | Valeur |
+|---|---|
+| relations qui doivent tenir (sections planes, paires de coniques) | 12 vérifiées |
+| rang du quotient par le radical | 19 |
+| déterminant, parité, signature | 20, pair, (1, 18) |
+| groupe discriminant | ℤ/20, q(générateur) = 31/20 mod 2, soit −1/20 après changement de générateur |
+| sans les coniques | rang 18, groupe discriminant ℤ/2 × ℤ/10 |
+
+Ce réseau est primitif dans le réseau de Néron–Severi : un sur-réseau d'indice k aurait pour déterminant 20/k² ; k = 2 donnerait 5, impair, alors qu'un réseau pair de rang impair a un déterminant pair. Il lui est égal exactement quand le nombre de Picard vaut 19, ce qui n'est pas calculé ici.
+
+### 6.3 Deux fibres d'ordre 10 (Tier B, exact)
+
+Parmi les 36 courbes de carré −2, une configuration de neuf courbes en diagramme de Dynkin étendu de E8, avec ses multiplicités, est une fibre d'une fibration elliptique, d'ordre 10 dans le discriminant. Configuration exhibée :
+
+| | courbes (multiplicité) |
+|---|---|
+| fibre 1 | L[x=0,y=∞] (6), C[xy,0] (3), L[x=0,z=∞] (4), E(0, −1, ∞) (2), E(0, ∞, −1) (5), L[x=0,z=−1] (4), L[y=0,z=−1] (3), L[x=−1,y=0] (2), E(−1, 0, ∞) (1) |
+| fibre 2 | E(∞, −1, 0) (6), L[y=−1,z=0] (3), L[x=∞,z=0] (4), L[x=∞,y=0] (2), L[x=∞,y=−1] (5), L[x=∞,z=−1] (4), C[yz,1] (3), E(−1, ∞, 0) (2), L[x=−1,y=∞] (1) |
+| section | L[x=−1,z=∞], qui coupe E(−1, 0, ∞) et L[x=−1,y=∞] |
+
+Les deux fibres sont numériquement équivalentes ; la classe de fibre F vérifie F·D_x, F·D_y, F·D_z = 6, 11, 11. F, la section et les seize racines engendrent un réseau unimodulaire (|dét| = 1) ; son orthogonal dans le réseau du §6.2 est engendré par une classe de carré -20. Le réseau du §6.2 est donc **U ⊕ E8(−1)² ⊕ ⟨−20⟩**, par une base explicite, sans théorème d'unicité.
+
+Décompte : 57216 configurations en diagramme étendu de E8, 56016 classes de fibre distinctes, dont 240 ont une seconde fibre du même type et une section parmi les courbes listées.
+
+Les mots « diagramme étendu de E8 » décrivent une configuration de courbes sur S_L, calculée. Aucun symbole de Kodaira n'est attaché ici à S_L ni à un lieu de cooper_s10 ; D46′ ne couvre que W_x.
+
+### 6.4 Comparaison avec W_x par les traces de Frobenius (`PASS(n)`, pas une preuve)
+
+L'équation de Weierstrass de la fibration du §6.3 n'est pas calculée (son paramètre elliptique a un degré élevé dans les coordonnées du tore). La comparaison avec W_x est donc arithmétique. Pour p premier et h ∈ F_p admissible :
+
+- tS = #S̃_L(F_p) − 1 − p² − 19p, où 19 est le rang du §6.2 (toutes ces classes sont définies sur F_p) ;
+- w = Σ_{t, X} (symbole de Legendre du second membre de W_h), la somme qui porte la partie non triviale du décompte de W_h.
+
+**Règle testée.** tS − χ_p(−3h)·w = ±p pour un couple générique ; = 0 quand h est racine simple mod p d'un seul facteur CM de D (les facteurs de multiplicité paire du §5.3, x exclu). Les couples où deux points CM de la droite de J₁₀⁺ coïncident mod p sont exclus et comptés. χ_p est le symbole de Legendre.
+
+| Bloc | Premiers | Couples conformes | dont génériques | dont CM | collisions exclues |
+|---|---|---|---|---|---|
+| ajustement | 7 à 59 | 368 / 368 | 325 / 325 | 43 / 43 | 8 |
+| tenu à l'écart | 61 à 79 | 330 / 330 | 306 / 306 | 24 / 24 | 0 |
+
+**Ce qui a été ajusté et non prédit.** La torsion par −3h a été ajustée sur des comptages exploratoires (p ≤ 59). L'exclusion des collisions a été introduite après 7 écarts à la règle, tous pour p ≤ 23. Le bloc « tenu à l'écart » a été calculé après que les deux ont été fixées.
+
+**Taux de base.** Avec la règle sans signe, le bon paramètre donne 368 / 368 ; le mauvais paramètre x = h + 1 donne 65 / 370. Une coïncidence isolée n'est donc pas rare ; c'est l'accord sur tous les couples qui porte l'information.
+
+**Image par l'involution.** Avec x = −h/(h+1) la règle sans signe tient aussi (368 / 368). Le test ne sépare donc pas h de son image : il ne dit pas à laquelle des deux la fibration du §6.3 correspond.
+
+### 6.5 Ce que le raccord établit, et ce qu'il laisse ouvert
+
+- **Établi (B, exact, aux sondes).** Le pinceau de Laurent de cooper_s10, tiré en arrière sur la droite de J₁₀⁺, porte un réseau primitif de courbes isométrique à M₁₀ = U ⊕ E8(−1)² ⊕ ⟨−20⟩, et une fibration elliptique à deux fibres d'ordre 10 avec section. La question du mémo (« M₁₀-polarisée, ou relèvement d'indice 2 ? ») reçoit la réponse du §4.3, cette fois calculée : le réseau M₁₀ apparaît après revêtement double de la base, pas comme sous-réseau d'indice 2.
+- **Observé (`PASS(n)`).** Les traces de Frobenius de la partie transcendante de S_L et celles de W_h, tordu par −3h, coïncident à ±p près sur tous les couples testés.
+- **Ouvert.** Une équation de Weierstrass de la fibration du §6.3, donc l'égalité de ses invariants avec ceux de W_h ou de W_{−h/(h+1)} ; le nombre de Picard d'un membre ; l'indépendance en h de la matrice d'intersection au-delà des sondes ; l'origine de la torsion par −3h.
+
+## 7. Contrôles
 
 | Fichier | Contenu |
 |---|---|
@@ -177,32 +251,35 @@ Ce sont les fibres d'**une** fibration elliptique sur chaque surface W_x. Ce ne 
 | `checkers/test_s10_newton_polytope_controls.py` | simplexe de P³ (contrôle positif, décompte calculé) ; 2Δ ; cube ; sommet déplacé ; entrée coplanaire |
 | `checkers/test_inose_model_M10_controls.py` | **contrôle positif M₇ : le même ajusteur, au niveau 7, reproduit σ(z), π(z) de `INOSE_MODEL_M7.json`** ; paire (J(τ), J(5τ)) ; paire de niveau 10 sur la coordonnée de niveau 7 ; exposant du dénominateur abaissé ; x(q) brouillé ; x⁵ au lieu de x⁶ ; σ décalé de 10⁻¹⁰ ; motifs de multiplicité sur quatre quartiques synthétiques |
 | `checkers/test_inose_model_M10_fibre_types_controls.py` | deux surfaces elliptiques rationnelles de manuel (contrôles positifs) ; variante non minimale ; triplet d'ordres incohérent ; ordre d'annulation non uniforme ; module réductible ; lignes II et III de la table échangées |
+| `checkers/test_s10_laurent_junction_controls.py` | comptages refaits par force brute (p = 7, 11) ; réseau sans les coniques (rang 18) ; fibre xy = t₀ hors des deux valeurs ; nombre d'intersection altéré ; courbe remplacée dans la fibre exhibée ; **mauvais paramètre x = h + 1** ; mauvaise torsion ; 18 classes au lieu de 19 ; membre L + 1 du pinceau |
 
 Le contrôle négatif demandé par le mémo (la famille M₅ ne doit pas redonner cooper_s10) est tenu sous deux formes : la suite c₅ de (A.1) est refusée par B3, et la paire (J(τ), J(5τ)) n'est pas une fonction du type voulu sur la droite de J₁₀⁺.
 
 Un premier choix de contrôle négatif pour le polytope s'est révélé être lui-même un polytope réflexif ; il a été remplacé et l'observation est gardée dans le fichier de contrôles.
 
-## 7. Ce que ce module ne prouve pas
+## 8. Ce que ce module ne prouve pas
 
-1. **Qu'une famille de K3 M₁₀-polarisées est construite et identifiée à cooper_s10.** Le verrou 3 est réduit, pas levé : il existe maintenant un modèle explicite W_x sur la droite de J₁₀⁺ et un pont arithmétique exact, mais leur raccord géométrique (points 2 à 4) manque.
-2. Que le pinceau 1 − tP = 0 est birationnel à W_x, à un quotient de W_x, ou à une famille M₁₀-polarisée. Aucune application entre les deux n'est écrite.
-3. Le rang de Picard générique, le réseau de Néron–Severi ou le réseau transcendant d'un membre du pinceau, ou de W_x. Aucun réseau n'est calculé ici ; U ⊕ ⟨20⟩ reste ce que dit `C2_cooper_s10_v5.json` (Tier B).
+1. **Que le verrou 3 est levé.** Il est réduit une seconde fois : le pinceau tiré en arrière porte le réseau M₁₀ (§6.2, §6.3), il existe un modèle explicite W_x sur la même droite, et leurs traces de Frobenius s'accordent (§6.4). L'isomorphisme entre les deux n'est pas établi.
+2. Que le pinceau tiré en arrière est birationnel à W_x. Aucune application entre les deux n'est écrite, et l'équation de Weierstrass de la fibration du §6.3 n'est pas calculée. Un accord de traces à un nombre fini de premiers est une condition nécessaire, pas une preuve.
+3. Le rang de Picard générique, le réseau de Néron–Severi entier ou le réseau transcendant d'un membre du pinceau, ou de W_x. Le §6.2 donne un sous-réseau primitif de rang 19 ; U ⊕ ⟨20⟩ reste ce que dit `C2_cooper_s10_v5.json` (Tier B). Que le réseau transcendant soit l'orthogonal attendu n'est pas calculé.
 4. L'opérateur de Picard–Fuchs de W_x. Le §5.4 est une identité entre formes modulaires, plus une lecture.
-5. Que W_x et W_x′ sont isomorphes comme surfaces pour x′ = −x/(x+1). C'est ce que la lecture du §4.3 laisserait attendre ; ce n'est ni calculé ni sourcé.
+5. Que W_x et W_x′ sont isomorphes comme surfaces pour x′ = −x/(x+1). C'est ce que la lecture du §4.3 laisserait attendre, et le §6.4 ne le contredit pas (la règle sans signe tient pour les deux) ; ce n'est ni démontré ni sourcé.
 6. Les identités entre séries en q au-delà de l'ordre indiqué. Ce sont des `PASS(N)`. Entre fonctions modulaires de poids et de pôles bornés un ordre fini suffirait, mais la borne n'est pas calculée ici.
 7. La récurrence au sens du noyau Lean. B2 est une identité polynomiale vérifiée par sympy.
 8. Un type de fibre de Kodaira en dehors du modèle W_x. Les types du §5.5 ne disent rien des lieux singuliers de l'opérateur (ledger 3) ni du modèle de niveau 7 (ledger 10). Aucun second système ne les a recalculés.
 9. Que le numéro de la base de Sage est le numéro de Kreuzer–Skarke d'une autre table.
-10. Quoi que ce soit sur la physique, sur le sélecteur, sur X₃ ou X₄.
+10. Que la matrice d'intersection du §6.2 est correcte au-delà de ses propres contrôles : elle repose sur une règle locale aux nœuds (deux branches de directions distinctes ne se coupent plus après résolution), vérifiée par les relations du tableau, par aucun second système dans le dépôt. Une première exploration sous SageMath a donné les mêmes invariants ; elle n'est pas versionnée.
+11. Que la torsion par −3h et l'exclusion des collisions du §6.4 étaient prévues : elles ont été ajustées sur les comptages, puis testées sur des premiers tenus à l'écart.
+12. Quoi que ce soit sur la physique, sur le sélecteur, sur X₃ ou X₄.
 
 Limite de méthode : producteur = vérificateur pour tout ce module. Les contrôles sont de moi ; aucune relecture indépendante n'a eu lieu. Les extraits de lecture viennent d'un sous-agent ; j'en ai revérifié à la source les citations qui portent une conclusion (Thm 2.12, 2.13, Cor. 2.14, Table 3.1, p. 5 de 1701.03279 ; Remarque 10.8 ; Prop. 3.3 ; Thm 4.2 sur l'image de la page).
 
-## 8. Suites possibles (aucune n'est engagée)
+## 9. Suites possibles (aucune n'est engagée)
 
-- Raccord géométrique : chercher sur le pinceau tiré en arrière par z = (1+x)/x² une fibration elliptique à deux fibres d'ordre 10, et la comparer à W_x.
+- Raccord au niveau des équations : calculer le paramètre elliptique de la fibration du §6.3 (une fonction rationnelle dont le diviseur est fibre 1 − fibre 2), sa forme de Weierstrass, et comparer ses deux invariants à π(x) et π(x) − σ(x) + 1 du §5.
 - Période de W_x : intégration numérique sur un 2-cycle, comparée à f₁₀/(144x⁶)^(1/4).
 - Tier A : l'identité polynomiale de B2 est un candidat direct pour une preuve noyau (Stream 1).
 - Épingler la source de « période d'une surface d'Inose = produit des périodes ».
 - Note datée sous le point 10 du ledger pour D46′ : texte proposé dans le brief T0 ; `CLAUDE.md` est à modifier par T0.
 
-Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_s10_dps_bridge_controls.py, test_s10_newton_polytope_controls.py, test_inose_model_M10_controls.py, test_inose_model_M10_fibre_types_controls.py | Reviewed-by: T0 N
+Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_s10_dps_bridge_controls.py, test_s10_newton_polytope_controls.py, test_inose_model_M10_controls.py, test_inose_model_M10_fibre_types_controls.py, test_s10_laurent_junction_controls.py | Reviewed-by: T0 N

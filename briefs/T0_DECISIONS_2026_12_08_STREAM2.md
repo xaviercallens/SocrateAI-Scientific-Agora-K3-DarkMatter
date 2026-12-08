@@ -68,4 +68,26 @@ is authorised by this choice alone. Tracked on the selector branch (PR #108).
 Go-ahead to look, on the Laurent pencil pulled back to the J₁₀⁺ line, for an elliptic fibration with two fibres of
 order 10, and to compare it with W_x. Outcome reported in `docs/COOPER_S10_K3_AUDIT.md`, whatever it is.
 
+**Executed the same day** (`checkers/check_s10_laurent_junction.py` → `data/certificates/S10_LAURENT_JUNCTION.json`,
+controls `checkers/test_s10_laurent_junction_controls.py`; audit §6). The numbers below are copied from the certificate
+by script.
+
+- *Found (Tier B, exact, at the probes h = 3, 5/2, -5).* With L = h²/(1+h) the pencil member carries
+  39 explicit classes of curves spanning an even lattice of rank 19, determinant
+  20, signature (1, 18); an explicit pair of nine-curve configurations in
+  the extended E8 diagram, with a section, exhibits it as U ⊕ E8(−1)² ⊕ ⟨-20⟩.
+  Without the conics, which are defined over the J₁₀⁺ line and exchanged over the cooper line, the rank is
+  18.
+- *Compared with W_x (finite, `PASS(368 pairs, 14 primes) + held-out PASS(330 pairs, 5 primes)`).* The Weierstrass equation of the exhibited fibration was **not**
+  computed, so the comparison is not at the level of equations. A rule on Frobenius traces holds on every tested pair
+  (p, h); its twist and its exclusion rule were fitted on the first block and then run on held-out primes. With the wrong
+  parameter x = h + 1 the sign-agnostic rule holds on 65 of
+  370 pairs: that is the base rate.
+- *Not established.* An isomorphism between the pencil member and W_h; the Picard number of a member; which of h and
+  −h/(h+1) the exhibited fibration corresponds to. Lock 3 is reduced a second time, not lifted.
+
+**Wording, for T0 to check.** On the pencil member the audit writes "extended E8 diagram" and "fibre of order 10" for a
+computed configuration of curves, and no Kodaira symbol: D46′ covers W_x only, and the session did not read it as
+covering a second surface. If T0 wants the symbol there too, that is one more sentence under item 10.
+
 Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: the checkers named above | Reviewed-by: T0 pending (the choices are T0's; the wording of this brief is the session's)

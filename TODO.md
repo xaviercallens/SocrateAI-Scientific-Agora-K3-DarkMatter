@@ -505,7 +505,9 @@ python3 checkers/check_inose_model_M10.py                     # ~15 s: explicit 
 python3 checkers/test_inose_model_M10_controls.py             # 15 controls incl. the level-7 positive control against INOSE_MODEL_M7.json
 python3 checkers/check_inose_model_M10_fibre_types.py         # fibre types of W_x by vanishing orders (D46', W_x only; items 3 and 10 otherwise stand)
 python3 checkers/test_inose_model_M10_fibre_types_controls.py # 10 controls (non-minimal, inconsistent orders, non-uniform, table swap)
-python3 scripts/render_cooper_s10_k3_audit.py --check         # docs/COOPER_S10_K3_AUDIT.md matches the four certificates
+python3 checkers/check_s10_laurent_junction.py                # several minutes: Laurent pencil over the J10+ line: rank-19 lattice of curves = U+E8^2+<-20>, two extended-E8 fibres; Frobenius traces vs W_x, PASS(n)
+python3 checkers/test_s10_laurent_junction_controls.py        # 22 controls (no conics -> rank 18, tampered intersection, wrong parameter/twist/rank must fail)
+python3 scripts/render_cooper_s10_k3_audit.py --check         # docs/COOPER_S10_K3_AUDIT.md matches the five certificates
 python3 checkers/check_inose_fibration_multiplicities.py      # ~10 s: KS J9 equation (transcription verified) -> Inose K3; orders {10,10,2,1,1} at both loci
 python3 checkers/test_inose_fibration_multiplicities_controls.py # 7 controls (transcription errors refused; exceptional set discriminating)
 python3 checkers/check_lean_attestations_rankjump.py --verify-source-files # overlay lattice_tier from kernel statements; A7 skipped if the producer worktree is absent
