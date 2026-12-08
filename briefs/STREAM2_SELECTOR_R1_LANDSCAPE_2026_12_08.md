@@ -1,5 +1,11 @@
 # R1 — Paysage des sélecteurs : ce que chaque principe publié retourne, lu à la source
 
+> **Note datée, 2026-12-08, même jour (corrections en bande).** (1) La phrase du §3 (i), « aucun principe ne retourne X₃ seule,
+> en tant que surface K3, au tier L », doit être affaiblie : des théorèmes de caractérisation retournent X₃ seule, chacun avec un
+> jumeau imprimé qui retourne X₄ seule (`briefs/STREAM2_SELECTOR_R4_SYMMETRY_AND_MOST_ALGEBRAIC_2026_12_08.md` §3). (2) Au §3,
+> « s'y ramène au réseau hexagonal » n'est imprimé que pour l'écart de tension des cordes (p, q), pas pour la hauteur de Faltings
+> ni pour les décomptes de vides (`briefs/STREAM2_SELECTOR_REDTEAM_A_2026_12_08.md`, M1 à M3 ; `…_REDTEAM_PASS2_…`, P2-11).
+
 **Date :** 2026-12-08 · **Pour :** T0 (propriétaire) · **Statut :** paquet de lecture R1 (boucle 2). Aucun calcul, aucun nombre nouveau
 sur X₃ ou X₄, aucune modification de dépôt. Les PDF nouveaux sont hors dépôt, sur le disque de données ; leurs sha256 sont en annexe.
 **Question posée :** pour chaque principe de sélection que la littérature publiée offre pour distinguer une surface K3 (ou un point des
