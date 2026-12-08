@@ -1,0 +1,570 @@
+{
+ "certificate": "INOSE_MODEL_M10",
+ "checker": "check_inose_model_M10.py",
+ "date": "2026-12-08",
+ "family": "cooper_s10",
+ "level": 10,
+ "tier": "B",
+ "status": "record, not a gate",
+ "order": 90,
+ "inputs": {
+  "refs/dps_2408_02994_level10.json": "3b8ed58a7b66f83f02b4a60360b4460356f7932dfb853e9674c3154411fa15df",
+  "refs/recurrences_v1.json": "f6c7ee9e34ba2c9b8d8132c6aa9109db951ab696de09f23aab3ef03ce8679a76",
+  "data/certificates/CM_POINTS_RHO20.json": "c549f71ed27cd2a4418cad3398f5ce8293307809f64185ffcbc7f66f59283993"
+ },
+ "sources_read": [
+  "docs/literature/shioda_2007_mpim_137_k3_sphere_packings.txt (1.2)-(1.4)",
+  "docs/literature/arxiv_math_0602146.txt Thm 1.2",
+  "docs/literature/arxiv_0712.1880.txt sec. 3.2",
+  "arXiv:2408.02994v1 (C.68), pinned in LeanMaster papers/foundations"
+ ],
+ "M1_coordinate": {
+  "x": "J10+ (DPS (C.68))",
+  "relation_to_cooper_z": "z = u (1 + u), u = 1/J10+",
+  "verified_to": 90
+ },
+ "M2_invariants": {
+  "cusps": [
+   {
+    "cusps_1_over_d": [
+     1,
+     10
+    ],
+    "sigma_pole": 10,
+    "pi_pole": 11
+   },
+   {
+    "cusps_1_over_d": [
+     2,
+     5
+    ],
+    "sigma_pole": 5,
+    "pi_pole": 7
+   }
+  ],
+  "sigma": "((x**5 - 15*x**4 + 81*x**2 + 88*x + 24)*(x**10 - 30*x**9 + 225*x**8 + 159*x**7 - 2953*x**6 - 7488*x**5 - 6519*x**4 - 864*x**3 + 1936*x**2 + 1056*x + 144)/1728) / (x + 1)^5",
+  "pi": "((x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144)**3/2985984) / (x + 1)^7",
+  "held_out_orders": {
+   "pi": 71,
+   "sigma": 74
+  },
+  "verdict": "PASS(90)"
+ },
+ "M3_algebra": {
+  "N": "x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144",
+  "M_factored": "x*(x**2 + 2*x + 2)*(x**2 + 20*x + 20)*(x**4 - 538*x**3 - 1366*x**2 - 1152*x - 324)",
+  "constant": "12^6 = 2985984",
+  "D_numerator_factored": "x**2*(x**2 - 16*x - 16)*(x**2 - 12*x - 12)**2*(x**2 - 4*x - 4)**2*(x**2 - x - 1)**2*(x**3 - 7*x**2 - 16*x - 9)**2*(x**4 - 13*x**3 - 43*x**2 - 39*x - 9)**2",
+  "D_odd_factors": [
+   [
+    "x**2 - 16*x - 16",
+    1
+   ]
+  ],
+  "D_even_factors": [
+   [
+    "x",
+    2
+   ],
+   [
+    "x**2 - 12*x - 12",
+    2
+   ],
+   [
+    "x**2 - 4*x - 4",
+    2
+   ],
+   [
+    "x**2 - x - 1",
+    2
+   ],
+   [
+    "x**3 - 7*x**2 - 16*x - 9",
+    2
+   ],
+   [
+    "x**4 - 13*x**3 - 43*x**2 - 39*x - 9",
+    2
+   ]
+  ]
+ },
+ "M4_model": {
+  "equation": "y^2 = X^3 - 3 N(x) t^4 X + t^5 (t^2 - 2 M(x) t + 12^6 (x+1)^7)",
+  "normal_form_invariants": "alpha^3 = pi, beta^2 = pi - sigma + 1 (Shioda (1.4))",
+  "discriminant": "27 t^10 R(t), R = (t^2 - 2 M t + 12^6 (x+1)^7)^2 - 4 N^3 t^2",
+  "weierstrass_degrees": [
+   4,
+   7
+  ],
+  "order_at_t_0": 10,
+  "order_at_t_infinity": 10
+ },
+ "M5_orders": {
+  "disc_R_constant": "109049173118505959030784",
+  "generic_orders": [
+   10,
+   10,
+   1,
+   1,
+   1,
+   1
+  ],
+  "generic_probes": [
+   "3",
+   "7",
+   "5/11"
+  ],
+  "special_x": [
+   {
+    "factor": "x",
+    "degree": 1,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "M",
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     2
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     2
+    ]
+   },
+   {
+    "factor": "x + 1",
+    "degree": 1,
+    "multiplicity_in_disc_R": 18,
+    "divides": [],
+    "note": "x = -1 is the second cusp of X_0(10)+: the model degenerates, not a K3 member",
+    "orders": null
+   },
+   {
+    "factor": "x**2 - 16*x - 16",
+    "degree": 2,
+    "multiplicity_in_disc_R": 1,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**2 - 12*x - 12",
+    "degree": 2,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**2 - 4*x - 4",
+    "degree": 2,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**2 - x - 1",
+    "degree": 2,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**3 - 7*x**2 - 16*x - 9",
+    "degree": 3,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**4 - 13*x**3 - 43*x**2 - 39*x - 9",
+    "degree": 4,
+    "multiplicity_in_disc_R": 2,
+    "divides": [
+     "D"
+    ],
+    "root_pattern_of_R": [
+     2,
+     1,
+     1
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "factor": "x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144",
+    "degree": 6,
+    "multiplicity_in_disc_R": 6,
+    "divides": [
+     "N"
+    ],
+    "root_pattern_of_R": [
+     2,
+     2
+    ],
+    "orders": [
+     10,
+     10,
+     2,
+     2
+    ]
+   }
+  ]
+ },
+ "M6_loci": {
+  "special_points": [
+   {
+    "x_factor": "x",
+    "z": "infinity",
+    "x_points_per_z_point": 1,
+    "orders": [
+     10,
+     10,
+     2,
+     2
+    ],
+    "divides": [
+     "M",
+     "D"
+    ],
+    "in_CM_table": true,
+    "CM_table_D_and_form": [
+     [
+      -4,
+      [
+       1,
+       0,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "x_factor": "x**2 - 16*x - 16",
+    "z": "1/16",
+    "x_points_per_z_point": 2,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": true,
+    "CM_table_D_and_form": [
+     [
+      -40,
+      [
+       1,
+       0,
+       10
+      ]
+     ]
+    ]
+   },
+   {
+    "x_factor": "x**2 - 12*x - 12",
+    "z": "1/12",
+    "x_points_per_z_point": 2,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": false,
+    "CM_table_D_and_form": null
+   },
+   {
+    "x_factor": "x**2 - 4*x - 4",
+    "z": "1/4",
+    "x_points_per_z_point": 2,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": true,
+    "CM_table_D_and_form": [
+     [
+      -24,
+      [
+       1,
+       0,
+       6
+      ]
+     ]
+    ]
+   },
+   {
+    "x_factor": "x**2 - x - 1",
+    "z": "1",
+    "x_points_per_z_point": 2,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": true,
+    "CM_table_D_and_form": [
+     [
+      -15,
+      [
+       1,
+       1,
+       4
+      ]
+     ]
+    ]
+   },
+   {
+    "x_factor": "x**3 - 7*x**2 - 16*x - 9",
+    "z": "root of [-1, 5, 14, 81] (ascending)",
+    "x_points_per_z_point": 1,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": false,
+    "CM_table_D_and_form": null
+   },
+   {
+    "x_factor": "x**4 - 13*x**3 - 43*x**2 - 39*x - 9",
+    "z": "root of [1, -5, -122, -396, 81] (ascending)",
+    "x_points_per_z_point": 1,
+    "orders": [
+     10,
+     10,
+     2,
+     1,
+     1
+    ],
+    "divides": [
+     "D"
+    ],
+    "in_CM_table": false,
+    "CM_table_D_and_form": null
+   },
+   {
+    "x_factor": "x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144",
+    "z": "root of [1, 224, -480, 39200, 217600, -32256, 20736] (ascending)",
+    "x_points_per_z_point": 1,
+    "orders": [
+     10,
+     10,
+     2,
+     2
+    ],
+    "divides": [
+     "N"
+    ],
+    "in_CM_table": false,
+    "CM_table_D_and_form": null
+   }
+  ],
+  "certificate_loci_on_x_line": {
+   "infinity": {
+    "x_factors": [
+     "x"
+    ],
+    "J1_equals_J2_there": true,
+    "certificate_D": [
+     -4
+    ],
+    "certificate_form": [
+     [
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "1/16": {
+    "x_factors": [
+     "x**2 - 16*x - 16"
+    ],
+    "J1_equals_J2_there": true,
+    "certificate_D": [
+     -40
+    ],
+    "certificate_form": [
+     [
+      1,
+      0,
+      10
+     ]
+    ]
+   },
+   "-1/4": {
+    "x_factors": [
+     "x + 2"
+    ],
+    "J1_equals_J2_there": false,
+    "certificate_D": [
+     -20
+    ],
+    "certificate_form": [
+     [
+      2,
+      2,
+      3
+     ]
+    ]
+   }
+  },
+  "sigma_pi_at_x_0": {
+   "sigma": "2",
+   "pi": "1"
+  },
+  "sigma_pi_at_x_minus_2": {
+   "sigma": "19750/27",
+   "pi": "-166375/729"
+  },
+  "D_at_x_minus_2": "390728000/729",
+  "D_at_x_minus_2_squarefree_part": 5,
+  "branch_points_of_x_to_z": {
+   "x = 0": "z = infinity",
+   "x = -2": "z = -1/4"
+  }
+ },
+ "M7_period": {
+  "identity": "f10^4 = x^6 E4(tau) E4(10 tau) / N(x) = x^6 (eta1 eta10)^22 / (eta2 eta5)^14",
+  "verified_to": 90,
+  "verdict": "PASS(90)",
+  "reading": "f10 equals (E4(tau) E4(10 tau) / (144 N(x)))^(1/4) times (144 x^6)^(1/4); the first factor is the weight-2 normalisation attached to the model W_x IF the period of an Inose surface is the product of the periods of its two curves (not established here, not pinned)"
+ },
+ "M8_numeric_control": {
+  "infinity": {
+   "tau": "(-0.3 + 0.1j)",
+   "x": "(-9.86076131526265e-31 + 3.99565208935587e-33j)",
+   "z_from_x": "infinity",
+   "relative_error_sigma": "3.94e-30",
+   "relative_error_pi": "5.92e-30"
+  },
+  "-1/4": {
+   "tau": "(0.5 + 0.22360679775j)",
+   "x": "(-2.0 - 3.3310997848497e-32j)",
+   "z_from_x": "(-0.25 + 0.0j)",
+   "relative_error_sigma": "1.13e-29",
+   "relative_error_pi": "1.02e-26"
+  },
+  "1/16": {
+   "tau": "(0.0 + 0.316227766017j)",
+   "x": "(16.9442719099992 + 0.0j)",
+   "z_from_x": "(0.0625 + 0.0j)",
+   "relative_error_sigma": "3.75e-28",
+   "relative_error_pi": "3.46e-30"
+  },
+  "generic": {
+   "tau": "(0.137 + 0.61j)",
+   "x": "(35.3981071174073 - 34.6536595133986j)",
+   "z_from_x": "(0.0144338923938 + 0.0145292811775j)",
+   "relative_error_sigma": "1.46e-30",
+   "relative_error_pi": "1.21e-30"
+  }
+ },
+ "verdict": "INOSE_MODEL_M10_PASS(90)",
+ "not_claimed": [
+  "any Kodaira fibre type (ledger items 3, 10): orders only",
+  "that W_x is M_10-polarized as a proved statement: it is the reading of the pinned sources (Tier L) applied to a 10-isogenous pair; no lattice is computed from W_x here",
+  "that the Picard-Fuchs operator of W_x was computed from W_x: M7 is an identity between modular forms; the step from W_x to its period is not established here",
+  "that the pencil 1 - t P = 0 of the Laurent polynomial is birational to W_x or to a quotient of it",
+  "that the family over the cooper line z is M_10-polarized: the model lives over the x-line, which is a double cover of the z-line",
+  "anything about a candidate surface or the selector; any physical reading"
+ ],
+ "provenance": "Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_inose_model_M10_controls.py | Reviewed-by: N"
+}

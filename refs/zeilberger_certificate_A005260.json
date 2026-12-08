@@ -1,0 +1,11 @@
+{
+ "_what": "Creative-telescoping certificate for a(n) = sum_k binom(n,k)^4 (OEIS A005260). PRODUCED by Maxima's Zeilberger package under SageMath 9.5 on 2026-12-08 (command: Zeilberger(binomial(n,k)^4, k, n)). It is an untrusted input: checkers/check_s10_dps_bridge.py verifies it as a polynomial identity.",
+ "convention": "c0(n) F(n,k) + c1(n) F(n+1,k) + c2(n) F(n+2,k) = G(n,k+1) - G(n,k), with F(n,k) = binom(n,k)^4 and G(n,k) = R(n,k) F(n,k)",
+ "R_numerator": "-(k**4*(n+1)*(75*n**6-260*k*n**5+725*n**5+374*k**2*n**4-2056*k*n**4+2885*n**4-276*k**3*n**3+2314*k**2*n**3-6420*k*n**3+6045*n**3+104*k**4*n**2-1244*k**3*n**2+5298*k**2*n**2-9892*k*n**2+7030*n**2-16*k**5*n+298*k**4*n-1844*k**3*n+5322*k**2*n-7520*k*n+4300*n-20*k**5+210*k**4-900*k**3+1980*k**2-2256*k+1080))",
+ "R_denominator": "(n-k+1)**4*(n-k+2)**4",
+ "c": [
+  "-4*(n+1)*(4*n+3)*(4*n+5)",
+  "-2*(2*n+3)*(3*n**2+9*n+7)",
+  "(n+2)**3"
+ ]
+}

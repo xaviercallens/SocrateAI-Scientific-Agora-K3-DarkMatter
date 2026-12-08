@@ -1,0 +1,126 @@
+{
+ "_what": "Level-10 data transcribed from arXiv:2408.02994v1 (Doran, Pioline, Schimannek), read on page images on 2026-12-08 (the text layer scrambles displayed formulas). Printed page numbers equal PDF page numbers. Nothing here is trusted by a checker before it is recomputed.",
+ "source": {
+  "arxiv": "2408.02994v1",
+  "title": "Enumerative geometry and modularity in two-modulus K3-fibered Calabi-Yau threefolds",
+  "authors": "Charles Doran, Boris Pioline, Thorsten Schimannek",
+  "date": "2024-08-06",
+  "pdf_sha256": "bc5f8db3d4aef771727bfb6874ecf61cf5f116fab0070f368072baac886b0fdd",
+  "pinned_at": "SocrateAI-Scientific-Agora-LeanMaster papers/foundations/2408_02994.pdf (branch papers/foundations-2408-02994-2026-12-08, PR #23)"
+ },
+ "A8": {
+  "page": 48,
+  "formula": "c10(d) = sum_{j=0}^{d} sum_{l=0}^{j} binom(j,l)^4 * binom(j, 2j-d)",
+  "printed_terms": [
+   1,
+   2,
+   20,
+   200,
+   2320,
+   28984,
+   381128
+  ]
+ },
+ "A1_m5": {
+  "page": 47,
+  "printed_terms": [
+   1,
+   6,
+   114,
+   2940,
+   87570,
+   2835756
+  ],
+  "note": "c5(d), fundamental period of the M_5 family; used only as a negative control (degree 10 is not level 10)"
+ },
+ "C3": {
+  "page": 53,
+  "formula": "E2^(m)(tau) := E2(tau) - m*E2(m*tau), E2(tau) := 1 - 24*sum_{n>=1} n q^n/(1-q^n)"
+ },
+ "C64": {
+  "page": 60,
+  "formula": "E2^(10,+)(tau) := E2^(10)(tau) - 5*E2^(2)(5 tau) - 2*E2^(5)(2 tau)",
+  "as_E2_dtau_coefficients_under_C3": {
+   "1": 1,
+   "2": -2,
+   "5": -5,
+   "10": 10
+  }
+ },
+ "C66": {
+  "page": 60,
+  "name": "J10, Hauptmodul of Gamma_0(10), McKay-Thompson class 10E",
+  "eta_exponents_of_J10_plus_1": {
+   "1": -1,
+   "2": 1,
+   "5": 5,
+   "10": -5
+  },
+  "printed_q_coefficients": {
+   "-1": 1,
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": -2,
+   "5": -1,
+   "6": 0,
+   "7": -4,
+   "8": -2,
+   "9": 5
+  }
+ },
+ "C68": {
+  "page": 60,
+  "name": "J10^+, Hauptmodul of Gamma_0(10)^+ (Fricke), McKay-Thompson class 10D",
+  "eta_exponents_of_J10plus_plus_1": {
+   "1": -6,
+   "2": 6,
+   "5": 6,
+   "10": -6
+  },
+  "printed_relation": "J10^+ = J10 + 20/(J10 - 3) + 5",
+  "printed_q_coefficients": {
+   "-1": 1,
+   "0": 5,
+   "1": 21,
+   "2": 62,
+   "3": 162,
+   "4": 378
+  }
+ },
+ "C69": {
+  "page": 60,
+  "statement": "f10(J10^+(tau)) = sum_{d>=0} c10(d) (J10^+(tau))^(-d) = -(1/12)(E2^(10) - 5 E2^(2)(5 tau) + 2 E2^(5)(2 tau))",
+  "as_E2_dtau_coefficients_under_C3": {
+   "1": "-1/12",
+   "2": "-1/6",
+   "5": "5/12",
+   "10": "5/6"
+  },
+  "printed_q_coefficients": {
+   "0": 1,
+   "1": 2,
+   "2": 10,
+   "3": 8,
+   "4": 26,
+   "5": 2
+  }
+ },
+ "table6": {
+  "page": 16,
+  "m_values_listed": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ],
+  "m10_listed": false,
+  "eq_3_1": "m in {1, 2, 3, 4, 5, 6, 7, 8, 9, 11}"
+ }
+}

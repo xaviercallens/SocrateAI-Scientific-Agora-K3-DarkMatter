@@ -1,0 +1,371 @@
+{
+ "certificate": "S10_NEWTON_POLYTOPE",
+ "checker": "check_s10_newton_polytope.py",
+ "date": "2026-12-08",
+ "tier": "B",
+ "status": "record, not a gate",
+ "laurent_polynomial": "(1+x)(1+y)(1+z)(1 + 1/(xyz))",
+ "exponent_vectors": [
+  [
+   -1,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   -1,
+   0
+  ],
+  [
+   -1,
+   0,
+   -1
+  ],
+  [
+   -1,
+   0,
+   0
+  ],
+  [
+   0,
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1,
+   0
+  ],
+  [
+   0,
+   0,
+   -1
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "delta": {
+  "vertices": [
+   [
+    -1,
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -1,
+    0
+   ],
+   [
+    -1,
+    0,
+    -1
+   ],
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "f_vector": [
+   14,
+   24,
+   12
+  ],
+  "facet_vertex_counts": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "lattice_points": 15,
+  "interior_lattice_points": 1,
+  "lattice_points_interior_to_facets": 0,
+  "lattice_points_interior_to_edges": 0,
+  "reflexive": true
+ },
+ "polar": {
+  "vertices": [
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    -1,
+    0,
+    1
+   ],
+   [
+    -1,
+    1,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    -1,
+    1
+   ],
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    -1
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "f_vector": [
+   12,
+   24,
+   14
+  ],
+  "facet_vertex_counts": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "lattice_points": 13,
+  "interior_lattice_points": 1,
+  "lattice_points_interior_to_facets": 0,
+  "lattice_points_interior_to_edges": 0,
+  "reflexive": true,
+  "polar_of_polar_is_delta": true
+ },
+ "linear_system_parameters": {
+  "coefficients": 15,
+  "minus_torus_and_scale": 11,
+  "note": "the pencil 1 - t P = 0 is one line in this linear system"
+ },
+ "every_monomial_of_P_is_a_lattice_point_and_conversely": true,
+ "sage_leg": {
+  "reflexive": true,
+  "nvertices": 14,
+  "npoints": 15,
+  "polar_nvertices": 12,
+  "polar_npoints": 13,
+  "normal_form": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    -1,
+    1,
+    1
+   ],
+   [
+    2,
+    -1,
+    -1
+   ],
+   [
+    1,
+    0,
+    -1
+   ],
+   [
+    1,
+    -1,
+    0
+   ],
+   [
+    -1,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    1
+   ],
+   [
+    -2,
+    1,
+    1
+   ],
+   [
+    1,
+    -1,
+    -1
+   ],
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "index": 2355,
+  "database_entry_same_normal_form": true,
+  "database_size": 4319,
+  "version": "SageMath version 9.5, Release Date: 2022-01-30"
+ },
+ "verdict": "S10_NEWTON_POLYTOPE_REFLEXIVE",
+ "not_claimed": [
+  "the Picard rank or the transcendental lattice of the members of the pencil",
+  "that the pencil is M_10-polarized",
+  "that Sage's index is the numbering of any other table of the Kreuzer-Skarke list",
+  "any Kodaira reading; any physical reading; anything about the selector"
+ ],
+ "provenance": "Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_s10_newton_polytope_controls.py | Reviewed-by: N"
+}

@@ -497,6 +497,13 @@ python3 checkers/check_certified_monodromy_L2.py --family cooper_s10  # ~30 s: s
 python3 checkers/test_certified_monodromy_L2_controls.py     # ~70 s: scrambled operator refused; every rigorous helper is a real bound
 python3 checkers/check_inose_model_M7.py                      # ~15 s: explicit M_7 Inose/CDLW model over z; sigma^2-4pi zeros = W_7 fixed points + CM points
 python3 checkers/test_inose_model_M7_controls.py              # 7 controls (scrambled z refused; level 5 does not fit; wrong pole order fails)
+python3 checkers/check_s10_dps_bridge.py                      # ~10 s: cooper_s10 <-> DPS 2408.02994 (A.8)/(C.68)/(C.69); z = u(1+u), u = 1/J10+; PASS(80)
+python3 checkers/test_s10_dps_bridge_controls.py              # 15 controls (M_5 sequence, wrong substitutions/maps, tampered certificate must fail)
+python3 checkers/check_s10_newton_polytope.py                 # Newton polytope of the s10 Laurent polynomial: reflexive; Sage leg optional
+python3 checkers/test_s10_newton_polytope_controls.py         # 7 controls (2*Delta, cube, pushed vertex, coplanar must fail)
+python3 checkers/check_inose_model_M10.py                     # ~15 s: explicit Inose-Weierstrass model over the J10+ line; orders only; PASS(90)
+python3 checkers/test_inose_model_M10_controls.py             # 15 controls incl. the level-7 positive control against INOSE_MODEL_M7.json
+python3 scripts/render_cooper_s10_k3_audit.py --check         # docs/COOPER_S10_K3_AUDIT.md matches the three certificates
 python3 checkers/check_inose_fibration_multiplicities.py      # ~10 s: KS J9 equation (transcription verified) -> Inose K3; orders {10,10,2,1,1} at both loci
 python3 checkers/test_inose_fibration_multiplicities_controls.py # 7 controls (transcription errors refused; exceptional set discriminating)
 python3 checkers/check_lean_attestations_rankjump.py --verify-source-files # overlay lattice_tier from kernel statements; A7 skipped if the producer worktree is absent
