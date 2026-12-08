@@ -1,5 +1,12 @@
 # Sélection K3 : proposition v2, après revue de littérature
 
+> **REMPLACÉE le 2026-12-08 par `briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md`. Ne rien coller depuis ce fichier.**
+> Deux relectures adverses (`briefs/STREAM2_SELECTOR_REDTEAM_A_2026_12_08.md`, `…_REDTEAM_B_2026_12_08.md`) y ont trouvé
+> cinq défauts bloquants : le bloc du §2 redéfinit le sélecteur AM-10 et supprime « not corroboration » ; le bloc du §3
+> contredit le niveau 2 décidé le 2026-12-07 ; « 71 papers » au §5 est un nombre tapé et faux ; dans le protocole P-ID
+> du §4, le contrôle d'aveuglement échouerait là où il doit réussir et un contrôle négatif ne peut pas échouer.
+> Ce fichier est conservé tel quel comme trace.
+
 **Date :** 2026-12-08 · **Pour :** T0 (Xavier) · **Statut :** proposition. Elle ne modifie ni `SELECTOR.md`, ni C6, ni le
 ledger. Rien n'est calculé ni lancé.
 **Demande :** « continue sur la selection K3 avec litterature review et fait des boucles pour ameliore la proposition »

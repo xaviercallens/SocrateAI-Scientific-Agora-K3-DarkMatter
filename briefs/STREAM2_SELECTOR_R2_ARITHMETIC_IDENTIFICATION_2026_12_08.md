@@ -1,5 +1,22 @@
 # R2 — Un contrôle d'identification arithmétique qui tourne à l'identique sur les deux bras (X₃, X₄)
 
+> **Note datée, 2026-12-08, même jour (corrections en bande après relecture adverse ; détail et dérivations dans
+> `briefs/STREAM2_SELECTOR_REDTEAM_B_2026_12_08.md`).** Le protocole du §3 ne doit pas être exécuté tel qu'écrit.
+> 1. **§3.3, affirmation de conception.** S_p est la trace de Frobenius sur le complément du réseau trivial, soit la
+>    trace transcendante **plus** p fois la trace sur le groupe de Mordell–Weil géométrique tensorisé par ℚ. Elle n'égale
+>    la trace transcendante que si le rang de Mordell–Weil **géométrique** est nul ; la finitude sur ℚ(t) ne suffit pas.
+> 2. **Contrôle B1.** Les surfaces proposées ont un rang de Mordell–Weil géométrique non nul : B1 échouerait là où le
+>    texte annonce qu'il réussit.
+> 3. **Contrôle N4, bras X₄.** Une tordue quadratique du modèle B4 réussit R4 ; le contrôle ne peut pas échouer.
+> 4. **Règle R1.** Sur les six modèles de bras, elle tient par une identité de symétrie valable aussi pour des surfaces
+>    sans multiplication complexe : elle ne peut pas échouer et ne porte aucune information.
+> 5. **Règles R3 et R5, contrôles N1 et N3.** Résultat forcé d'avance (voir le rapport, F4, F5, F6, F14).
+> 6. **§3.7, écart G4.** Faux : les deux fibres supplémentaires du modèle A4 sont en t = ±1, points rationnels.
+>    **§3.2 :** les modèles A3 et B3 sont la même équation, à un changement de variables près.
+> 7. **§2.4, « ne distingue pas ».** L'Observation 18 de Schütt n'imprime que −3 contre −27, « a priori », et dit qu'une
+>    seule petite valeur peut fixer d. Les valeurs −12, −16 et −64 sont une lecture (C) d'une autre source.
+> Ces sept points sont ceux du relecteur ; le coordinateur a revérifié à la main les points 4 et 6 seulement.
+
 **Date :** 2026-12-08 · **Pour :** T0 (Xavier) · **Nature :** paquet de LECTURE et de CONCEPTION. Aucun calcul n'a été lancé,
 aucun dépôt modifié, rien n'est attaché à une observable. Les énoncés sont de tier **L** (imprimé dans une source lue,
 citée avec lignes) ou **C** (ma lecture ou ma conception, non vérifiée par un checker).

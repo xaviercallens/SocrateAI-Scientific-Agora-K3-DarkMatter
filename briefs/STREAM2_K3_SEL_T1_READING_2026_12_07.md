@@ -5,7 +5,8 @@
 >    s'applique pas quand les deux K3 sont attractives : « there is no moduli fluctuation fields » dans ce cas
 >    (arXiv:2012.01111v3, l. 1887–1890). Il ne porte donc pas sur les candidats du programme.
 > 2. **« Le plus proche » (§3).** Après lecture de Berglund–Mayr (hep-th/0504058v2), la chaîne imprimée la plus proche
->    passe par un préfacteur d'instanton ; elle remplace Moore (3.107) et se rompt à trois maillons (R3 §A3).
+>    passe par un préfacteur d'instanton ; elle remplace Moore (3.107). Dans le tableau de R3 §A3, les maillons 5, 6 et 9
+>    sont absents, le maillon 7 est imprimé négatif (vides instables) et le maillon 8 n'est imprimé que comme possibilité.
 > 3. **La « réf. [26] »** citée sans identifiant est arXiv:2503.19428 ; lue par R3, sans effet sur le verdict.
 > Le verdict « aucun trouvé » est inchangé.
 
