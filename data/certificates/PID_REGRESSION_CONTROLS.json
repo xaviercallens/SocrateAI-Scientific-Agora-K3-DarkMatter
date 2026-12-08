@@ -1,10 +1,24 @@
 {
  "certificate": "PID_REGRESSION_CONTROLS",
  "checker": "checkers/check_pid_regression.py",
- "checker_version": "1.0.0",
- "checker_sha256": "0dbf3b9445a107bb5f67bf35d78ade17be79519529ca3139b8c080a50e8b8473",
+ "checker_version": "1.1.0",
+ "checker_sha256": "6ed3c5806bf440c112991087893e5617df665669de96e04d298c5f80c8133481",
+ "controls_suite": "checkers/test_pid_regression_controls.py",
+ "controls_suite_sha256": "63e8ccfc3f78cc39cbef2f35181caebe6a0eddc2558623e1c6529ca5fc32decd",
  "date": "2026-12-08",
  "protocol": "briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_1_2026_12_08.md",
+ "protocol_date": "2026-12-08",
+ "environment": {
+  "python": "3.10.12",
+  "sympy": "1.14.0",
+  "note": "the equations of this certificate are written by sympy.factor: another sympy may print them in another order"
+ },
+ "not_compared_by_check": [
+  "date",
+  "arm_gate",
+  "arm_gate_if_arms_were_requested_today",
+  "environment"
+ ],
  "tier": "B",
  "tier_note": "B (computed here) for the counts and the rule outcomes on the controls; the identification of each derived control equation with a surface of the literature is a reading (C)",
  "status": "CONTROLS ONLY. Non-regression test of an equation reader and of a point counter, run on surfaces that are not candidates. Nothing was read, counted or evaluated on a model of X3 or X4. The arm mode is gated and has not run.",
@@ -21,36 +35,49 @@
   "reasons": [
    "--arms was not given",
    "the stored lines were not compared with the source text layers (--verify-source)",
-   "SELECTOR.md declares itself a draft (6 marker(s): title_not_yet_frozen, status_line_draft, not_frozen_sentence, no_tag_exists, stays_a_draft, footer_freeze_N)",
-   "SELECTOR.md does not state 'freeze Y'",
+   "SELECTOR.md declares itself a draft (8 marker(s): title_not_frozen, status_line_draft, not_frozen, no_tag, stays_a_draft, freeze_N, reading_of_this_text_N, still_open_item)",
+   "SELECTOR.md: the footer does not state 'reading of this text Y'",
+   "SELECTOR.md: the footer does not state 'freeze Y'",
    "no --selector-tag: the freeze is T0's git tag on SELECTOR.md"
   ],
   "draft_markers_found": [
-   "title_not_yet_frozen",
+   "title_not_frozen",
    "status_line_draft",
-   "not_frozen_sentence",
-   "no_tag_exists",
+   "not_frozen",
+   "no_tag",
    "stays_a_draft",
-   "footer_freeze_N"
+   "freeze_N",
+   "reading_of_this_text_N",
+   "still_open_item"
   ],
+  "selector_file": "SELECTOR.md",
   "selector_sha256": "e8628013603580f3da29a3dcdddd94ac24603b99408a2aa26459fc13edf7a755",
+  "tag": null,
+  "tag_commit": null,
   "asked_with": "arms_requested = False, stored lines not compared, no tag (default mode)"
  },
  "arm_gate_if_arms_were_requested_today": {
   "allowed": false,
   "reasons": [
-   "SELECTOR.md declares itself a draft (6 marker(s): title_not_yet_frozen, status_line_draft, not_frozen_sentence, no_tag_exists, stays_a_draft, footer_freeze_N)",
-   "SELECTOR.md does not state 'freeze Y'",
+   "SELECTOR.md declares itself a draft (8 marker(s): title_not_frozen, status_line_draft, not_frozen, no_tag, stays_a_draft, freeze_N, reading_of_this_text_N, still_open_item)",
+   "SELECTOR.md: the footer does not state 'reading of this text Y'",
+   "SELECTOR.md: the footer does not state 'freeze Y'",
    "no --selector-tag: the freeze is T0's git tag on SELECTOR.md"
   ],
   "draft_markers_found": [
-   "title_not_yet_frozen",
+   "title_not_frozen",
    "status_line_draft",
-   "not_frozen_sentence",
-   "no_tag_exists",
+   "not_frozen",
+   "no_tag",
    "stays_a_draft",
-   "footer_freeze_N"
+   "freeze_N",
+   "reading_of_this_text_N",
+   "still_open_item"
   ],
+  "selector_file": "SELECTOR.md",
+  "selector_sha256": "e8628013603580f3da29a3dcdddd94ac24603b99408a2aa26459fc13edf7a755",
+  "tag": null,
+  "tag_commit": null,
   "asked_with": "arms_requested = True, stored lines taken as verbatim, no tag; the gate function only, nothing is run"
  },
  "arms": {
@@ -59,6 +86,7 @@
    "pair_key": "not_run_before_tag",
    "checker_sha": "not_run_before_tag",
    "candidate_inputs": "not_run_before_tag",
+   "verdict": "not_run_before_tag",
    "verdicts": "not_run_before_tag",
    "S_p": "not_run_before_tag",
    "equation_parsed": "not_run_before_tag"
@@ -68,6 +96,7 @@
    "pair_key": "not_run_before_tag",
    "checker_sha": "not_run_before_tag",
    "candidate_inputs": "not_run_before_tag",
+   "verdict": "not_run_before_tag",
    "verdicts": "not_run_before_tag",
    "S_p": "not_run_before_tag",
    "equation_parsed": "not_run_before_tag"
@@ -1757,13 +1786,26 @@
     }
    }
   },
+  "floors": {
+   "tolerance_split_primes_lost": 5,
+   "RA": {
+    "Q(sqrt(-3))": 16,
+    "Q(i)": 16
+   },
+   "RB": {
+    "Q(sqrt(-3))": 14,
+    "Q(i)": 14
+   }
+  },
   "rules": {
    "K27|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -1813,6 +1855,7 @@
      "199": 15
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -1823,6 +1866,7 @@
      ],
      "designated": "(0,0)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 3,
@@ -1835,9 +1879,11 @@
    "K12|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -1887,6 +1933,7 @@
      "199": 2
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -1897,6 +1944,7 @@
      ],
      "designated": "(2,0)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 2,
@@ -1909,9 +1957,11 @@
    "E1|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 9,
+     "floor": 16,
      "first_fail": 7,
      "pass_primes": [
       13,
@@ -1927,6 +1977,7 @@
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       7,
@@ -1935,6 +1986,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -1947,9 +1999,11 @@
    "E1m|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -1999,6 +2053,7 @@
      "199": 2
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -2009,6 +2064,7 @@
      ],
      "designated": "(2,0)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 2,
@@ -2021,9 +2077,11 @@
    "E1m3|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -2073,6 +2131,7 @@
      "199": 15
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -2083,6 +2142,7 @@
      ],
      "designated": "(2,1)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 1,
@@ -2095,9 +2155,11 @@
    "E1m4|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -2147,6 +2209,7 @@
      "199": 15
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -2157,6 +2220,7 @@
      ],
      "designated": "(0,0)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 3,
@@ -2169,9 +2233,11 @@
    "E1m36|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       7,
@@ -2221,6 +2287,7 @@
      "199": 13
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       7,
@@ -2231,6 +2298,7 @@
      ],
      "designated": "(0,1)",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 1,
@@ -2243,9 +2311,11 @@
    "K12x-1|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 9,
+     "floor": 16,
      "first_fail": 7,
      "pass_primes": [
       13,
@@ -2261,6 +2331,7 @@
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       7,
@@ -2269,6 +2340,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2281,9 +2353,11 @@
    "NC1|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 1,
+     "floor": 16,
      "first_fail": 7,
      "pass_primes": [
       163
@@ -2291,6 +2365,7 @@
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       7,
@@ -2299,6 +2374,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2311,9 +2387,11 @@
    "NC2|3": {
     "side": "Q(sqrt(-3))",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 1,
+     "floor": 16,
      "first_fail": 13,
      "pass_primes": [
       7
@@ -2321,6 +2399,7 @@
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       7,
@@ -2329,6 +2408,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2341,9 +2421,11 @@
    "K16|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       5,
@@ -2393,6 +2475,7 @@
      "197": 14
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       5,
@@ -2403,6 +2486,7 @@
      ],
      "designated": "e=1",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 2,
@@ -2415,9 +2499,11 @@
    "K16x2|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "pass",
      "pass": true,
      "n_split": 21,
      "n_pass": 21,
+     "floor": 16,
      "first_fail": null,
      "pass_primes": [
       5,
@@ -2467,6 +2553,7 @@
      "197": 1
     },
     "RB": {
+     "status": "pass",
      "pass": true,
      "calibration_primes": [
       5,
@@ -2477,6 +2564,7 @@
      ],
      "designated": "e=2",
      "n_predicted": 19,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": 1,
@@ -2489,9 +2577,11 @@
    "NC3|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 1,
+     "floor": 16,
      "first_fail": 5,
      "pass_primes": [
       17
@@ -2499,6 +2589,7 @@
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       5,
@@ -2507,6 +2598,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2519,14 +2611,17 @@
    "NC2|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 0,
+     "floor": 16,
      "first_fail": 5,
      "pass_primes": []
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       5,
@@ -2535,6 +2630,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2547,14 +2643,17 @@
    "NC4|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 0,
+     "floor": 16,
      "first_fail": 5,
      "pass_primes": []
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       5,
@@ -2563,6 +2662,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -2575,14 +2675,17 @@
    "NC4x4|4": {
     "side": "Q(i)",
     "RA": {
+     "status": "fail",
      "pass": false,
      "n_split": 21,
      "n_pass": 0,
+     "floor": 16,
      "first_fail": 5,
      "pass_primes": []
     },
     "n_p": null,
     "RB": {
+     "status": "fail",
      "pass": false,
      "calibration_primes": [
       5,
@@ -2591,6 +2694,7 @@
      "matching_at_calibration": [],
      "designated": null,
      "n_predicted": 0,
+     "floor": 14,
      "mismatch_primes": []
     },
     "g": null,
@@ -3133,7 +3237,7 @@
    {
     "id": "G0-EQ",
     "what": "gate G0 as an equality test, on stand-ins that are not candidates (a6 slot: E1m as the registered record; a4 slot: NC4)",
-    "expected": "accepts the registered equation and its multiples by a rational square in the slot; refuses the rest",
+    "expected": "square form: accepts the registered equation and its multiples by a rational square in the slot, refuses the rest, and three models are refused by one clause each; exact form: accepts the registered ratio only",
     "observed": {
      "E1m vs E1m_as_X3": {
       "pass": true,
@@ -3225,181 +3329,450 @@
       "reasons": [
        "the ratio 2 in a4 is not a non-zero rational square"
       ]
+     },
+     "NC4 after y -> y + t x (a1 = 2t, a2 = -t^2: same c4, c6, Delta, same a4) vs NC4_as_X4": {
+      "pass": false,
+      "expected": false,
+      "ratio": "1",
+      "reasons": [
+       "a1 differs from the registered coefficient",
+       "a2 differs from the registered coefficient"
+      ],
+      "expected_reasons": [
+       "a1 differs from the registered coefficient",
+       "a2 differs from the registered coefficient"
+      ]
+     },
+     "y^2 = x^3 + t^4 (t + 2)^3 (same orders, same degree, not proportional) vs E1m_as_X3": {
+      "pass": false,
+      "expected": false,
+      "ratio": "1",
+      "reasons": [
+       "a6 is not a multiple of the registered coefficient"
+      ],
+      "expected_reasons": [
+       "a6 is not a multiple of the registered coefficient"
+      ]
+     },
+     "E1m with a6 times 4 vs a record with a6 times 3 (ratio 4/3)": {
+      "pass": false,
+      "expected": false,
+      "ratio": "4/3",
+      "reasons": [
+       "the ratio 4/3 in a6 is not a non-zero rational square"
+      ],
+      "expected_reasons": [
+       "the ratio 4/3 in a6 is not a non-zero rational square"
+      ]
+     },
+     "exact ratio 1: E1m vs E1m_as_X3": {
+      "pass": true,
+      "expected": true,
+      "ratio": "1",
+      "reasons": []
+     },
+     "exact ratio 1: E1m4 (a square multiple) vs E1m_as_X3": {
+      "pass": false,
+      "expected": false,
+      "ratio": "4",
+      "reasons": [
+       "the ratio 4 in a6 is not the registered 1"
+      ],
+      "expected_reasons": [
+       "the ratio 4 in a6 is not the registered 1"
+      ]
+     },
+     "exact ratio 9: E1m3 vs E1m_as_X3": {
+      "pass": true,
+      "expected": true,
+      "ratio": "9",
+      "reasons": []
+     },
+     "exact ratio 9: E1m36 vs E1m_as_X3": {
+      "pass": false,
+      "expected": false,
+      "ratio": "36",
+      "reasons": [
+       "the ratio 36 in a6 is not the registered 9"
+      ],
+      "expected_reasons": [
+       "the ratio 36 in a6 is not the registered 9"
+      ]
      }
     },
     "conform": true,
-    "can_fail_because": "the slot comparison or the square test are wrong. It cannot test H1, and against the arm records it accepts no non-candidate"
+    "can_fail_because": "the slot comparison, the comparison outside the slot, the proportionality test or the square test are wrong. It cannot test H1, and against the arm records it accepts no non-candidate"
    },
    {
     "id": "DRY-RUN",
-    "what": "the pair code of the arm mode (`run_pair`) on two stand-ins: E1m with a6 -> 9 a6, NC4 with a4 -> 4 a4 and its family line",
-    "expected": "E1m: G0, RA, RB pass, counts equal to those of E1m and E1m3; NC4: G0 passes, RA and RB fail, the family line with delta = 4 is the built twist, delta = 2 is refused by G0",
+    "what": "the arm code (`_run_records`, through `run_standins`) on two stand-ins: E1m with a6 -> 9 a6, NC4 with a4 -> 4 a4 and its family line",
+    "expected": "E1m: G0, RA, RB pass, verdict passed, counts equal to those of E1m and E1m3 at the common primes; NC4: G0 passes, RA and RB fail, verdict failed, the family line with delta = 4 is the built twist, delta = 2 is refused by the square clause of G0; exit code 1",
     "observed": {
-     "E1m_as_X3": {
-      "verdicts": {
-       "G0": true,
-       "RA": true,
-       "RB": true
+     "verdict": {
+      "E1m_as_X3": "passed",
+      "NC4_as_X4": "failed"
+     },
+     "verdict_reasons": {
+      "E1m_as_X3": [],
+      "NC4_as_X4": [
+       "RA fails",
+       "RB fails"
+      ]
+     },
+     "verdicts": {
+      "E1m_as_X3": {
+       "G0": "pass",
+       "RA": "pass",
+       "RB": "pass"
       },
-      "record_RC": {
+      "NC4_as_X4": {
+       "G0": "pass",
+       "RA": "fail",
+       "RB": "fail"
+      }
+     },
+     "record_RC": {
+      "E1m_as_X3": {
        "g": [
         2,
         1
        ],
        "reading": "S08 Observation 18, per model: N divides g, under H0-H3 of the protocol. A record."
       },
-      "primes": [
-       5,
-       7,
-       11,
-       13,
-       17,
-       19,
-       23,
-       29,
-       31,
-       37,
-       41,
-       43,
-       47,
-       53,
-       59,
-       61,
-       67,
-       71,
-       73,
-       79,
-       83,
-       89,
-       97,
-       101,
-       103,
-       107,
-       109,
-       113,
-       127,
-       131,
-       137,
-       139,
-       149,
-       151,
-       157,
-       163,
-       167,
-       173,
-       179,
-       181,
-       191,
-       193,
-       197,
-       199
-      ]
-     },
-     "NC4_as_X4": {
-      "verdicts": {
-       "G0": true,
-       "RA": false,
-       "RB": false
-      },
-      "record_RC": {
+      "NC4_as_X4": {
        "g": [
         null,
         null
        ],
        "reading": "S08 Observation 18, per model: N divides g, under H0-H3 of the protocol. A record."
-      },
-      "family_line_reread": {
-       "equal_to_built_twist": true,
-       "note": "a re-reading of the printed family line, not a new test"
-      },
-      "refused_twist": {
-       "delta": 2,
-       "G0": {
-        "pass": false,
-        "ratio": "2",
-        "signature": [
-         [
-          2,
-          "inf",
-          6
-         ],
-         [
-          2,
-          "inf",
-          6
-         ],
-         [
-          2,
-          "inf",
-          6
-         ],
-         [
-          2,
-          "inf",
-          6
-         ]
-        ],
-        "reasons": [
-         "the ratio 2 in a4 is not a non-zero rational square"
-        ]
+      }
+     },
+     "arm_controls": {
+      "E1m_as_X3": {
+       "family_line_reread": {
+        "NOT APPLICABLE": "stand-in for a record without a printed family line"
+       },
+       "refused_twist": {
+        "NOT APPLICABLE": "stand-in for a record without a printed family line"
        }
       },
-      "primes": [
+      "NC4_as_X4": {
+       "family_line_reread": {
+        "expected": "the printed family line, read with the registered parameter, is the built twist",
+        "equal_to_built_twist": true,
+        "conform": true,
+        "note": "a re-reading of the printed family line, not a new test"
+       },
+       "refused_twist": {
+        "delta": 2,
+        "expected": "G0 refuses it, by its square clause and by nothing else",
+        "G0": {
+         "pass": false,
+         "ratio": "2",
+         "signature": [
+          [
+           2,
+           "inf",
+           6
+          ],
+          [
+           2,
+           "inf",
+           6
+          ],
+          [
+           2,
+           "inf",
+           6
+          ],
+          [
+           2,
+           "inf",
+           6
+          ]
+         ],
+         "reasons": [
+          "the ratio 2 in a4 is not a non-zero rational square"
+         ]
+        },
+        "conform": true
+       }
+      }
+     },
+     "primes": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149,
+      151,
+      157,
+      163,
+      167,
+      173,
+      179,
+      181,
+      191,
+      193,
+      197,
+      199
+     ],
+     "excluded": [
+      23
+     ],
+     "pairing_labels": {
+      "verdict of G0": "shared",
+      "verdict of RA": "differs, uses further inputs (equation, model over Q, twist)",
+      "verdict of RB": "differs, uses further inputs (equation, model over Q, twist)",
+      "verdict of the arm": "differs, uses further inputs (equation, model over Q, twist)",
+      "family_line_reread": "NOT APPLICABLE on E1m_as_X3: stand-in for a record without a printed family line (stated reason, to be accepted by T0; until then not cited as a result about the selected surface)",
+      "refused_twist": "NOT APPLICABLE on E1m_as_X3: stand-in for a record without a printed family line (stated reason, to be accepted by T0; until then not cited as a result about the selected surface)",
+      "K, d_K, split / inert partition, twist type, size of the character list": "differs, function of T only",
+      "S_p, designated label, g of each twist": "differs, uses further inputs (model over Q, twist, fibration); never read as a datum of the surface",
+      "signature (orders per place)": "differs, uses further inputs (choice of fibration)"
+     },
+     "exit_code": 1
+    },
+    "conform": true,
+    "can_fail_because": "the arm code differs from the control code path, or its verdict does not follow the rules"
+   },
+   {
+    "id": "FILTER-C4C6",
+    "what": "prime filter on a synthetic model (NC5) built so that an order of c4 changes at a prime where no order of Delta does",
+    "expected": "at least one prime is excluded although the orders of Delta are unchanged there",
+    "observed": {
+     "signature": [
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       2,
+       4
+      ],
+      [
+       3,
        5,
-       7,
-       11,
-       13,
-       17,
-       19,
-       29,
-       31,
-       37,
-       41,
-       43,
-       47,
-       53,
-       59,
-       61,
-       67,
-       71,
-       73,
-       79,
-       83,
-       89,
-       97,
-       101,
-       103,
-       107,
-       109,
-       113,
-       127,
-       131,
-       137,
-       139,
-       149,
-       151,
-       157,
-       163,
-       167,
-       173,
-       179,
-       181,
-       191,
-       193,
-       197,
-       199
+       9
+      ]
+     ],
+     "excluded": [
+      5,
+      23,
+      43
+     ],
+     "excluded_by_the_orders_of_Delta_alone": [
+      23,
+      43
+     ],
+     "excluded_by_c4_or_c6_only": [
+      5
+     ],
+     "signature_there": {
+      "5": [
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1
+       ],
+       [
+        3,
+        2,
+        4
+       ],
+       [
+        3,
+        5,
+        9
+       ]
       ]
      }
     },
     "conform": true,
-    "can_fail_because": "the pair code differs from the control code path"
+    "can_fail_because": "the filter would compare the orders of Delta only"
+   },
+   {
+    "id": "FLOORS",
+    "what": "the registered tolerance (at most 5 split primes of the range lost) against the tables and against the control surfaces",
+    "expected": "any two labels of a side differ at more predicted primes than the tolerance; no control surface loses more split primes than the tolerance",
+    "observed": {
+     "tolerance": 5,
+     "tables": {
+      "Q(sqrt(-3))": {
+       "n_split_in_range": 21,
+       "n_predicted_in_range": 19,
+       "RA_floor": 16,
+       "RB_floor": 14,
+       "min_number_of_predicted_primes_where_two_labels_differ": 13,
+       "closest_pair": "(0,0) / (0,1)"
+      },
+      "Q(i)": {
+       "n_split_in_range": 21,
+       "n_predicted_in_range": 19,
+       "RA_floor": 16,
+       "RB_floor": 14,
+       "min_number_of_predicted_primes_where_two_labels_differ": 10,
+       "closest_pair": "e=1 / e=6"
+      }
+     },
+     "split_primes_lost_by_control": {
+      "K27|3": 0,
+      "K12|3": 0,
+      "E1|3": 0,
+      "E1m|3": 0,
+      "E1m3|3": 0,
+      "E1m4|3": 0,
+      "E1m36|3": 0,
+      "K12x-1|3": 0,
+      "NC1|3": 0,
+      "NC2|3": 0,
+      "K16|4": 0,
+      "K16x2|4": 0,
+      "NC3|4": 0,
+      "NC2|4": 0,
+      "NC4|4": 0,
+      "NC4x4|4": 0
+     },
+     "max_lost_by_a_control": 0
+    },
+    "conform": true,
+    "can_fail_because": "two labels would agree on so many predicted primes that the tolerated loss could hide the difference; or a control would fall below the floor"
    }
   ],
   "all_controls_conform": true
  },
  "inputs": {
   "sha256": {
-   "refs/pid_printed_equations.json": "bc44b519f3e4ba66f317d6675b7af3fb82bb82864862c8fd5ea3714668c4628a"
+   "refs/pid_printed_equations.json": "57a41561a17885de6fd2fd163868e3292a0bc9a920be5bc8a75025ec4dd2d0c2"
   },
   "sources": {
    "S08": {
@@ -3421,8 +3794,9 @@
   "that the two labels (0,0) and e = 1 are the newforms of level 27 and 16 beyond the primes S05 prints (checked by the reviewer against Sage, not here)"
  ],
  "untestable_before_the_tag": [
-  "the arm branch of main and the reading of the three stored arm lines: never executed (run_arms and run_pair have run on two stand-ins only)",
+  "the reading of the three stored arm lines: never executed. The arm branch of main has run in sanitized sandbox copies only, on stand-ins (control group S); `_run_records` and `run_pair` have run on stand-ins",
   "G0 against the arm records: it accepts no non-candidate, so it has no positive control outside the arms",
+  "a stand-in that PASSES on the Q(i) side in the registered form (one slot scaled): none was found; the passing stand-in pair is on the Q(sqrt(-3)) side",
   "H1: no control at all"
  ],
  "controls": "checkers/test_pid_regression_controls.py",
