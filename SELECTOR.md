@@ -21,6 +21,35 @@ geometry", is **Tier C**.
 **Scope across families: decided, option B (AM-10, D44′).** Minimal |disc T| across {cooper_s7, cooper_s10} selects X₃ (3 < 4, no
 tie; checker `check_C6_selector_crossfamily.py`). This is a selector rule, not a score (K3_CRITERIA §4, D31′).
 
+*Dated note, 2026-12-08 (reading packages R1 and R4; nothing above is changed).* The rule is AM-10's: minimal |disc T|
+across the Tier-A register. What the word "attractor" contributes, read at the source:
+- Moore (hep-th/9807087v3; Tier L). Corollary 4.4.1: charges (p, q) that span a primitive rank-two sublattice give the
+  attractor variety S × E, with S the Shioda–Inose surface of the form 2Q_{p,q} (Q_{p,q} > 0 is his condition for a
+  solution, l. 1115–1116). Theorem 4.3.2: attractive K3 surfaces correspond one-to-one to classes of positive even
+  binary forms. He prints A/4π = √(−D) in four dimensions (eq. 3.8, supergravity approximation). This is a statement
+  about solutions of the attractor equations; the physical reading stays Tier C, as above.
+- No extremisation over charges was found in that paper (full-text search; the paper was not read cover to cover).
+  The minimisation is the program's, in two places that agree by construction: over charge forms in LeanMaster
+  (`discriminant_gap`, `smallest_black_hole`) and over the register in the rule above. AM-10 itself says nothing about
+  charges.
+- A printed statement of minimality is Vinberg's (Math. Ann. 265, 1983, p. 1; Tier L): X₃ and X₄ are the K3 surfaces
+  of Picard number 20 with the smallest discriminants, 3 and 4. Brandhorst–Zach (arXiv:2311.11766v1, abstract) call X₃
+  "Vinberg's most algebraic K3 surface". Both state the same fact, that 3 and 4 are the two smallest discriminants;
+  neither is support independent of it (reading, Tier C).
+- Characterisation theorems return each surface alone, in twin pairs (Oguiso–Zhang 1996, Theorems 3 and 4, read second
+  hand in Zhang, arXiv:math/0506612v1, Thm 3.16 and 3.15): a non-symplectic automorphism of order 3 whose fixed locus
+  consists of rational curves and isolated points, with at least 6 rational curves, gives X₃; a non-symplectic
+  involution with at least 10 fixed rational curves gives X₄ (Zhang's X₂; identification in his Remark 3.17).
+- In Dolgachev's level-1 family (Example 7.8; lattices Tier L, identification derived and not yet certified) the
+  non-ample point carries the Picard lattice of determinant 4, that is X₄.
+- No criterion read that maximises a symmetry group returns either surface (R4: the sigma-model group ℤ₂⁸:M₂₀ and,
+  second hand, Kondo's group of order 3840 sit on surfaces of form diag(4,4); Brandhorst–Hashimoto's 42 pairs, tables
+  read on image). The ℤ₃-orbifold type of sigma-model group is linked to X₃ only by a composition of three printed
+  statements (Tier C); it is an equivalence, not a maximisation.
+The sentence "The agreement is forced and is not corroboration (C6)" stands.
+Other published principles, each with what it returns and how it was read:
+`briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md` §2.
+
 ## 2. Control arm
 
 X₄ = Inose(E_i × E_i), D = −4, T = ⟨2⟩ ⊕ ⟨2⟩: cooper_s10's SEL-D pick (same certificate; it is the same surface because a singular K3
@@ -44,6 +73,26 @@ X₄ is a second V-type point (also CM, rank 20), run in parallel with X₃; it 
 design needs an observable at a CM point; ledger item 4 / F5b; the lattice-only version is vacuous). No arm is run until
 the conditions of §3, level 2, are met. Until then the only operative arm rule is AM-10's: every checker-level computation
 that uses X₃ is run on X₄ with the same protocol.
+
+**Pairing rule (outside the failure criterion of §3; levels 1 and 2 are unchanged).** It applies to certificates emitted
+after the tag. Every certificate that uses the selected surface carries the fields `arm`, `pair_key`, `checker_sha` and
+`candidate_inputs` (its declared candidate-dependent inputs), and its counterpart on the control arm (X₄ at this
+commit) is produced with the same protocol and under the same `checker_sha`. Each reported property is labelled from
+these fields. The labels are checked on what is declared; a script cannot check that a declaration is complete, and
+the choice between UNPAIRED and NOT APPLICABLE is declared, not computed.
+- *shared*: equal values on the two arms;
+- *differs, function of T only*: the Gram matrix of T is the only candidate-dependent input;
+- *differs, uses further inputs*: anything else; each further input is named (the family and its level, an explicit
+  equation, a choice of fibration, a model over ℚ, a partner surface);
+- *UNPAIRED*: the counterpart is defined and was not computed. This is a defect to close, not a reporting option: an
+  UNPAIRED result is not cited as a result about the selected surface;
+- *NOT APPLICABLE*: the counterpart is not defined; the reason is stated in the certificate. AM-10 has no exception
+  for this case: such a result is not cited as a result about the selected surface until T0 has accepted the stated
+  reason.
+For the arms X₃ and X₄, each is fixed up to isomorphism by T (Shioda–Inose, Tier L; one reduced form at discriminant 3
+and one at 4, `most_attractive`). So a difference of the second kind is a function of the integers 3 and 4. A
+difference of the third kind cannot be attributed to T alone: it depends on the further input named. Outside §3,
+neither kind is read as evidence for or against the selector rule (reading, Tier C).
 
 ## 3. Fallback
 
@@ -176,6 +225,18 @@ candidate that is not already certified:
   No computation. *Returned the same day: none found*
   (`briefs/STREAM2_K3_SEL_T1_READING_2026_12_07.md`; arXiv only, 43 papers fetched, not read cover to cover). Level 2
   of §3 therefore stays "inconclusive".
+
+*Dated note, 2026-12-08.* Further reading packages (R1 to R4) and three adversarial reviews were run. In what was read,
+no printed quantity depends on the arithmetic of T, is not a discrete invariant fixed in advance, and has an
+observational handle (`briefs/STREAM2_SELECTOR_R3_T1_GAPS_AND_JUDGES_2026_12_08.md` §B2). The nearest case with two of
+the three is the 7-brane gauge algebra (same brief, §B1 row 9): it depends on T and on a choice of fibration, it is
+discrete, and its sources say that K3 × K3 cannot carry a semi-realistic model. Level 2 stays "inconclusive", and no
+route to evaluating it was found. This is a statement about what was read, not a proof of absence. Papers fetched,
+counted by script on the directories: 170 distinct paper directories over five packages (T1 43, R1 28, R2 24, R3 47,
+R4 39; 11 directories occur in two packages; not deduplicated against `docs/literature/`). None was read cover to
+cover; several were searched by pattern only.
+
+*(The briefs cited in the three additions dated 2026-12-08, in §1, §2 and here, are on the branch of PR #108, which is stacked on this one. T0 approved pasting the three texts on 2026-12-08; this file stays a DRAFT.)*
 
 ## 5. What this file does not do
 
