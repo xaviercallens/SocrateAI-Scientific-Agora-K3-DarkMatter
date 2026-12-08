@@ -249,6 +249,13 @@ les candidats ; avant le tag ce serait une exception à `SELECTOR.md` §4, l. 17
 et dans la forme réparée de `briefs/STREAM2_SELECTOR_REDTEAM_B_2026_12_08.md` (F1 à F10, F15, F16). Le protocole de
 R2 §3 porte un bandeau : ne pas exécuter tel qu'écrit.
 
+*(Note datée, 2026-12-08, après la réponse de T0.)* T0 a choisi de rouvrir P-ID avec un nouveau protocole et une
+nouvelle relecture adverse avant toute exécution (`briefs/T0_DECISIONS_2026_12_08_STREAM2.md`, sur la branche de la
+PR #109). Les deux sont écrits : `briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_2026_12_08.md` et
+`briefs/STREAM2_SELECTOR_PID_PROTOCOL_V2_REDTEAM_2026_12_08.md`. Verdict de la relecture : exécutable après réparations,
+trois défauts bloquants ; la règle du pgcd, seule à porter une information sur d, ne peut pas échouer une fois le
+caractère identifié. Rien n'a été compté sur X₃ ni sur X₄. La décision d'aller plus loin revient à T0.
+
 ## 6. Ce que ces constats pourraient toucher dans D44′
 
 Ta phrase du 2026-12-04 pour l'option B était : « va pour B considerant notre nouvelle capacite de tester plus avec
