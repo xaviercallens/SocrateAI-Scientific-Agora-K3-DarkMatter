@@ -11,7 +11,13 @@
 > - **Non exécuté :** tout ce qui touche un modèle de X₃ ou de X₄. Aucune équation de bras n'a été donnée au lecteur,
 >   aucun point n'a été compté, aucune règle n'a été évaluée sur M₃, M₄ ou leurs tordues. Le mode « bras » existe, il
 >   est verrouillé (§7) et il refuse aujourd'hui.
-> - **Reste dû :** la relecture adverse du code ; le tag de T0 sur `SELECTOR.md`.
+> - **Relecture adverse du code, faite (2026-12-08, coordinateur) :**
+>   `briefs/STREAM2_SELECTOR_PID_V2_1_CODE_REVIEW_2026_12_08.md`. Verdict : *exécutable après le tag, après
+>   réparations listées*. Un constat bloquant (R1 : la branche « bras » de `main` sort en 0 quel que soit le verdict des
+>   règles, sans verdict par bras) et quatre majeurs (R2 à R5). R1 et R3 ont été relus dans le code par le
+>   coordinateur et sont exacts. **Le mode « bras » ne doit pas être exécuté, même après le tag, avant ces
+>   réparations.** Le mode par défaut (contrôles sur des non-candidats) n'est pas mis en cause.
+> - **Reste dû :** les réparations R1 à R12 ; le tag de T0 sur `SELECTOR.md`.
 
 **Date :** 2026-12-08 · **Pour :** T0 (Xavier) · **Lu à :** worktree `K3-DarkMatter-wt-selector-v2`, `d6244ab`.
 
