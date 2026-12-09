@@ -6,6 +6,23 @@
 > D = −3) selected, X₄ (cooper_s10, D = −4) its paired control arm; not a score (§4, D31′); ledger item 15. `SELECTOR.md` stays a DRAFT
 > until T0 gives the fallback's failure criterion and the Arm template.
 >
+> **2026-12-08, cooper_s10 K3 audit (record, not a gate; PR #109, draft, not merged):**
+> - The geometric object behind cooper_s10, the Laurent pencil member S_L, has two invariants that agree with the Inose model W_x
+>   at x = −h/(h+1). The agreement is an identity in ℚ(h) on the generic member and holds exactly at the probes: verdict
+>   `S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS(4)` in `data/certificates/S10_LAURENT_WEIERSTRASS.json`, read in
+>   `docs/COOPER_S10_K3_AUDIT.md` §6.5. Tier B. Limits stated there:
+>   - generic member only;
+>   - the Weierstrass equation itself is not written;
+>   - symbolic orders by one system (SageMath);
+>   - producer = verifier;
+>   - no kernel proof;
+>   - nothing over ℚ;
+>   - the twist by −3h is unexplained.
+> - Kodaira symbols are written for the exhibited fibration on the pencil member only. This is T0's extension of D46′; item 10's
+>   dated note is T0's to write (text proposed in `briefs/T0_DECISIONS_2026_12_08_STREAM2.md`).
+> - Nothing is concluded about physics or about X₃/X₄.
+> - P-ID v2.1 (PR #108): reader, checker and controls repaired after code review; arm mode refuses until T0's tag on `SELECTOR.md`.
+>
 > **2026-12-05, D3 run (record, not a gate):**
 > - The s10 curve is Γ₀(10)\*, the memo's "Γ₀(10)+" in Conway–Norton notation. The Fricke-only Γ₀(10)+10 fails Gauss–Bonnet.
 > - The fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40, two Γ₀(10)-classes).
