@@ -8,6 +8,8 @@ T0's git tag on this file, and no tag exists.**
 - **Entries decided:** on 2026-12-07 T0 chose the arm template (§2), the curve, the N = 7 rule, the fallback's scope and the
   two-level failure criterion (§3): D45′, `briefs/T0_DECISIONS_2026_12_07_STREAM2.md`. Each was chosen from written options
   (`briefs/STREAM2_SELECTOR_FREEZE_OPTIONS_2026_12_07.md`, `briefs/STREAM2_SELECTOR_LOOP_PROPOSAL_2026_12_07.md`).
+- **Added 2026-12-09:** T0's pre-registered failure criterion, pasted verbatim at the end of §3, with four session notes.
+  Its relation to the decided D45′ criterion is **open for T0** (note 1 there).
 - **Still open:** T0's reading of this text and the tag. Two checkers named in §3 do not exist yet; §3 says how the verdict is
   read until they do.
 
@@ -210,6 +212,60 @@ A level-2 verdict is a record about a translation hypothesis (Tier C). It is not
 physical, and it attaches no observable to X₃ or X₄ outside the registered campaign. Admitting a Layer T is T0's own text
 under the pin protocol (ledger item 5); this file does not admit one.
 
+### Pre-registered failure criterion of the attractor selector (T0's text, 2026-12-09)
+
+*Pasted verbatim, in French, at T0's instruction of 2026-12-09 ("intègre dans SELECTOR.md la section ..."). T0's text is the
+authority; the session's notes follow it and are not part of it. T0 may strike either note.*
+
+> ## Critère d'échec pré-enregistré du sélecteur attracteur (gelé avant calcul)
+>
+> **Sélecteur évalué :** sélecteur attracteur (minimisation du discriminant de la forme des charges sous condition de positivité), retenant $X_3 = \operatorname{Inose}(E_\omega \times E_\omega)$ ($D = -3$, $\tau = \omega$, $T = A_2$).
+> **Bras de contrôle apparié :** $X_4 = \operatorname{Inose}(E_i \times E_i)$ ($D = -4$, $\tau = i$), évalué en parallèle selon le gabarit Arm V ($X_3$) / Arm P ($X_4$) / Arm 0.
+>
+> ### Niveau 1 — Échec de séparation structurale ($X_3$ vs $X_4$)
+> Le sélecteur attracteur est déclaré **en échec au niveau 1** si l'une des conditions suivantes est réalisée :
+> 1. Aucune propriété structurale interne calculée dans le protocole (groupe d'automorphismes, fibration, monodromie, arithmétique de $T(X)$) ne distingue $X_3$ de $X_4$ autrement que par l'inégalité numérique des discriminants ($3 < 4$).
+> 2. Le bras de contrôle $X_4$ satisfait exactement les mêmes critères de sélection que $X_3$ à l'issue du test apparié Arm V / Arm P / Arm 0.
+>
+> ### Niveau 2 — Échec de prise observationnelle ($T(X)$)
+> Le sélecteur est déclaré **en échec au niveau 2** si aucune quantité candidate ne satisfait simultanément les quatre questions du journal v3 (§4.3) :
+> 1. Dépendance imprimée et explicite en l'arithmétique du réseau transcendant $T(X)$.
+> 2. Variation non triviale de cette quantité sur la famille K3.
+> 3. Juge externe (mesure ou observable définie) identifié qui lit cette quantité.
+> 4. Variable physique identifiée explicitement à une donnée de $T(X)$.
+>
+> ### Règles de bascule et de quarantaine
+> - **Si le niveau 1 échoue :** activation de la solution de repli (sélecteur symétrique par point fixe de Fricke), avec obligation de lever explicitement l'ambiguïté dès $N = 7$ ($W_7$ admet deux points fixes).
+> - **Si le niveau 1 réussit mais le niveau 2 échoue :** le sélecteur est acté comme résultat mathématique pur (Tier A/B), sans revendication physique. Aucune nouvelle surface K3 n'est introduite a posteriori pour forcer un accord.
+> - **Cloison étanche :** aucun résultat issu du volet `k3_astro/` (réseaux de la banane ou de 4PM) ni aucune construction en quarantaine ($M_{24}$, verrou 27720, $\alpha' = \ell_P c/H_0$) ne peut être utilisé pour valider ou sauver le sélecteur.
+
+**Session notes (Stream 2, 2026-12-09; not part of T0's text).**
+
+1. **OPEN FOR T0 before the tag: how this text relates to the decided D45′ criterion above ("Failure criterion (decided,
+   D45′): two levels").** The two use the labels "level 1" and "level 2" for different tests and disagree on a consequence.
+   - *Level 1.* D45′ level 1 is **integrity** (checks (S) and (H) on certified inputs). T0's level 1 is **structural
+     separation** of X₃ from X₄ (no computed structural property beyond 3 < 4; or X₄ satisfies the same criteria in the
+     paired arm test).
+   - *Level 2.* D45′ level 2 is the **loop clause** (a registered campaign, conditions 1 to 5). T0's level 2 asks whether any
+     candidate quantity passes the **four questions** of the journal v3 §4.3 (`briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md`
+     §4.3, on the branch of PR #108; that brief states "aucun changement de D45′" for level 2 and keeps the four questions
+     in a session journal that filters nothing).
+   - *Consequence of a level-2 failure.* D45′: a level-2 **failure** activates the fallback; "inconclusive" never does.
+     T0's text: a level-2 failure leaves the selector as a pure mathematical result and does **not** activate the fallback.
+   - The file is not frozen on a reading of mine. Options for T0 are in the covering message of this commit.
+2. **Disclosed prior knowledge (as D45′ does for its own levels).** Read on 2026-12-09, from what exists:
+   - *T0's level 2:* the journal of v3 §4.3 lists four hypotheses, and none passes the four questions (the 7-brane gauge
+     algebra passes (a) and (d) and fails (b) and (c)). On what was read, this level would therefore read "failed" today. It is
+     a statement about what was read (170 paper directories, none read cover to cover), not a proof of absence.
+   - *T0's level 1, condition 2:* not evaluable today. The arm template is "NOT POSABLE" (§2). Condition 1: §1 lists printed
+     structural differences between X₃ and X₄ (Oguiso–Zhang: automorphism of order 3 versus an involution; Vinberg's two
+     smallest discriminants; Tier L). None is computed in this protocol, and no checker for this level exists. The level
+     reads "inconclusive" until one does.
+3. **N = 7.** The reading used here of "lever explicitement l'ambiguïté dès N = 7" is the D45′ rule above: the fallback names
+   both W₇ fixed points (D = −28 and D = −7), runs both with the same protocol, and adopts no tiebreak. T0 to confirm.
+4. **Sealing clause.** The two pivot results the clause names exist and are not used here: the K3-Astro results (banana, 4PM)
+   live in another repository, and nothing in this file reads them.
+
 ## 4. What may start before the freeze
 
 D3: the fixed points of W_N, and the Gauss–Bonnet arithmetic for Γ₀(7)+ and Γ₀(10)\* (the memo's "Γ₀(10)+" in Conway–Norton notation; the Fricke-only Γ₀(10)+10 fails it). It needs no
@@ -243,7 +299,7 @@ cover; several were searched by pattern only.
 It does not edit C6 or the ledger: AM-10 and ledger item 15 do that. It defines no score. It attaches no observable to X₃ or X₄
 (ledger item 4; F5b stands).
 
-*Generated-by: Claude (Opus 5.5), 2026-12-04; §2–§4 entries Claude (Fable 5.2), 2026-12-07 | Verified-by: the certificate
+*Generated-by: Claude (Opus 5.5), 2026-12-04; §2–§4 entries Claude (Fable 5.2), 2026-12-07; the 2026-12-09 section is T0's text, pasted by Claude (Fable 5.2), with session notes | Verified-by: the certificate
 fields quoted, read at `9ac7e1f` (2026-12-04) and re-read at `b320b3d` (2026-12-07; `check_C6_selector_crossfamily.py`
 re-run, exit 0); the loop's figures read at Simulator `34412f1`; producer = verifier | Reviewed-by: T0 Y (scope, D44′;
 choice of entries, D45′), reading of this text N, freeze N*
