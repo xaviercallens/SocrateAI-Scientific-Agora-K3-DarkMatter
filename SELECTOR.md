@@ -1,7 +1,7 @@
-# SELECTOR — ENTRIES DECIDED 2026-12-07, NOT YET FROZEN (no tag)
+# SELECTOR — FROZEN BY T0 ON 2026-12-09 (annotated tag selector-freeze-2026-12-09)
 
-**Status:** draft by the Stream 2 session, 2026-12-04, from the owner's memo of 2026-12-02 (§1 bis). **Not frozen: the freeze is
-T0's git tag on this file, and no tag exists.**
+**Status:** frozen by T0 on 2026-12-09 by the annotated tag `selector-freeze-2026-12-09` on this file. Written by the Stream 2 session from
+the owner's memo of 2026-12-02 (§1 bis); entries decided by T0 (D44′, D45′, 2026-12-09).
 - **Scope decided:** T0 chose option B the same day (D44′, `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). The selector of record is
   C6's AM-10, minimal |disc T| across the Tier-A register, verified by `C6_CROSSFAMILY_SELECTOR.json`. §1 and §2 below restate it
   and may be relied on.
@@ -11,8 +11,8 @@ T0's git tag on this file, and no tag exists.**
 - **Added 2026-12-09:** T0's pre-registered failure criterion, pasted verbatim at the end of §3, with four session notes.
   Its relation to the decided D45′ criterion was settled by T0 on 2026-12-09 ("Compléter"; dated note after the D45′
   paragraph "Activated only if").
-- **Still open:** T0's reading of this text and the tag. Two checkers named in §3 do not exist yet; §3 says how the verdict is
-  read until they do.
+- **Not yet written (not a draft marker):** two checkers named in §3 do not exist yet; §3 says how the verdict is read until
+  they do.
 
 ## 1. Selector
 
@@ -269,7 +269,7 @@ authority; the session's notes follow it and are not part of it. T0 may strike e
      smallest discriminants; Tier L). None is computed in this protocol, and no checker for this level exists. The level
      reads "inconclusive" until one does.
 3. **N = 7.** The reading used here of "lever explicitement l'ambiguïté dès N = 7" is the D45′ rule above: the fallback names
-   both W₇ fixed points (D = −28 and D = −7), runs both with the same protocol, and adopts no tiebreak. T0 to confirm.
+   both W₇ fixed points (D = −28 and D = −7), runs both with the same protocol, and adopts no tiebreak. Confirmed by T0 at the freeze.
 4. **Sealing clause.** The two pivot results the clause names exist and are not used here: the K3-Astro results (banana, 4PM)
    live in another repository, and nothing in this file reads them.
 
@@ -299,7 +299,7 @@ counted by script on the directories: 170 distinct paper directories over five p
 R4 39; 11 directories occur in two packages; not deduplicated against `docs/literature/`). None was read cover to
 cover; several were searched by pattern only.
 
-*(The briefs cited in the three additions dated 2026-12-08, in §1, §2 and here, are on the branch of PR #108, which is stacked on this one. T0 approved pasting the three texts on 2026-12-08; this file stays a DRAFT.)*
+*(The briefs cited in the three additions dated 2026-12-08, in §1, §2 and here, are on the branch of PR #108, which is stacked on this one. T0 approved pasting the three texts on 2026-12-08.)*
 
 ## 5. What this file does not do
 
@@ -309,4 +309,4 @@ It does not edit C6 or the ledger: AM-10 and ledger item 15 do that. It defines 
 *Generated-by: Claude (Opus 5.5), 2026-12-04; §2–§4 entries Claude (Fable 5.2), 2026-12-07; the 2026-12-09 section is T0's text, pasted by Claude (Fable 5.2), with session notes | Verified-by: the certificate
 fields quoted, read at `9ac7e1f` (2026-12-04) and re-read at `b320b3d` (2026-12-07; `check_C6_selector_crossfamily.py`
 re-run, exit 0); the loop's figures read at Simulator `34412f1`; producer = verifier | Reviewed-by: T0 Y (scope, D44′;
-choice of entries, D45′), reading of this text N, freeze N*
+choice of entries, D45′; criterion of 2026-12-09 and "Compléter"), reading of this text Y, freeze Y*
