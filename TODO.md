@@ -6,6 +6,9 @@
 > D = −3) selected, X₄ (cooper_s10, D = −4) its paired control arm; not a score (§4, D31′); ledger item 15. `SELECTOR.md` stays a DRAFT
 > until T0 gives the fallback's failure criterion and the Arm template.
 >
+> **2026-12-09 (owner's direction, record):** "Ok on garde le pivot et la s10 en backup". The K3-Astro pivot continues
+> (DualScale-LeanProposal PR #15); the cooper_s10 K3 audit of this branch is kept as the backup line, unchanged.
+>
 > **2026-12-08, cooper_s10 K3 audit (record, not a gate; PR #109, draft, not merged):**
 > - The geometric object behind cooper_s10, the Laurent pencil member S_L, has two invariants that agree with the Inose model W_x
 >   at x = −h/(h+1). The agreement is an identity in ℚ(h) on the generic member and holds exactly at the probes: verdict
