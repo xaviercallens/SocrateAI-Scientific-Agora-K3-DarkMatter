@@ -9,7 +9,8 @@ T0's git tag on this file, and no tag exists.**
   two-level failure criterion (§3): D45′, `briefs/T0_DECISIONS_2026_12_07_STREAM2.md`. Each was chosen from written options
   (`briefs/STREAM2_SELECTOR_FREEZE_OPTIONS_2026_12_07.md`, `briefs/STREAM2_SELECTOR_LOOP_PROPOSAL_2026_12_07.md`).
 - **Added 2026-12-09:** T0's pre-registered failure criterion, pasted verbatim at the end of §3, with four session notes.
-  Its relation to the decided D45′ criterion is **open for T0** (note 1 there).
+  Its relation to the decided D45′ criterion was settled by T0 on 2026-12-09 ("Compléter"; dated note after the D45′
+  paragraph "Activated only if").
 - **Still open:** T0's reading of this text and the tag. Two checkers named in §3 do not exist yet; §3 says how the verdict is
   read until they do.
 
@@ -135,6 +136,17 @@ ever wanted, needs its own T0 text naming the extremised quantity, with the othe
 it is escalated to T0. The criterion is a gate, never a margin: it excludes or activates, and contributes no score term
 (K3_CRITERIA §4, D31′).
 
+*(Dated note, 2026-12-09, T0's choice "Compléter" when asked how T0's pre-registered criterion at the end of this section relates
+to D45′; nothing above or below is edited.)* T0's criterion fixes the levels and the consequences of a failure of the attractor
+selector. The two D45′ levels keep their content and are cited, in this file, as **D45′ level 1 (integrity)** and **D45′ level 2
+(loop clause)**, so as not to be confused with T0's "Niveau 1 / Niveau 2".
+- *D45′ level 1 (integrity: checks (S) and (H))* stays as a precondition. Its verdicts and its consequence are unchanged:
+  "failed" activates the fallback; "inconclusive" is escalated to T0.
+- *D45′ level 2 (loop clause)* stays as the procedure that evaluates a candidate quantity once one passes the four
+  questions of T0's level 2. **Superseded: the phrase "or at level 2 below" in the sentence "Activated only if the attractor
+  arm fails at level 1 or at level 2 below".** No level-2 verdict, D45′'s or T0's, activates the fallback; it is recorded.
+- The fallback is activated by a failure of D45′ level 1, or of T0's level 1 (structural separation).
+
 **Level 1, integrity (evaluable now).** It tests that the attractor rule stays defined on certified inputs and that its
 pick survives the hard gates. It does not test that the attractor selector is physically right.
 
@@ -241,18 +253,13 @@ authority; the session's notes follow it and are not part of it. T0 may strike e
 
 **Session notes (Stream 2, 2026-12-09; not part of T0's text).**
 
-1. **OPEN FOR T0 before the tag: how this text relates to the decided D45′ criterion above ("Failure criterion (decided,
-   D45′): two levels").** The two use the labels "level 1" and "level 2" for different tests and disagree on a consequence.
-   - *Level 1.* D45′ level 1 is **integrity** (checks (S) and (H) on certified inputs). T0's level 1 is **structural
-     separation** of X₃ from X₄ (no computed structural property beyond 3 < 4; or X₄ satisfies the same criteria in the
-     paired arm test).
-   - *Level 2.* D45′ level 2 is the **loop clause** (a registered campaign, conditions 1 to 5). T0's level 2 asks whether any
-     candidate quantity passes the **four questions** of the journal v3 §4.3 (`briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md`
-     §4.3, on the branch of PR #108; that brief states "aucun changement de D45′" for level 2 and keeps the four questions
-     in a session journal that filters nothing).
-   - *Consequence of a level-2 failure.* D45′: a level-2 **failure** activates the fallback; "inconclusive" never does.
-     T0's text: a level-2 failure leaves the selector as a pure mathematical result and does **not** activate the fallback.
-   - The file is not frozen on a reading of mine. Options for T0 are in the covering message of this commit.
+1. **Relation to the decided D45′ criterion: resolved by T0 on 2026-12-09 ("Compléter").** The two texts use the labels
+   "level 1" and "level 2" for different tests (D45′: integrity, then the loop clause; T0's text: structural separation, then
+   the four questions of the journal v3 §4.3, `briefs/STREAM2_SELECTOR_PROPOSAL_V3_2026_12_08.md` §4.3, on the branch of
+   PR #108) and disagreed on one consequence (D45′ activated the fallback on a level-2 failure; T0's text does not). T0 chose
+   to complete: T0's text governs the levels and the consequences; D45′'s integrity checks stay as a precondition and its loop
+   clause as the evaluation procedure. The dated note after the D45′ paragraph "Activated only if" records the one phrase
+   that is superseded.
 2. **Disclosed prior knowledge (as D45′ does for its own levels).** Read on 2026-12-09, from what exists:
    - *T0's level 2:* the journal of v3 §4.3 lists four hypotheses, and none passes the four questions (the 7-brane gauge
      algebra passes (a) and (d) and fails (b) and (c)). On what was read, this level would therefore read "failed" today. It is
