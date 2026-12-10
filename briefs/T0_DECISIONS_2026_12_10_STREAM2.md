@@ -39,3 +39,18 @@ From `data/certificates/SEL_L1_STRUCTURAL_SEPARATION.json`, checker v1.1.0:
 - **It does not activate the fallback.**
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-10 | Verified-by: certificate re-emitted, computed fields identical to v1.0.0 | Reviewed-by: T0 Y (D47′)*
+
+## D48′ — option A1 for the arm template (added the same day)
+
+**Taken by:** T0, answering « 1 merge 2 A1 » to the options of `briefs/STREAM2_ARM_TEMPLATE_STATUS_2026_12_10.md` (PR #112).
+- **Item 1** is the merge of DualScale #35 and K3-DarkMatter #111 and #112. It was executed after green CI.
+- **Item 2, A1:** pursue a Layer T, version ≥ 1, in which the arithmetic of T(X) enters an observable. Such a layer is admitted
+  only by T0's own text, under the pin protocol (ledger item 5).
+
+**Executed as:** a first scouting, reported in `briefs/STREAM2_LAYER_T_V1_SCOUTING_2026_12_10.md`.
+- No source opened passes T0's four questions.
+- The best candidate is the three-loop banana K3 (Samart, arXiv:1511.07947). It fails Q3 and is barred by the sealing clause.
+- No Layer T is admitted, and the arm template stays NOT POSABLE.
+
+**Still open, not answered by D48′:** the reading of condition 2 of T0's level 1, « critères de sélection » as the paired arm test
+or as the hard gates (flagged in PR #112).
