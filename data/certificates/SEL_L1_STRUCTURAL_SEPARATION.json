@@ -1,0 +1,141 @@
+{
+ "certificate": "SEL_L1_STRUCTURAL_SEPARATION",
+ "checker": "checkers/check_SEL_L1_structural_separation.py",
+ "checker_version": "1.1.0",
+ "tier": "B (exact integer enumeration; reading of T0's clause ruled by T0, D47′)",
+ "t0_ruling": {
+  "decision": "D47′",
+  "date": "2026-12-10",
+  "source": "briefs/T0_DECISIONS_2026_12_10_STREAM2.md",
+  "condition_1_reading": "natural",
+  "standalone_checker_counts_as_le_protocole": true
+ },
+ "criterion": "SELECTOR.md §3, T0's 'Niveau 1', condition 1 (frozen, tag selector-freeze-2026-12-09)",
+ "inputs": {
+  "C6_CROSSFAMILY_SELECTOR.json_sha256": "f0cbbd61db289627164ea0cbc3ad45ffde9ccfb39d545df1ee11db02e0a66709",
+  "SELECTOR.md_sha256": "35031a63faf902064add7e3afb32910896891d0bc26de3f7a037d35d7d84e592",
+  "selected": {
+   "family": "cooper_s7",
+   "T": [
+    1,
+    1,
+    1
+   ],
+   "D": -3
+  },
+  "control_arm": {
+   "family": "cooper_s10",
+   "T": [
+    1,
+    0,
+    1
+   ],
+   "D": -4
+  },
+  "class_numbers": {
+   "cooper_s7": 1,
+   "cooper_s10": 1
+  },
+  "gram_convention": "T = [[2a, b], [b, 2c]] (checkers/check_selected_k3_identification.py:5)"
+ },
+ "comparison": {
+  "selected": {
+   "form_abc": [
+    1,
+    1,
+    1
+   ],
+   "gram": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "order_O": 12,
+   "order_SO": 6,
+   "root_system": "A2",
+   "number_of_norm2_vectors": 6,
+   "D": -3,
+   "abs_D": 3,
+   "discriminant_group_smith": [
+    1,
+    3
+   ],
+   "cm_field_squarefree": -3
+  },
+  "control": {
+   "form_abc": [
+    1,
+    0,
+    1
+   ],
+   "gram": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "order_O": 8,
+   "order_SO": 4,
+   "root_system": "A1+A1",
+   "number_of_norm2_vectors": 4,
+   "D": -4,
+   "abs_D": 4,
+   "discriminant_group_smith": [
+    2,
+    2
+   ],
+   "cm_field_squarefree": -1
+  },
+  "counted_properties": [
+   "order_O",
+   "order_SO",
+   "root_system"
+  ],
+  "distinguishing_counted": [
+   "order_O",
+   "order_SO",
+   "root_system"
+  ],
+  "differing_but_not_counted": [
+   "D",
+   "abs_D",
+   "discriminant_group_smith",
+   "cm_field_squarefree"
+  ],
+  "condition_1_natural_reading": "non réalisée"
+ },
+ "condition_1": {
+  "natural_reading": "non réalisée",
+  "strict_reading": "réalisée: both arms have class number 1, so every invariant of T is a function of D; under the strict reading no property counts, level 1 fails and T0's switching rules activate the Fricke fallback",
+  "reading_status": "ruled by T0: natural reading (D47′, 2026-12-10); the strict reading is recorded, not applied",
+  "verdict_of_record": "non réalisée"
+ },
+ "condition_2": {
+  "status": "non évaluable",
+  "reason": "SELECTOR.md §2 marks the Arm V / Arm P / Arm 0 template NOT POSABLE"
+ },
+ "level_1_reading": "aucun échec établi au niveau 1 (lecture naturelle, D47′) ; condition 2 non évaluable",
+ "not_computed": [
+  "Aut(X) (lifting of Hodge isometries to X, and preservation of the Kähler/B data, not verified)",
+  "elliptic fibrations",
+  "monodromy"
+ ],
+ "not_claimed": [
+  "any physical reading of either arm (ledger item 4; F5b)",
+  "that |O(T)|, |SO(T)| or the root system of T are automorphisms of X",
+  "D45' level 1 (S)(H), the integrity precondition: not evaluated here",
+  "'passed': T0's text defines failure only",
+  "blindness: the frozen session note already discloses printed structural differences between X_3 and X_4"
+ ],
+ "controls": "checkers/test_SEL_L1_structural_separation_controls.py",
+ "provenance": "Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-10 | Verified-by: checkers/test_SEL_L1_structural_separation_controls.py | Reviewed-by: T0 N"
+}
