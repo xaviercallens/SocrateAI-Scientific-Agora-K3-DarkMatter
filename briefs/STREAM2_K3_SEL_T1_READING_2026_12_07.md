@@ -1,5 +1,15 @@
 # K3-SEL-T1 — paquet de lecture : l'arithmétique de T(X) entre-t-elle dans une quantité que le juge lit ?
 
+> **Note datée, 2026-12-08 (corrections en bande ; voir `briefs/STREAM2_SELECTOR_R3_T1_GAPS_AND_JUDGES_2026_12_08.md`).**
+> 1. **Piste 3 (lignes 1e et 3b du tableau).** L'énoncé de Kanno–Watari sur des valeurs propres de masse dans ℚ̄ ne
+>    s'applique pas quand les deux K3 sont attractives : « there is no moduli fluctuation fields » dans ce cas
+>    (arXiv:2012.01111v3, l. 1887–1890). Il ne porte donc pas sur les candidats du programme.
+> 2. **« Le plus proche » (§3).** Après lecture de Berglund–Mayr (hep-th/0504058v2), la chaîne imprimée la plus proche
+>    passe par un préfacteur d'instanton ; elle remplace Moore (3.107). Dans le tableau de R3 §A3, les maillons 5, 6 et 9
+>    sont absents, le maillon 7 est imprimé négatif (vides instables) et le maillon 8 n'est imprimé que comme possibilité.
+> 3. **La « réf. [26] »** citée sans identifiant est arXiv:2503.19428 ; lue par R3, sans effet sur le verdict.
+> Le verdict « aucun trouvé » est inchangé.
+
 **Date :** 2026-12-07 · **Pour :** T0 (propriétaire) · **Statut :** paquet de lecture K3-SEL-T1 (décision D45′). Aucun calcul, aucune
 formule nouvelle. Les PDF lus ne sont pas dans le dépôt et ne sont pas épinglés dans `docs/literature/MANIFEST.md` ; leurs sha256
 sont en annexe A. Trois citations ont été relues par le coordinateur (BKW l. 1770, Moore l. 2484–2486, AK l. 518–520).
