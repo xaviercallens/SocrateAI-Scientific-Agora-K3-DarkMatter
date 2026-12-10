@@ -82,3 +82,39 @@ for the selector.
 - It allows no physical reading (ledger item 4; F5b).
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-10, from one literature agent's report (producer = verifier) | Verified-by: the sealing-clause quotation checked against SELECTOR.md l. 252 | Reviewed-by: T0 N*
+
+## Part 2 (same day): the four sources not opened, read on T0's instruction « A1-continue »
+
+**Correction, in band.** Part 1 named the remaining sources "Duhr 2502.15325, and Duhr–Maggio on modular forms of the K3
+banana". That mixed two papers up:
+- arXiv:2502.15325 is by Duhr alone, "Modular forms for three-loop banana integrals";
+- Duhr–Maggio is arXiv:2502.15326, "Feynman integrals, elliptic integrals and two-parameter K3 surfaces".
+
+The agent identified them from reference [28] of 2603.15252 and from the INSPIRE record. The same agent applied the same rules
+as in part 1: text layer only, producer = verifier.
+
+| Source (arXiv) | K3 type: admissible for the selector? | Q1 | Q2 (values at more than one CM point?) | Q3 (a measurement named?) | Q4 |
+|---|---|---|---|---|---|
+| 2510.25708 Jockers–Kuusela–Sarve | no K3 at all (worldsheet rational CFTs, threefold targets) | no | partial (two Gepner points, two different families; no quantity) | no | partial (worldsheet only) |
+| 2306.10282 Okada–Watari | K3×T² as a compactification target, as motivation only. « The rest of this article is mathematics » (§1, p. 2) | partial (a CM-type condition, no physical quantity) | no | no | no |
+| 2502.15325 Duhr | Feynman K3 (three-loop banana): **not admissible** (sealing clause) | partial (T fixes the class of modular form, not a value) | partial (the lattice changes with the masses; no value printed at any CM point) | no | yes (mass ratios z_i = m_i²/p² ↔ lattice cases, §5, pp. 30–31) |
+| 2502.15326 Duhr–Maggio | Feynman K3 (banana with three equal masses): **not admissible** | partial (signature (2,2), product structure; no discriminant) | no | no | partial |
+
+**Result of A1-continue.** None of the four passes T0's four questions, and **Q3 fails for every source read so far**: no source
+names a measurement or defined observable that reads a value at a CM point. Over the two parts:
+- the best candidate stays Samart 1511.07947 (with BKV), which is barred by the sealing clause;
+- the only compactification-type source among the new ones (Okada–Watari) is pure mathematics.
+
+**Not opened:** arXiv:2511.19245 (Duhr–Maggio, "Three-loop banana integrals with three equal masses").
+
+**Side findings, for the k3_astro programme only (sealing clause: not used for the selector).**
+- *Sign.* 2510.12885 eq. (D.1) gives E₁(2;t) = −8∫ x I₀(x√t) K₀(x)⁴ dx, while BKV eq. (2.1.3) gives
+  I(t) = 2³ ∫ x I₀(√t x) ∏K₀ dx. Hence E₁ = −I. The sign is a normalisation convention from the Wick rotation (p. 11). The
+  "E₁(2;0) = 7ζ(3)" on its p. 38 contradicts its own (D.1) and (A.16a).
+- *Kinematic regions.* t > 0 is timelike (2603.15252, figure caption, p. 11). In that labelling, Samart's points fall at:
+  - t = 4 and t = 16: exactly the two- and four-pion thresholds;
+  - t = 1: timelike below threshold;
+  - t = −2, −8, −32: spacelike.
+  This placement is the agent's reading (tier C). No source evaluates the muon g−2 integral at these points.
+
+**State.** A1, part 1 and part 2, found no Layer T candidate that T0 could admit. The arm template stays NOT POSABLE.

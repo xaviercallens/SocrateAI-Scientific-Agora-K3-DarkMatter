@@ -54,3 +54,7 @@ From `data/certificates/SEL_L1_STRUCTURAL_SEPARATION.json`, checker v1.1.0:
 
 **Still open, not answered by D48′:** the reading of condition 2 of T0's level 1, « critères de sélection » as the paired arm test
 or as the hard gates (flagged in PR #112).
+
+*Dated note (same day): T0 instructed « A1-continue: read the four papers not yet opened ». Done (scouting brief, part 2).*
+- None passes the four questions, and Q3 fails for every source read.
+- One identifier is corrected in band: Duhr–Maggio is arXiv:2502.15326.
