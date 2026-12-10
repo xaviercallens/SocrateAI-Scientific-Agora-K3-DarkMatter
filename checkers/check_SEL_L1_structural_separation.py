@@ -17,7 +17,8 @@ convention, checkers/check_selected_k3_identification.py:5) of each arm:
                                        discriminant group (Smith invariants of the Gram matrix), the CM field Q(sqrt D)
   NOT computed: Aut(X) (needs the lifting conditions of a Hodge isometry to X, not verified), elliptic fibrations, monodromy
 
-Declared reading (to be confirmed by T0; the certificate states both):
+Reading ruled by T0 on 2026-12-10 (D47′): the natural reading; a standalone checker counts as « le protocole ».
+The certificate still states both readings:
   natural reading -- a property counts if it is a structural invariant of T other than the discriminant data. Argument: T0's
     own list names « arithmétique de T(X) » as a qualifying kind of property; for a pair of class number 1 every invariant of
     T is a function of D, so the strict reading below would leave that category empty for every such pair.
@@ -42,7 +43,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 INPUT = REPO_ROOT / "data" / "certificates" / "C6_CROSSFAMILY_SELECTOR.json"
 SELECTOR = REPO_ROOT / "SELECTOR.md"
 OUTPUT = REPO_ROOT / "data" / "certificates" / "SEL_L1_STRUCTURAL_SEPARATION.json"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
+
+# T0 ruling D47′ (2026-12-10, briefs/T0_DECISIONS_2026_12_10_STREAM2.md), carried in band by the certificate:
+# (a) condition 1 is read naturally; (b) a standalone checker counts as « le protocole » of T0's clause.
+RULING = {"decision": "D47′", "date": "2026-12-10", "source": "briefs/T0_DECISIONS_2026_12_10_STREAM2.md",
+          "condition_1_reading": "natural", "standalone_checker_counts_as_le_protocole": True}
 
 COUNTED = ("order_O", "order_SO", "root_system")
 REPORTED_NOT_COUNTED = ("D", "abs_D", "discriminant_group_smith", "cm_field_squarefree")
@@ -189,7 +195,7 @@ def evaluate(cert_path=INPUT, selector_path=SELECTOR):
     if cond1 == "réalisée":
         level1 = "échec au niveau 1 (condition 1), sous la lecture déclarée"
     else:
-        level1 = "aucun échec établi au niveau 1 ; condition 2 " + c2
+        level1 = "aucun échec établi au niveau 1 (lecture naturelle, D47′) ; condition 2 " + c2
     both_h1 = h.get(sel["family"]) == 1 and h.get(ctl["family"]) == 1
     strict = ("réalisée: both arms have class number 1, so every invariant of T is a function of D; under the strict reading "
               "no property counts, level 1 fails and T0's switching rules activate the Fricke fallback"
@@ -198,7 +204,8 @@ def evaluate(cert_path=INPUT, selector_path=SELECTOR):
         "certificate": "SEL_L1_STRUCTURAL_SEPARATION",
         "checker": "checkers/check_SEL_L1_structural_separation.py",
         "checker_version": VERSION,
-        "tier": "B (exact integer enumeration; the reading of T0's clause is to be confirmed by T0)",
+        "tier": "B (exact integer enumeration; reading of T0's clause ruled by T0, D47′)",
+        "t0_ruling": RULING,
         "criterion": "SELECTOR.md §3, T0's 'Niveau 1', condition 1 (frozen, tag selector-freeze-2026-12-09)",
         "inputs": {"C6_CROSSFAMILY_SELECTOR.json_sha256": hashlib.sha256(Path(cert_path).read_bytes()).hexdigest(),
                    "SELECTOR.md_sha256": hashlib.sha256(Path(selector_path).read_bytes()).hexdigest(),
@@ -207,7 +214,8 @@ def evaluate(cert_path=INPUT, selector_path=SELECTOR):
                    "class_numbers": h, "gram_convention": "T = [[2a, b], [b, 2c]] (checkers/check_selected_k3_identification.py:5)"},
         "comparison": cmp_,
         "condition_1": {"natural_reading": cond1, "strict_reading": strict,
-                        "reading_status": "lecture à confirmer par T0: the two readings give opposite consequences"},
+                        "reading_status": f"ruled by T0: natural reading ({RULING['decision']}, {RULING['date']}); the strict reading is recorded, not applied",
+                        "verdict_of_record": cond1},
         "condition_2": {"status": c2, "reason": c2_reason},
         "level_1_reading": level1,
         "not_computed": ["Aut(X) (lifting of Hodge isometries to X, and preservation of the Kähler/B data, not verified)",
@@ -215,7 +223,6 @@ def evaluate(cert_path=INPUT, selector_path=SELECTOR):
         "not_claimed": ["any physical reading of either arm (ledger item 4; F5b)",
                         "that |O(T)|, |SO(T)| or the root system of T are automorphisms of X",
                         "D45' level 1 (S)(H), the integrity precondition: not evaluated here",
-                        "that this standalone checker is 'le protocole' named in T0's clause (T0's call)",
                         "'passed': T0's text defines failure only",
                         "blindness: the frozen session note already discloses printed structural differences between X_3 and X_4"],
         "controls": "checkers/test_SEL_L1_structural_separation_controls.py",

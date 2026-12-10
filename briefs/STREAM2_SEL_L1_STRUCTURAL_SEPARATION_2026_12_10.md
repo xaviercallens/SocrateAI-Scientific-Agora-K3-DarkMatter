@@ -93,3 +93,14 @@ does not evaluate condition 2.
 - **No promotion, no score, no ranking run** (item 13, D31′). No tier changes.
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-10 | Verified-by: checkers/test_SEL_L1_structural_separation_controls.py (14/14; script exit 0, pytest exit 0); checker exit 0 | Reviewed-by: T0 N*
+
+## Dated note, 2026-12-10 — T0 ruled (D47′)
+
+T0 answered the flags: « Natural for 1, 2 yes and 3 merge » (`briefs/T0_DECISIONS_2026_12_10_STREAM2.md`).
+- **Flag 1 is closed.** Condition 1 is read naturally; its verdict of record is « non réalisée ».
+- **Flag 2 is closed.** This standalone checker counts as « le protocole ».
+- **Flags 3 and 4 stay open.**
+  - D45′ level 1 is still not evaluated.
+  - The verdict is recorded here and in the T0 decisions brief, not in the frozen `SELECTOR.md`.
+
+The certificate was re-emitted by checker v1.1.0 with the ruling in band. Its computed fields are identical to v1.0.0.

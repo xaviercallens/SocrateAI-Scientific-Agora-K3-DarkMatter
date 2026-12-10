@@ -1,8 +1,15 @@
 {
  "certificate": "SEL_L1_STRUCTURAL_SEPARATION",
  "checker": "checkers/check_SEL_L1_structural_separation.py",
- "checker_version": "1.0.0",
- "tier": "B (exact integer enumeration; the reading of T0's clause is to be confirmed by T0)",
+ "checker_version": "1.1.0",
+ "tier": "B (exact integer enumeration; reading of T0's clause ruled by T0, D47′)",
+ "t0_ruling": {
+  "decision": "D47′",
+  "date": "2026-12-10",
+  "source": "briefs/T0_DECISIONS_2026_12_10_STREAM2.md",
+  "condition_1_reading": "natural",
+  "standalone_checker_counts_as_le_protocole": true
+ },
  "criterion": "SELECTOR.md §3, T0's 'Niveau 1', condition 1 (frozen, tag selector-freeze-2026-12-09)",
  "inputs": {
   "C6_CROSSFAMILY_SELECTOR.json_sha256": "f0cbbd61db289627164ea0cbc3ad45ffde9ccfb39d545df1ee11db02e0a66709",
@@ -109,13 +116,14 @@
  "condition_1": {
   "natural_reading": "non réalisée",
   "strict_reading": "réalisée: both arms have class number 1, so every invariant of T is a function of D; under the strict reading no property counts, level 1 fails and T0's switching rules activate the Fricke fallback",
-  "reading_status": "lecture à confirmer par T0: the two readings give opposite consequences"
+  "reading_status": "ruled by T0: natural reading (D47′, 2026-12-10); the strict reading is recorded, not applied",
+  "verdict_of_record": "non réalisée"
  },
  "condition_2": {
   "status": "non évaluable",
   "reason": "SELECTOR.md §2 marks the Arm V / Arm P / Arm 0 template NOT POSABLE"
  },
- "level_1_reading": "aucun échec établi au niveau 1 ; condition 2 non évaluable",
+ "level_1_reading": "aucun échec établi au niveau 1 (lecture naturelle, D47′) ; condition 2 non évaluable",
  "not_computed": [
   "Aut(X) (lifting of Hodge isometries to X, and preservation of the Kähler/B data, not verified)",
   "elliptic fibrations",
@@ -125,7 +133,6 @@
   "any physical reading of either arm (ledger item 4; F5b)",
   "that |O(T)|, |SO(T)| or the root system of T are automorphisms of X",
   "D45' level 1 (S)(H), the integrity precondition: not evaluated here",
-  "that this standalone checker is 'le protocole' named in T0's clause (T0's call)",
   "'passed': T0's text defines failure only",
   "blindness: the frozen session note already discloses printed structural differences between X_3 and X_4"
  ],
