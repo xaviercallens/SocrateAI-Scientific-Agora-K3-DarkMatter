@@ -1,0 +1,167 @@
+{
+ "certificate": "SEL_L1_CONDITION2_HARD_GATES",
+ "checker": "checkers/check_SEL_L1_condition2_hard_gates.py",
+ "checker_version": "1.0.0",
+ "tier": "B (mechanical reading of certified inputs under a T0 reading)",
+ "t0_ruling": {
+  "decision": "D49′",
+  "date": "2026-12-11",
+  "source": "briefs/T0_DECISIONS_2026_12_11_STREAM2.md",
+  "condition_2_reading": "hard gates",
+  "owner_option_verbatim": "Hard gates C1/C2/C3b/T3",
+  "owner_option_description_verbatim": "X₄ passes the same hard gates as X₃ (D45 certificate « passed »), so condition 2 is réalisée. Level 1 then FAILS and the Fricke fallback activates, with the N = 7 ambiguity to resolve (W₇ has two fixed points).",
+  "gates": [
+   "C1",
+   "C2",
+   "C3-symbolic (C3b)",
+   "T3"
+  ],
+  "C6_in_set": false
+ },
+ "criterion": "SELECTOR.md §3, T0's 'Niveau 1', condition 2 (frozen, tag selector-freeze-2026-12-09)",
+ "condition_2_text": "Le bras de contrôle $X_4$ satisfait exactement les mêmes critères de sélection que $X_3$ à l'issue du test apparié Arm V / Arm P / Arm 0.",
+ "inputs": {
+  "K3_CRITERIA.md_sha256": "86aca72c6e4537c1540877b31c1f345854ceb06702186060bbd924ce03daca4c",
+  "render_status_table.py_sha256": "ddb46f249d43f4f25f829af70c4a1f75481bbb75e85a56c75e40b18ddf7b73b1",
+  "SELECTOR.md_sha256": "35031a63faf902064add7e3afb32910896891d0bc26de3f7a037d35d7d84e592",
+  "pinned_to_tag": true
+ },
+ "gates": {
+  "cooper_s7": {
+   "C1": {
+    "status": "pass",
+    "verdict_or_status": "PASS(60)",
+    "certificate": "C1_mirror_integrality_cooper_s7.json",
+    "sha256": "5e033070a5debeba9d5f39f6f133530e5588d6d8dd81b1d2ae9eabcb5f7e7a00"
+   },
+   "C2": {
+    "status": "pass",
+    "verdict_or_status": "LIVE v6 - accepted by T0 (Xavier) 2026-09-27, in session ('a",
+    "certificate": "C2_cooper_s7_v6.json",
+    "sha256": "789fec2ac3d7fd3c5bfadc91fd2524836dae53147f4d596637182d97d110c078"
+   },
+   "C3": {
+    "status": "pass",
+    "verdict_or_status": "SYM2_OPERATOR_IDENTITY_PROVEN(all-n symbolic; partner revalidated to n=58, mirror q^14)",
+    "certificate": "C3b_symsqrt_cooper_s7.json",
+    "sha256": "9e7a5458aacb32400d19aa9653b2e702f64c58a0fc32aa0da9a08c9bde40c241"
+   },
+   "T3": {
+    "status": "pass",
+    "verdict_or_status": "T3_AGREE(n=7)",
+    "certificate": "T3_LEVEL_CONSISTENCY.json",
+    "sha256": "0c1a7d304fcc46ed9198c2801058252be9bf00542417791f29c894a6e31143af"
+   }
+  },
+  "cooper_s10": {
+   "C1": {
+    "status": "pass",
+    "verdict_or_status": "PASS(60)",
+    "certificate": "C1_mirror_integrality_cooper_s10.json",
+    "sha256": "9abaac3adb45cf4e272c81a5a1a4c9edadac39928e7a18206ec0c488f9d33e91"
+   },
+   "C2": {
+    "status": "pass",
+    "verdict_or_status": "LIVE v5 - promoted from C2_cooper_s10_v4_DRAFT.json on 2026-",
+    "certificate": "C2_cooper_s10_v5.json",
+    "sha256": "bc1f1ebc76dfedd27a9a9e0ae5d66ce3b5f2a2852105885ee329fb93db2f1e4e"
+   },
+   "C3": {
+    "status": "pass",
+    "verdict_or_status": "SYM2_OPERATOR_IDENTITY_PROVEN(all-n symbolic; partner revalidated to n=58, mirror q^14)",
+    "certificate": "C3b_symsqrt_cooper_s10.json",
+    "sha256": "28af8553b05d999931fc9dcd198ed926dc1f2ccc4d82ff488334aae2aeb4677b"
+   },
+   "T3": {
+    "status": "pass",
+    "verdict_or_status": "T3_AGREE(n=10)",
+    "certificate": "T3_LEVEL_CONSISTENCY.json",
+    "sha256": "0c1a7d304fcc46ed9198c2801058252be9bf00542417791f29c894a6e31143af"
+   }
+  }
+ },
+ "condition_2": {
+  "status": "réalisée",
+  "reason": "cooper_s10 passes exactly the gates cooper_s7 passes: ['C1', 'C2', 'C3', 'T3']",
+  "definition": "réalisée iff no gate is 'neither' on either arm and the set of gates passed by cooper_s10 equals the set passed by cooper_s7; any 'neither' gives non évaluable"
+ },
+ "condition_1": {
+  "verdict_of_record": "non réalisée",
+  "source": "check_SEL_L1_structural_separation.evaluate (D47′), recomputed"
+ },
+ "T0_level_1": {
+  "verdict": "échec au niveau 1",
+  "reason": "réalisée: condition 2"
+ },
+ "fallback": {
+  "rule": "The fallback is activated by a failure of D45′ level 1, or of T0's level 1 (structural separation).",
+  "status": "activated",
+  "candidates": "read from data/certificates/D3_FRICKE_FALLBACK.json re-emitted on the same inputs (SELECTOR.md §3); not read by this checker"
+ },
+ "reachability": {
+  "condition_1_used": "non réalisée",
+  "rows": [
+   {
+    "cooper_s7": "all pass",
+    "cooper_s10": "all pass",
+    "D45_level_1": "passed",
+    "condition_2": "réalisée",
+    "T0_level_1": "échec au niveau 1",
+    "fallback_activated": true,
+    "escalated_to_T0": false,
+    "attractor_pick_stands": false
+   },
+   {
+    "cooper_s7": "all pass",
+    "cooper_s10": "C1 fails",
+    "D45_level_1": "inconclusive",
+    "condition_2": "non réalisée",
+    "T0_level_1": "aucun échec établi",
+    "fallback_activated": false,
+    "escalated_to_T0": true,
+    "attractor_pick_stands": false
+   },
+   {
+    "cooper_s7": "C1 fails",
+    "cooper_s10": "all pass",
+    "D45_level_1": "failed",
+    "condition_2": "non réalisée",
+    "T0_level_1": "aucun échec établi",
+    "fallback_activated": true,
+    "escalated_to_T0": false,
+    "attractor_pick_stands": false
+   },
+   {
+    "cooper_s7": "C1 fails",
+    "cooper_s10": "C1 fails",
+    "D45_level_1": "inconclusive",
+    "condition_2": "réalisée",
+    "T0_level_1": "échec au niveau 1",
+    "fallback_activated": true,
+    "escalated_to_T0": true,
+    "attractor_pick_stands": false
+   }
+  ],
+  "attractor_pick_stands_in_some_row": false
+ },
+ "supersedes": {
+  "SEL_L1_STRUCTURAL_SEPARATION.json": [
+   "condition_2",
+   "level_1_reading"
+  ]
+ },
+ "not_covered": [
+  "C2: no failing verdict exists (inherited from check_SEL_D45_L1_integrity)",
+  "C6, outside the set by T0's choice",
+  "the paired arm test Arm V / Arm P / Arm 0, still NOT POSABLE (SELECTOR.md §2)",
+  "T0's level 2"
+ ],
+ "not_claimed": [
+  "any physical reading of any arm or Fricke point (ledger item 4; F5b)",
+  "any score or ranking run (D31')",
+  "that the fallback's surfaces are 'the' K3 of the programme (SELECTOR.md §3)",
+  "validity after a re-emission of any input: rerun (the sha256 values identify the inputs read)"
+ ],
+ "controls": "checkers/test_SEL_L1_condition2_hard_gates_controls.py",
+ "provenance": "Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: checkers/test_SEL_L1_condition2_hard_gates_controls.py | Reviewed-by: T0 N"
+}

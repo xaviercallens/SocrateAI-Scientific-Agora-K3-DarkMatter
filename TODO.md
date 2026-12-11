@@ -68,6 +68,8 @@
 
 - [x] **T0: the December 2026 selector decision — ANSWERED 2026-12-04, option B (D44′, AM-10, ledger item 15;
       `briefs/T0_DECISIONS_2026_12_04_STREAM2.md`). Still open: the fallback's failure criterion and the Arm template (`SELECTOR.md`).**
+      *(Dated note 2026-12-07: T0 chose the entries — D45′, `briefs/T0_DECISIONS_2026_12_07_STREAM2.md`. `SELECTOR.md` now carries them;
+      it is still not frozen: T0's reading and tag are owed, and the level-1 checker is to be written.)*
       Original entry: — the attractor selector coincides with AM-8 SEL-D within
       cooper_s7 (D = −3, T = A₂); choosing X₃ over X₄ is a cross-family ordering that C6 and ledger items 8, 9, 13 bar. Answer
       option A (pairing), B (AM-10 widening) or C (defer), plus the fallback's failure criterion and the Arm template:
@@ -569,6 +571,8 @@ python3 checkers/check_selected_k3_dossier.py               # D26: seven certifi
 python3 checkers/test_selected_k3_dossier_controls.py        # 7 controls
 python3 checkers/check_selected_k3_identification.py         # identifies the AM-8 picks: s7 -> X_3, s10 -> X_4 (table parsed from pinned Takatsu text)
 python3 checkers/test_selected_k3_identification_controls.py  # 10 controls
+python3 checkers/check_pid_regression.py --check             # P-ID v2.1 (checker 1.1.0), CONTROLS ONLY (equation reader + point counter on non-candidates) vs the stored certificate; the run date, the gate blocks and the versions are not compared (an edit of SELECTOR.md does not turn it red); arm mode gated, never run before T0's tag
+python3 checkers/test_pid_regression_controls.py             # 114 controls (reader refusals, tampered line / count, floors, G0 as an equality, RC as a record, verdict / pairing labels / exit code on stand-ins, arm gate refuses today, arm branch of the command line in sanitized sandbox copies only); a skip (R2 disk or git absent) is listed and exits 0 unless --require-all
 # slow (~70 s): python3 checkers/check_nodality_explicit_models.py   (Singular optional second CAS)
 # slow (~2.5 min), run before release: python3 checkers/check_CM_points_rho20.py
 ```
