@@ -108,3 +108,37 @@ only. A Layer T candidate is still what any arm template needs, for the Fricke p
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: the certificate fields quoted above, read from
 `SEL_L1_CONDITION2_HARD_GATES.json` as emitted at this commit | Reviewed-by: T0 N*
+
+## Second round, same day: D51′ and the answers to the D49′ flags
+
+**Taken by:** T0, answering four questions put via AskUserQuestion after the D49′/D50′ work and TE-8.
+
+| # | Question (short) | T0's answer (option label, verbatim) |
+|---|---|---|
+| 1 | Merges (one-time yes per PR, only on green CI at the final head) | « #114 K3-DarkMatter (Recommended) », « #36 DualScale (Recommended) » |
+| 2 | N = 7 | « Both points, no tiebreak (Recommended) » |
+| 3 | Dated notes where X₃ is still named as the pick | « Authorise me to draft them (Recommended) » |
+| 4 | Row 4 of the reachability table | « Defer (Recommended) » |
+
+**Item 1, executed.**
+- #114 was squash-merged as `13cce1b` after all five gates were green on its head `a3043ef`.
+- DualScale #36 (TE-8) was squash-merged as `6347453` after `axiom-rule` was green on `2e91af7`.
+
+**D51′ — N = 7: both W₇ points, no tiebreak.** Both halves of the question were put to T0:
+- strictly, « lever explicitement l'ambiguïté » means deciding between the two points, and D45′ does not decide;
+- a tiebreak chosen now, with D₀ = −28 and −7 already in view, would be post hoc.
+
+T0 chose D45′ as written. The fallback runs **both** W₇-fixed points of cooper_s7, z = 1/27 (D₀ = −28) and z = −1 (D₀ = −7), with
+the same protocol. Neither is "the" K3 of the programme. T0's switching rule is read as discharged by naming both explicitly.
+A tiebreak, if ever wanted, still needs its own T0 text naming the extremised quantity (AM-6).
+
+**Row 4: deferred.** It arises only if X₃ and X₄ both fail the same hard gate, and every gate passes today. The precedence between
+"D45′ inconclusive → escalate" and "T0's level 1 fails → activate" stays open, as a flag.
+
+**Dated notes, drafted on T0's authorisation.** Each is an addition only and needs T0's yes before merging:
+- CLAUDE.md ledger item 15: this PR;
+- DualScale `CLAUDE.md` and `docs/RAPPORT_CLAUDE_CODE_2026-12.md` §1 bis: DualScale PR #37.
+
+The Simulator owner-memo files are not covered by the authorisation and stay flagged.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: merge commits and CI states read from GitHub | Reviewed-by: T0 N*

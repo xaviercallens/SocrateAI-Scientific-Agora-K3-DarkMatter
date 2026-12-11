@@ -158,6 +158,16 @@ contradicts it, the document carries (or needs) a dated correction note.
       - the agreement with the attractor mechanism is not corroboration;
       - `SELECTOR.md` stays a DRAFT until T0 freezes the fallback's failure criterion and the arm template.
     - Reversible by one T0 sentence (restores AM-8 alone).
+    - *(Dated note 2026-12-11, drafted on T0's authorisation; nothing above is edited.)* **The Fricke fallback is activated.**
+      - D49′ reads condition 2 of T0's level 1 as the hard gates. X₄ passes them all, as X₃ does, so level 1 fails
+        (`SEL_L1_CONDITION2_HARD_GATES.json`; `briefs/STREAM2_SEL_L1_FALLBACK_ACTIVATION_2026_12_11.md`).
+      - Fallback points:
+        - cooper_s7, W₇: z = 1/27 (D₀ = −28) and z = −1 (D₀ = −7), both, no tiebreak (D51′);
+        - cooper_s10, W₁₀: z = 1/16 (D₀ = −40).
+      - The C6 computation above is unchanged: X₃ and X₄ are still its picks. But the attractor pick no longer stands as the
+        programme's selection.
+      - Nothing on the fallback points is runnable: the arm template is NOT POSABLE.
+      - No physical reading (item 4).
 
 ## Escalation
 Anything touching a pinned document, a frozen criterion, or this ledger is T0-owned
