@@ -140,3 +140,49 @@ periods and mirror map have an explicit modular parametrisation for Γ₁(12) (p
 toolbox, nothing more.
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11, read directly by the session (producer = verifier) | Verified-by: grep of the PDF text layer for the terms above; references [52], [53], [117] read at their lines | Reviewed-by: T0 N*
+
+## Part 4 (2026-12-11): A1 widened (D50′) — K3 compactifications with CM moduli and a measurable coupling
+
+**Method.** One literature agent, briefed with:
+- T0's four questions verbatim;
+- the sealing clause;
+- an exclusion list of 233 arXiv ids: the eight earlier review briefs, the 17 sources of parts 1–3, and the earlier scout's id list.
+
+It was **not** told the fallback's discriminants (D49′), so that it scouts rather than fits. It ran:
+- 19 INSPIRE queries, carrying physics keywords and record ids only;
+- a screen by title of the papers citing Gukov–Vafa, Harvey–Moore (FHSV), Miller–Moore and Moore hep-th/9807087 (298 citers).
+
+It opened 17 new sources, each quoted from the text layer of an arXiv PDF it downloaded itself; the sha256 prefixes are in its
+report. Producer = verifier. **Spot check by the session:** it re-downloaded three of the PDFs and found the same sha256
+prefixes, with the quoted passages where the agent placed them (1611.09442 p. 5; 1410.0212 p. 2; 2612.15655 p. 40).
+
+**Opened:** 1611.09442, 2612.15655, 1404.7645, hep-th/9611176, 1410.0212, 2608.20459, 1911.09934, hep-th/9903267,
+hep-th/0509109, 2603.17713, 2610.35798, hep-th/9707224, hep-th/9606044, 0710.2959, 2311.12974, 2009.12650, 1110.5318.
+**Barred by the sealing clause, not read:** 1708.07523, 2009.14710, 2202.08277, 2202.08271 (moonshine). About 25 further titles
+were screened and not opened.
+
+| Source (arXiv) | K3 role | Q1 | Q2 | Q3 | Q4 |
+|---|---|---|---|---|---|
+| 0710.2959 Hattori–Matsunaga–Matsuoka–Nakanishi | **no K3**: a CM elliptic curve as T² | partial | partial | closest of all, still no. A measured texture (fermion masses and mixing, CKM λ = 0.22, p. 29) is reproduced by a Galois group of torsion points of a CM curve, but which CM curve it is stays open: « the subsequent problem is open as to how to trace back to … the elliptic curves EΛ with CM » (p. 31) | partial |
+| hep-th/9611176 Harvey–Moore (FHSV); 1410.0212 Yoshikawa | K3 compactification (FHSV; Borcea–Voisin (K3×E)/θ) | no: F₁ is an automorphic form on the period domain, and no value is printed at any CM point | no | no | partial: « The function − log τBCOV is identified with the physical quantity F1 » (1410.0212, p. 2) |
+| hep-th/9606044 Dasgupta–Mukhi | K3 → T⁴/Zₙ branches | partial: τ = i or e^{iπ/3}, fixed by the elliptic fibre, not by T(X) (p. 2) | partial (constant on each branch) | no (a speculation, p. 13) | partial |
+| 1611.09442 Angelantonj–Israël–Sarkis | heterotic T² bundle over K3 | no: « independent of the moduli of the K3 surface » (p. 5); only the torus moduli are arithmetic | no | no | no |
+| 2612.15655 Grimm | a CY fourfold whose W = 0 vacua contain an attractive K3 (p. 40) | no | no | partial: the observed smallness of the cosmological constant is named as the judge of the general programme; nothing is evaluated at a CM point | no |
+
+The other eleven are worldsheet-only, threefold or fourfold, or not K3 (the rational-CFT and Gepner-point sources; 1404.7645,
+whose arithmetic sits at threefold/fourfold orbifold points). Or they use "Chowla–Selberg" for an Eisenstein-series expansion, not
+for CM periods (1110.5318).
+
+**Result.** None of the 17 passes T0's four questions. Q3 fails for every source in which the K3 is a compactification space.
+The closest on Q3 (0710.2959) has no K3.
+
+## State after A1, parts 1 to 4
+
+- **No candidate was found among the sources read.** That is 33 arXiv ids opened in the four parts (11 in part 1, counting 2510.12885; 4 in part 2; 1 in
+  part 3; 17 in part 4), beyond the ~170 of the earlier rounds. This is a statement about the sources read, not a proof that none exists.
+- No Layer T is admitted; only T0's text can admit one.
+- The arm template stays NOT POSABLE, for X₃ and X₄ and equally for the Fricke points named after D49′.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11, from one literature agent's report (producer = verifier) and a
+three-PDF spot check by the session | Verified-by: sha256 prefixes and quoted passages of 1611.09442, 1410.0212, 2612.15655
+re-checked by the session | Reviewed-by: T0 N*
