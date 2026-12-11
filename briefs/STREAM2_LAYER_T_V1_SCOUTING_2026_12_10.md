@@ -118,3 +118,25 @@ names a measurement or defined observable that reads a value at a CM point. Over
   This placement is the agent's reading (tier C). No source evaluates the muon g−2 integral at these points.
 
 **State.** A1, part 1 and part 2, found no Layer T candidate that T0 could admit. The arm template stays NOT POSABLE.
+
+## Part 3 (2026-12-11): the last unopened source, arXiv:2511.19245
+
+Read by this session directly, not by an agent, from the text layer of the arXiv PDF (v1, sha256 prefix `be6d1d4ff7c77f96`).
+No page image was checked. Producer = verifier.
+
+| Source (arXiv) | K3 type: admissible for the selector? | Q1 | Q2 | Q3 | Q4 |
+|---|---|---|---|---|---|
+| 2511.19245 Duhr–Maggio, "Three-loop banana integrals with three equal masses" | Feynman K3 (maximal cuts of the three-loop banana, three of four masses equal): **not admissible** (sealing clause) | no: "CM", "discriminant", "Picard" and "lattice" occur only in reference titles, never in the body. It prints the K3 periods as products of periods of two different elliptic curves (p. 6) and a Γ₀(12) Hauptmodul for the mirror map (eq. 2.32, p. 8) | no: no value printed at any CM point | no: no measurement named. The conclusion (p. 18) points to a K3 in gravitational-wave scattering, its ref. [117] = Dlapa–Kälin–Liu–Porto 2403.04853 (4PM), which is the k3_astro 4PM route and is itself under the sealing clause | partial: two mass ratios |
+
+**Second-source check of the part 2 correction.** Its references [52] and [53] read: [52] = 2502.15325, C. Duhr, "Modular forms
+for three-loop banana integrals"; [53] = 2502.15326, C. Duhr and S. Maggio, "Feynman integrals, elliptic integrals and
+two-parameter K3 surfaces". This matches part 2.
+
+**Result.** Every source named in parts 1 and 2 has now been opened. None passes T0's four questions, and Q3 fails in every one.
+A1 has no candidate that T0 could admit; the arm template stays NOT POSABLE.
+
+**Side finding, for the k3_astro programme only (sealing clause: not used for the selector).** A two-parameter K3 family whose
+periods and mirror map have an explicit modular parametrisation for Γ₁(12) (p. 8). Recorded as a pointer for the period
+toolbox, nothing more.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11, read directly by the session (producer = verifier) | Verified-by: grep of the PDF text layer for the terms above; references [52], [53], [117] read at their lines | Reviewed-by: T0 N*
