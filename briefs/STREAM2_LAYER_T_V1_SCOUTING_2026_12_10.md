@@ -186,3 +186,142 @@ The closest on Q3 (0710.2959) has no K3.
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11, from one literature agent's report (producer = verifier) and a
 three-PDF spot check by the session | Verified-by: sha256 prefixes and quoted passages of 1611.09442, 1410.0212, 2612.15655
 re-checked by the session | Reviewed-by: T0 N*
+
+## Part 5 (2026-12-11): statistical mechanics and condensed matter (D52′)
+
+**Origin.** T0 asked for a new Layer T search without naming a domain (« Nouvelle recherche couche T »;
+`briefs/T0_DECISIONS_2026_12_11_STREAM2.md`, third round, D52′). The session chose the domain as an assumption, recorded as
+such in D52′: lattice Green functions, densities of states, Watson integrals, spanning-tree and Mahler-measure constants, and
+the Ising class. T0 may redirect it.
+
+**Method.** One literature agent, briefed with:
+- T0's four questions verbatim;
+- the sealing clause, with banana Feynman integrals out of scope for this round (a source whose K3 is the banana K3 was to be
+  marked "barred, not read");
+- an exclusion list of 254 arXiv ids, which contains every arXiv id named in parts 1–4 of this brief (checked by script).
+
+**Lead map, disclosed.** The agent was pointed to an earlier general literature review on K3 surfaces in physics, stored in the
+DualScale k3_astro worktree (`research_notes/Surfaces K3 en physique revue/reseaux_green_ising.md`), and to its source cache,
+as a map of leads only. It took no claim from it and re-opened every source. Two consequences follow:
+- this part's coverage of the domain shares that review's blind spots;
+- the file of the best candidate below (PS89) comes from that review's cache, because Springer refused a fresh download.
+
+**Searches.** Physics keywords and paper ids only:
+- 37 arXiv API keyword queries;
+- 5 alphaXiv semantic searches;
+- Semantic Scholar citation lists of PS89 (59 citing items), 1207.2815 (25) and 1208.6240 (9);
+- 3 Crossref lookups.
+About 210 entries were screened by title or abstract (the agent's count).
+
+**Opened: 13 sources.** 12 arXiv PDFs downloaded fresh, and one book chapter, Peters–Stienstra 1989 (PS89), read as a cached
+scan with an OCR text layer. All were quoted from the `pdftotext -layout` text layer with page numbers. Producer = verifier.
+
+**Spot check by the session.**
+- 1208.6240, 1207.2815 and 2112.09592 were re-downloaded from arXiv into new directories. The sha256 prefixes match the agent's.
+- The quoted passages are at the pages given:
+  - 1208.6240 p. 5 ("T(Yk ) is its transcendental lattice") and p. 6 ("For k = 6, | det T(Y6 )| = 24, rank = 0");
+  - 1207.2815 p. 2 ("refers to it as the tree entropy"), p. 20 ("Since g1 (6) = λsc") and p. 28 (ref. [34], "In progress");
+  - 2112.09592 p. 2 ("Y6 [2 0 12]");
+  - PS89 p. 1, printed p. 110 ("physical interpretation as density of states function").
+- PS89: the sha256 of the cached original equals that of the agent's copy. That compares the same scan twice; it is not an
+  independent check against the publisher's text.
+- The Q3 "no" of the two Q1-yes sources (1208.6240, 0803.0413) was re-checked by a case-insensitive search for physics wording
+  (Fermi, density, Green, spanning, physic, energy, electron, observable, random walk, Ising). Outside the reference lists, the only
+  hits are "Mahler measure of …".
+
+| # | Source | K3 family, as printed | Q1 | Q2 | Q3 | Q4 | sha256[:16] |
+|---|---|---|---|---|---|---|---|
+| S1 | Peters–Stienstra 1989, LNM 1399, pp. 110–127 (no arXiv; cached scan, OCR) | Apéry–Fermi pencil ξ₁+ξ₁⁻¹+ξ₂+ξ₂⁻¹+ξ₃+ξ₃⁻¹ = s. Generic T printed (OCR) as H ⊥ ⟨12⟩ (Cor. 1, p. 116), T also at s = ±6, ±2 (Remark 1) | partial: T enters the period vector and the monodromy group (Thm 6, p. 125); no density-of-states value carries T | partial: no value printed at any Picard-20 fibre | **yes**: the period over the real torus "has a physical interpretation as density of states function" (p. 110) | no: s is "essentially the energy of the electron", a family parameter | a8c0fbeb15b7a705 |
+| S2 | 1207.2815 Guttmann–Rogers | no K3 named (grep: 0 hits) | no: λ_sc as an L-value of a modular form, no T(X) | partial | **yes**: the spanning-tree constant, "tree entropy" (p. 2) | no | 540fb5f56defb6d2 |
+| S3 | 1208.6240 Bertin–Feaver–Fuselier–Lalín–Manes | Apéry–Fermi P_k, singular members Y_k | **yes**: m(P_k) in terms of \|det T(Y_k)\|^{3/2} and L(T(Y_k), 3) at k = 2, 3, 6, 10, 18 (pp. 3, 5) | **yes**: \|det T(Y_k)\| = 24, 15, 120 at k = 6, 3, 18 (p. 6) | no: no observable named | no | c38b4ee1a1256262 |
+| S4 | 0803.0413 Bertin | same pencil, member Y₁₀ | **yes**: m(P₁₀) with \|det T_{Y₁₀}\|^{3/2} (p. 3); "only the transcendental lattice is relevant for the Mahler measure" (p. 2) | partial | no | no | 5eac26c6f393b304 |
+| S5 | math/0501153 Bertin | same pencil; generic T printed (p. 5) | partial: CM fields, not T, at singular members | yes: m(P₂), m(P₃), m(P₆) as L-values (Thm 4.1, p. 11) | no | no | 7ff2d645e4336c72 |
+| S6 | 2112.09592 Bertin–Lecacheux | Y_k column only (X_k and Z_k columns barred, not read) | partial: T only, no derived quantity | yes, **for T itself**: table of T(Y_k), e.g. Y₆ [2 0 12] (p. 2) | no | no | fc096c4eb5e78c51 |
+| S7 | 1205.4803 Samart | bcc-type family | partial: CM newforms, no T | yes | no | no | 1e9547ff361f5a02 |
+| S8 | 1309.7730 Samart | bcc-type family X_s, generic Picard number 19 | partial | partial | no | no | a0c062b227bbb017 |
+| S9 | 1004.1435 Guttmann | cubic lattice Green functions; no K3 named | no | no | **yes**: Watson integral = lattice Green function at z = 1 (p. 4) | no | 64563939c4b47f4a |
+| S10 | 2608.28141 (2026 preprint) | hyperkagome lattice Green function; K3 only as reported from Lian–Yau (p. 14) | no | no | **yes**: Green function, local density of states, return probabilities (p. 2) | no | 549f0d1a87b70793 |
+| S11 | 2611.26076 (2026 preprint) | quartic Mahler measure n₄(s); no K3 surface named | no | yes: at Heegner points | no | no | 6ba23c6c9c5178e0 |
+| S12 | 1007.0535 Bostan et al. (2D Ising) | K3 only in a footnote (Apéry family); the CM points are those of an elliptic curve | no | no | no | no | 63ee35636701fb69 |
+| S13 | 2502.11025 Shimada | Apéry–Fermi, generic member, Aut(X) | no | no | partial: a physics origin named, no observable | no | b143e40258679bff |
+
+**Result.** None of the 13 passes T0's four questions. From the agent's table, counted by script:
+- Q4 is no for all 13.
+- Q3 is yes for 4 (S1, S2, S9, S10); Q1 is yes for 2 (S3, S4); no source has both.
+
+The question that fails has moved. In parts 1–4 no source was marked Q3 yes. Here four are, but the quantity each one names
+carries no printed T(X)-arithmetic (Q1 partial or no), and Q4 fails in all 13.
+
+**Best single source: S1, Peters–Stienstra 1989.** It is the only source opened that names a physical observable (the density of
+states, as a period over the real torus), puts it on a K3 family whose T is printed, and ties the monodromy of that period to T.
+It prints no density-of-states value at any special or CM fibre (Q1, Q2 partial), and it identifies no physical variable with a
+datum of T (Q4 no).
+
+**A chain across sources: the agent's reading, quarantined.** The agent assembled a chain from separate printed statements:
+- S2 gives the simple-cubic spanning-tree constant, at z = 1, as a logarithmic Mahler measure of the Apéry–Fermi polynomial;
+- S3 prints m(P₆) through |det T(Y₆)| and L(T(Y₆), 3);
+- S6 prints T(Y₆) = [2 0 12].
+
+No single source prints the chain. Its gaps:
+- two identifications across notations are unchecked: S2's g₁ with S3's m(P_k), and S2's L(f, 3) with S5's L-value;
+- S2's L-value formula rests on a reference printed as "In progress" (ref. [34], p. 28).
+
+Even if every link held, Q4 would stay no: no source identifies z, s or k with a datum of T. Checking the L-value equality would be
+a numerical experiment, so under the standing rule it would need pre-registration under a tag first. It is offered to T0 as an
+option. It was not run.
+
+**Not obtained:**
+- Glasser–Zucker 1977 (PNAS): HTTP 403 and a stub page;
+- Zucker 2011 (J. Stat. Phys.) and a fresh copy of PS89: Springer client challenge;
+- Joyce 1973–2003 and Watson 1939: no arXiv version found, publishers not tried;
+- a 2024 paper on torsion-weighted spanning-acycle entropy and Mahler measures (DOI 10.1007/s41468-024-00163-y). It cites both S2
+  and S3, and it is the main unread lead;
+- three J. Phys. A / J. Stat. Mech. papers on spanning-tree generating functions (2021, 2022, 2025): no arXiv version found.
+
+**Not opened, by rule.**
+- On the exclusion list: 1406.2664, 1809.04970, 2502.15325.
+- Barred as banana-side:
+  - eight arXiv ids: math/0407327, 0801.0891, 0801.4813, 1604.03057, 1706.08308, 2610.04772, 0803.1007, 1801.02182;
+  - the X_k and Z_k columns of 2112.09592;
+  - the Verrill family of math/0501153;
+  - the diamond and fcc lines of 1207.2815;
+  - the Ising-class Bessel-moment integrals.
+
+### « Ce que ce module ne prouve pas » (part 5)
+
+- Not that no source passes. No candidate was found among the 13 sources read. The unobtained leads were not read, the 2024
+  spanning-acycle paper above in particular.
+- The coverage of this domain was steered by one earlier review's lead map. Its blind spots are this part's.
+- The PS89 quotes come from an OCR layer of a cached scan that was not re-fetched from the publisher. The bracketed lattice
+  readings are the agent's.
+- The chain above is unchecked and is not a pass. Nothing was computed. No band-edge or van Hove reading of s = ±6 is claimed,
+  because no source read prints one.
+- Producer = verifier for the 13 readings. The session's spot check covers four sources, plus the Q3 marks of two.
+- Nothing here bears on the selector:
+  - no Layer T is admitted;
+  - the four questions are unchanged;
+  - the lattices printed in these sources are not compared with any register candidate or fallback point.
+- No result of the DualScale `k3_astro/` work, no quarantined construction and no banana source was used as evidence.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11, from one literature agent's report (producer = verifier) and a
+four-source spot check by the session | Verified-by: the session re-downloaded 1208.6240, 1207.2815 and 2112.09592 (same
+sha256 prefixes) and located the quoted passages at their pages; PS89 cache versus copy only (the same scan, not independent);
+the Q3 marks of 1208.6240 and 0803.0413 were re-checked by keyword search | Reviewed-by: T0 N*
+
+## State after A1, parts 1 to 5
+
+- **No candidate was found among the sources read.** 45 arXiv ids were opened in the five parts (33 in parts 1–4, 12 in
+  part 5), plus one book chapter in part 5 (Peters–Stienstra 1989), beyond the ~170 of the earlier rounds. This is a statement
+  about the sources read, not a proof that none exists.
+- In part 5 a physical observable read off a K3 period is in print (PS89's density of states, Q3 yes), but Q4 is no in all
+  13 sources: no source opened identifies a physical variable with a datum of T.
+- No Layer T is admitted; only T0's text can admit one.
+- The arm template stays NOT POSABLE, for X₃ and X₄ and equally for the Fricke points named after D49′.
+- Options open to T0, none of them started:
+  - read the unobtained sources, which needs publisher access;
+  - pre-register the L-value check of the chain;
+  - redirect D52′'s domain;
+  - close A1.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: counts computed from the part tables (33 + 12 arXiv ids,
+no part-5 id among the 254 excluded) | Reviewed-by: T0 N*

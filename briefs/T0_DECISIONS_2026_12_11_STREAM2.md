@@ -142,3 +142,58 @@ A tiebreak, if ever wanted, still needs its own T0 text naming the extremised qu
 The Simulator owner-memo files are not covered by the authorisation and stay flagged.
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: merge commits and CI states read from GitHub | Reviewed-by: T0 N*
+
+## Third round, same day: D52′ (a fifth Layer T round) and three housekeeping answers
+
+**Taken by:** T0, answering four questions put via AskUserQuestion after all of the day's PRs were merged.
+
+| # | Question (short) | T0's answer (option label, verbatim) |
+|---|---|---|
+| 1 | The selector after the fallback: nothing is runnable on the three named points | « Nouvelle recherche couche T » |
+| 2 | Draft PR #109 (cooper_s10 audit, kept as a backup since 2026-12-09) | « Garder en brouillon (Recommandé) » |
+| 3 | The stale `refs/MANIFEST.md` hash of `lean_attestations_rankjump_2026_09_27.json` | « Correction + contrôle CI (Recommandé) » |
+| 4 | Simulator files that still name X₃ as the pick | « Autoriser des notes datées (Recommandé) » |
+
+The session had recommended recording the state (option « Consigner l'état (A3) ») for question 1. T0 chose otherwise. The choice
+is recorded verbatim.
+
+**D52′ — a fifth Layer T round (A1, part 5).** T0 did not name a domain, although the option invited one. **The session chose it,
+and this is an assumption, not a T0 text:** statistical mechanics and condensed-matter physics (lattice Green functions, return
+probabilities and Watson integrals, densities of states, Ising-class integrals).
+- None of the earlier rounds covered this domain. T1, R1–R4 and parts 1–4 covered compactifications, flux vacua, dark energy and
+  inflation, attractors, F-theory on K3×K3 and the banana Feynman integrals.
+  - Checked on 2026-12-11 by a keyword search ("lattice Green", "Watson integral", "random walk", "return probability", "Ising")
+    of the selector briefs and of the first 3000 characters of every downloaded paper text of T1 and R1–R4.
+  - The only hits were substrings such as « realising ».
+  - This is a search of what was downloaded, not a proof.
+- In this domain, values at singular points of K3 families are printed and are read by defined observables (return
+  probabilities), which bears on Q3.
+- The domain is to be changed if T0 names another.
+
+The round reuses part 4's discipline:
+- T0's four questions verbatim;
+- the sealing clause;
+- an exclusion list of 254 arXiv ids (part 4's 233, plus its 17 opened and 4 barred);
+- the fallback's discriminants were not given to the agent.
+
+Banana Feynman integrals are barred by the sealing clause and stay out of scope. The result is part 5 of
+`briefs/STREAM2_LAYER_T_V1_SCOUTING_2026_12_10.md`.
+
+**Item 2.** #109 stays a draft.
+- `main` was merged into its branch (a1425b4, not rebased). The only conflict was `refs/MANIFEST.md`, two appends at the same
+  place, resolved as their union.
+- The five Agora CI gates were green on a1425b4 (run 48772963806).
+- Its six control scripts are not in CI. They pass locally (producer = verifier).
+
+**Item 3.** K3-DarkMatter PR #116:
+- the row is corrected with a dated note that keeps the old hash visible;
+- `checkers/test_refs_manifest_hashes_controls.py` is added to Gate D;
+- the five files of `refs/` that the manifest does not list are frozen as a ratchet, not vouched for.
+
+**Item 4.** Simulator PR #28: dated notes in `CLAUDE.md`, `ROADMAP.md` and `docs/RAPPORT_CLAUDE_CODE_2026-12.md` §1 bis, nothing
+deleted. `FUTURE_DIRECTIONS.md` §5 has stale wording ("activated only by the … paired control") but does not name X₃. It is
+flagged, not edited.
+
+Each PR needs T0's own yes before merging.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: CI states and commits read from GitHub | Reviewed-by: T0 N*
