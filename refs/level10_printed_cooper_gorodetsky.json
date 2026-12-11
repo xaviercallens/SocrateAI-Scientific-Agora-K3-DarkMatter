@@ -1,0 +1,63 @@
+{
+ "_what": "Level-10 statements about sum_k C(n,k)^4 printed in two sources, transcribed from page images on 2026-12-08. Nothing here is trusted by a checker before it is recomputed.",
+ "cooper_2302_00757": {
+  "source": {
+   "arxiv": "2302.00757v2",
+   "title": "Apéry-like sequences defined by four-term recurrence relations",
+   "author": "Shaun Cooper",
+   "pdf_sha256": "f4a87e20e3a04cd4da3284cea945945cd3d18d22b2c33e1f81dcff048656d438",
+   "pinned_at": "SocrateAI-Scientific-Agora-LeanMaster papers/foundations/2302_00757.pdf"
+  },
+  "theorem_4_2": {
+   "page": 15,
+   "w_eta_exponents": {
+    "1": -4,
+    "2": 4,
+    "5": -4,
+    "10": 4
+   },
+   "relation": "1/X = 1/w + 8 + 16 w",
+   "relation_alpha_beta_gamma": {
+    "alpha": 16,
+    "beta": 8,
+    "gamma": 1
+   },
+   "Z": "Z = eta1 eta2 eta5 eta10 / X^(3/4)",
+   "Z4_X3_eta_exponents": {
+    "1": 4,
+    "2": 4,
+    "5": 4,
+    "10": 4
+   },
+   "recurrence": "(n+1)^3 T(n+1) = 2(2n+1)(3n^2+3n+1) T(n) + 4n(16n^2-1) T(n-1)",
+   "recurrence_middle": "2*(2*n+1)*(3*n**2+3*n+1)",
+   "recurrence_last": "4*n*(16*n**2-1)",
+   "expansion": "Z = sum_n {sum_j C(n,j)^4} X^n",
+   "proof_printed": "Parts (a) and (c) follow from Theorems 10.15, 10.17, 10.19 and 10.24 in [16] (Cooper, Ramanujan's Theta Functions, Springer 2017; not obtained)"
+  }
+ },
+ "gorodetsky_2102_11839": {
+  "source": {
+   "arxiv": "2102.11839v2",
+   "title": "New representations for all sporadic Apéry-like sequences, with applications to congruences",
+   "author": "Ofir Gorodetsky",
+   "pdf_sha256": "520da4b0171128d22971d7398f79a1aa6cd760c2412b34a78ba5120adc371ee1",
+   "pinned_at": "SocrateAI-Scientific-Agora-LeanMaster papers/foundations/2102_11839.pdf"
+  },
+  "table_p3": {
+   "page": 3,
+   "a_b_c_d": [
+    6,
+    2,
+    -64,
+    4
+   ],
+   "name": "s10",
+   "formula": "u_n = sum_{k=0}^{n} C(n,k)^4"
+  },
+  "proposition_3_3": {
+   "page": 10,
+   "s10_laurent_polynomial": "(x*y*z)**-1*(x+1)*(y+1)*(z+1)*(x*y*z+1)"
+  }
+ }
+}

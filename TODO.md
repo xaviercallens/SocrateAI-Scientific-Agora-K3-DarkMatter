@@ -6,6 +6,26 @@
 > D = −3) selected, X₄ (cooper_s10, D = −4) its paired control arm; not a score (§4, D31′); ledger item 15. `SELECTOR.md` stays a DRAFT
 > until T0 gives the fallback's failure criterion and the Arm template.
 >
+> **2026-12-09 (owner's direction, record):** "Ok on garde le pivot et la s10 en backup". The K3-Astro pivot continues
+> (DualScale-LeanProposal PR #15); the cooper_s10 K3 audit of this branch is kept as the backup line, unchanged.
+>
+> **2026-12-08, cooper_s10 K3 audit (record, not a gate; PR #109, draft, not merged):**
+> - The geometric object behind cooper_s10, the Laurent pencil member S_L, has two invariants that agree with the Inose model W_x
+>   at x = −h/(h+1). The agreement is an identity in ℚ(h) on the generic member and holds exactly at the probes: verdict
+>   `S10_LAURENT_WEIERSTRASS_GENERIC_MEMBER_EXACT+PROBES_PASS(4)` in `data/certificates/S10_LAURENT_WEIERSTRASS.json`, read in
+>   `docs/COOPER_S10_K3_AUDIT.md` §6.5. Tier B. Limits stated there:
+>   - generic member only;
+>   - the Weierstrass equation itself is not written;
+>   - symbolic orders by one system (SageMath);
+>   - producer = verifier;
+>   - no kernel proof;
+>   - nothing over ℚ;
+>   - the twist by −3h is unexplained.
+> - Kodaira symbols are written for the exhibited fibration on the pencil member only. This is T0's extension of D46′; item 10's
+>   dated note is T0's to write (text proposed in `briefs/T0_DECISIONS_2026_12_08_STREAM2.md`).
+> - Nothing is concluded about physics or about X₃/X₄.
+> - P-ID v2.1 (PR #108): reader, checker and controls repaired after code review; arm mode refuses until T0's tag on `SELECTOR.md`.
+>
 > **2026-12-05, D3 run (record, not a gate):**
 > - The s10 curve is Γ₀(10)\*, the memo's "Γ₀(10)+" in Conway–Norton notation. The Fricke-only Γ₀(10)+10 fails Gauss–Bonnet.
 > - The fallback is ambiguous at N = 7 (D = −28, −7) and unique on X₀(10)\* (D = −40, two Γ₀(10)-classes).
@@ -499,6 +519,20 @@ python3 checkers/check_certified_monodromy_L2.py --family cooper_s10  # ~30 s: s
 python3 checkers/test_certified_monodromy_L2_controls.py     # ~70 s: scrambled operator refused; every rigorous helper is a real bound
 python3 checkers/check_inose_model_M7.py                      # ~15 s: explicit M_7 Inose/CDLW model over z; sigma^2-4pi zeros = W_7 fixed points + CM points
 python3 checkers/test_inose_model_M7_controls.py              # 7 controls (scrambled z refused; level 5 does not fit; wrong pole order fails)
+python3 checkers/check_s10_dps_bridge.py                      # ~10 s: cooper_s10 <-> DPS 2408.02994 (A.8)/(C.68)/(C.69); z = u(1+u), u = 1/J10+; PASS(80)
+python3 checkers/test_s10_dps_bridge_controls.py              # 15 controls (M_5 sequence, wrong substitutions/maps, tampered certificate must fail)
+python3 checkers/check_s10_newton_polytope.py                 # Newton polytope of the s10 Laurent polynomial: reflexive; Sage leg optional
+python3 checkers/test_s10_newton_polytope_controls.py         # 7 controls (2*Delta, cube, pushed vertex, coplanar must fail)
+python3 checkers/check_inose_model_M10.py                     # ~15 s: explicit Inose-Weierstrass model over the J10+ line; orders only; PASS(90)
+python3 checkers/test_inose_model_M10_controls.py             # 15 controls incl. the level-7 positive control against INOSE_MODEL_M7.json
+python3 checkers/check_inose_model_M10_fibre_types.py         # fibre types of W_x by vanishing orders (D46', W_x only; items 3 and 10 otherwise stand)
+python3 checkers/test_inose_model_M10_fibre_types_controls.py # 10 controls (non-minimal, inconsistent orders, non-uniform, table swap)
+python3 checkers/check_s10_laurent_junction.py                # several minutes: Laurent pencil over the J10+ line: rank-19 lattice of curves = U+E8^2+<-20>, two extended-E8 fibres; Frobenius traces vs W_x, PASS(n)
+python3 checkers/test_s10_laurent_junction_controls.py        # 22 controls (no conics -> rank 18, tampered intersection, wrong parameter/twist/rank must fail)
+python3 checkers/check_s10_laurent_weierstrass.py --no-sage   # pencil member vs W_x at the level of equations: normal-form invariants equal at x = -h/(h+1), identity over Q(h) on the generic member + exact at the probes; pure-Python legs, from the stored SageMath outputs
+python3 checkers/check_s10_laurent_weierstrass.py --no-write  # the same with the SageMath leg re-run (several minutes; needs sage)
+python3 checkers/test_s10_laurent_weierstrass_controls.py     # controls (tampered witness, tampered eliminant, x = h and x = h + 1, forms on another member, one order too many -> no form; generic member: tampered point, quartic, form, wrong h, A and B exchanged)
+python3 scripts/render_cooper_s10_k3_audit.py --check         # docs/COOPER_S10_K3_AUDIT.md matches the six certificates
 python3 checkers/check_inose_fibration_multiplicities.py      # ~10 s: KS J9 equation (transcription verified) -> Inose K3; orders {10,10,2,1,1} at both loci
 python3 checkers/test_inose_fibration_multiplicities_controls.py # 7 controls (transcription errors refused; exceptional set discriminating)
 python3 checkers/check_lean_attestations_rankjump.py --verify-source-files # overlay lattice_tier from kernel statements; A7 skipped if the producer worktree is absent

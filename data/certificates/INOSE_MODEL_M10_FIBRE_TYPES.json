@@ -1,0 +1,576 @@
+{
+ "certificate": "INOSE_MODEL_M10_FIBRE_TYPES",
+ "checker": "check_inose_model_M10_fibre_types.py",
+ "date": "2026-12-08",
+ "tier": "B",
+ "status": "record, not a gate",
+ "authorisation": {
+  "decision": "D46'",
+  "date": "2026-12-08",
+  "brief": "briefs/T0_DECISIONS_2026_12_08_STREAM2.md",
+  "T0_choice_verbatim": "Lever D14′ pour W_x par l'algorithme de Tate",
+  "scope": "the model W_x of INOSE_MODEL_M10.json only",
+  "ledger_items_still_in_force": [
+   "item 3: no fibre type from L2 or L3 exponents, at any locus",
+   "item 10: no fibre type for the level-7 model and its Kuwata-Shioda fibration"
+  ],
+  "reversal": "one T0 sentence; this certificate is then withdrawn and INOSE_MODEL_M10.json (orders only) is unaffected"
+ },
+ "derivation": "vanishing orders (v(a), v(b), v(Delta)) of the explicit Weierstrass form, read through Schuett-Shioda Table 1 (Tate's algorithm in characteristic 0); geometric types only",
+ "inputs": {
+  "data/certificates/INOSE_MODEL_M10.json": "920200b455a7c342deb0a15f457342437b63559b8859906fb2fd2741d1a15ed2",
+  "refs/kodaira_table_schuett_shioda.json": "b9bbeedcd0aec099f77643e95de87da2d8dcfcbc4430c1fc10f9afeb8b0b92e0"
+ },
+ "model": "y^2 = X^3 - 3 N(x) t^4 X + t^5 (t^2 - 2 M(x) t + 12^6 (x+1)^7)",
+ "K2_where_a_or_b_vanish_on_R": {
+  "Res_t(R, t)": "8916100448256*(x + 1)**14",
+  "Res_t(R, q)_factor_exponents": [
+   [
+    "x + 1",
+    14
+   ],
+   [
+    "x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144",
+    6
+   ]
+  ]
+ },
+ "generic_x": {
+  "probes": [
+   "3",
+   "7",
+   "5/11"
+  ],
+  "types": [
+   "II*",
+   "II*",
+   "I1",
+   "I1",
+   "I1",
+   "I1"
+  ],
+  "places": [
+   {
+    "place": "t = 0",
+    "points": 1,
+    "orders": [
+     4,
+     5,
+     10
+    ],
+    "type": "II*"
+   },
+   {
+    "place": "t = infinity",
+    "points": 1,
+    "orders": [
+     4,
+     5,
+     10
+    ],
+    "type": "II*"
+   },
+   {
+    "place": "roots of a factor of degree 4 in t",
+    "points": 4,
+    "orders": [
+     0,
+     0,
+     1
+    ],
+    "type": "I1"
+   }
+  ]
+ },
+ "special_x": [
+  {
+   "x_factor": "x",
+   "z": "infinity",
+   "divides": [
+    "M",
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    2
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I2",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**2 - 16*x - 16",
+   "z": "1/16",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**2 - 12*x - 12",
+   "z": "1/12",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**2 - 4*x - 4",
+   "z": "1/4",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**2 - x - 1",
+   "z": "1",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**3 - 7*x**2 - 16*x - 9",
+   "z": "root of [-1, 5, 14, 81] (ascending)",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**4 - 13*x**3 - 43*x**2 - 39*x - 9",
+   "z": "root of [1, -5, -122, -396, 81] (ascending)",
+   "divides": [
+    "D"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    1,
+    1
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "I1",
+    "I1",
+    "I2"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      4,
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      0,
+      0,
+      1
+     ],
+     "type": "I1"
+    },
+    {
+     "place": "roots of a factor of degree 1 in t",
+     "points": 1,
+     "orders": [
+      0,
+      0,
+      2
+     ],
+     "type": "I2"
+    }
+   ]
+  },
+  {
+   "x_factor": "x**6 + 232*x**5 + 1400*x**4 + 2720*x**3 + 2320*x**2 + 912*x + 144",
+   "z": "root of [1, 224, -480, 39200, 217600, -32256, 20736] (ascending)",
+   "divides": [
+    "N"
+   ],
+   "orders": [
+    10,
+    10,
+    2,
+    2
+   ],
+   "types": [
+    "II*",
+    "II*",
+    "II",
+    "II"
+   ],
+   "places": [
+    {
+     "place": "t = 0",
+     "points": 1,
+     "orders": [
+      "inf",
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "t = infinity",
+     "points": 1,
+     "orders": [
+      "inf",
+      5,
+      10
+     ],
+     "type": "II*"
+    },
+    {
+     "place": "roots of a factor of degree 2 in t",
+     "points": 2,
+     "orders": [
+      "inf",
+      1,
+      2
+     ],
+     "type": "II"
+    }
+   ]
+  }
+ ],
+ "verdict": "INOSE_MODEL_M10_FIBRE_TYPES_COMPUTED",
+ "not_claimed": [
+  "any fibre type at a cooper_s10 locus read from the operator: these are fibres of one elliptic fibration on the surface W_x, x being a point of the J10+ line",
+  "split or non-split forms over Q(x)",
+  "the Mordell-Weil group or the Neron-Severi lattice of W_x",
+  "anything about the level-7 model; anything about a candidate surface or the selector; any physical reading"
+ ],
+ "provenance": "Generated-by: Claude (Fable 5.2), Stream 2 | Verified-by: checkers/test_inose_model_M10_fibre_types_controls.py | Reviewed-by: N"
+}
