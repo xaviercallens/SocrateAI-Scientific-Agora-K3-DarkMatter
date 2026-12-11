@@ -178,8 +178,8 @@ The closest on Q3 (0710.2959) has no K3.
 
 ## State after A1, parts 1 to 4
 
-- **No candidate was found among the sources read.** That is about 34 sources opened in the four parts, beyond the ~170 of the
-  earlier rounds. This is a statement about the sources read, not a proof that none exists.
+- **No candidate was found among the sources read.** That is 33 arXiv ids opened in the four parts (11 in part 1, counting 2510.12885; 4 in part 2; 1 in
+  part 3; 17 in part 4), beyond the ~170 of the earlier rounds. This is a statement about the sources read, not a proof that none exists.
 - No Layer T is admitted; only T0's text can admit one.
 - The arm template stays NOT POSABLE, for X₃ and X₄ and equally for the Fricke points named after D49′.
 
