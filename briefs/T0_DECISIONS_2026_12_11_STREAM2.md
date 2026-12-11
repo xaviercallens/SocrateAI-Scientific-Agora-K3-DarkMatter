@@ -80,6 +80,11 @@ parts 1 to 3 has already been read, and none passes the four questions.
 It was given no target discriminant: the fallback's points were not named to it, so that it scouts rather than fits. Its result is
 appended to the scouting brief when it lands.
 
+*Dated note (same day).*
+- **Item 1 executed.** PR #113 was squash-merged as `5331ddf` after all five CI gates were green on its head `08b98f5`.
+- **D50′ executed.** None of the 17 new sources passes the four questions, and Q3 fails for every K3 compactification read
+  (scouting brief, part 4).
+
 **Scope after D49′.** Level 1 having failed, no level-2 verdict decides anything about the fallback; such a verdict is recorded
 only. A Layer T candidate is still what any arm template needs, for the Fricke points as much as for X₃ and X₄.
 
