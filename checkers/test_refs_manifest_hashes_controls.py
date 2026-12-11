@@ -10,9 +10,10 @@ What is checked
   and the file's sha256 equals the row's (positive control, on the real manifest).
 - The parser is not vacuous: it must find at least MIN_PINNED_ROWS hash-pinned rows.
 - The manifest's header says every file in refs/ must be listed. Five files were not listed
-  on 2026-12-11; they are frozen in KNOWN_UNLISTED_2026_12_11 (a ratchet, not an
-  approval). A NEW unlisted file fails. A known one that gets listed or removed must be
-  dropped from the set, or the check fails.
+  on 2026-12-11; the first pass froze them in a ratchet (KNOWN_UNLISTED_2026_12_11). The
+  second pass the same day listed all five, with sources checked that day, and emptied the
+  ratchet. Any unlisted file now fails. The ratchet mechanism stays: a known entry that
+  gets listed or removed must be dropped from the set, or the check fails.
 - Negative controls, each of which must make the check fail: a wrong hash, a row naming a
   missing file, a new unlisted file, a stale ratchet entry, a duplicated row, and the exact
   2026-12-11 drift (the real manifest with the old hash put back).
@@ -23,7 +24,9 @@ Ce que ce module ne prouve pas
 - Anything about rows whose second column is not a 64-hex hash (recurrences_v1.json is
   tracked by per-checker refs_sha256 fields, as its row says).
 - That certificates pin the same hash as the manifest.
-- That the five unlisted files have a provenance; they are only frozen, not vouched for.
+- That the five rows listed on 2026-12-11 are right about their sources. Their sha256 is
+  checked here; their source text was checked once, by hand, against the public OEIS
+  entries and files re-downloaded that day, and against git history.
 
 Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: pytest, controls below
 (producer = verifier) | Reviewed-by: T0 N (correction authorised by the owner, 2026-12-11)
@@ -40,16 +43,11 @@ REPO = Path(__file__).resolve().parents[1]
 REFS = REPO / "refs"
 MANIFEST = REFS / "MANIFEST.md"
 
-MIN_PINNED_ROWS = 9  # hash-pinned rows on main on 2026-12-11
-KNOWN_UNLISTED_2026_12_11 = frozenset(
-    {
-        "literature_provenance.txt",
-        "oeis_A002652_bfile.txt",
-        "oeis_A279618_bfile.txt",
-        "oeis_A279619_bfile.txt",
-        "simulator_k3t2_ledger_counts_v3.json",
-    }
-)
+MIN_PINNED_ROWS = 14  # hash-pinned rows after the five files were listed, 2026-12-11 (was 9)
+# Emptied on 2026-12-11 (second pass): literature_provenance.txt, oeis_A002652_bfile.txt,
+# oeis_A279618_bfile.txt, oeis_A279619_bfile.txt and simulator_k3t2_ledger_counts_v3.json now
+# have rows. Kept as an empty ratchet so the name used by the controls below stays valid.
+KNOWN_UNLISTED_2026_12_11 = frozenset()
 
 DRIFT_FILE = "lean_attestations_rankjump_2026_09_27.json"
 DRIFT_OLD = "8bf825ac87c2ef31f88194b1a11c2e3ac28326a2a6fad10850e7c1701778f95f"
