@@ -325,3 +325,10 @@ the Q3 marks of 1208.6240 and 0803.0413 were re-checked by keyword search | Revi
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: counts computed from the part tables (33 + 12 arXiv ids,
 no part-5 id among the 254 excluded) | Reviewed-by: T0 N*
+
+*(Dated note 2026-12-11, later the same day; nothing above is edited.)* Of the options listed above, « pre-register the L-value check
+of the chain » was chosen by T0 and carried out twice, in the DualScale `k3_astro/` programme (TE-9, then TE-10; recorded in
+`briefs/T0_DECISIONS_2026_12_11_STREAM2.md`, fourth round, D53′ and D54′). Both are confirmed at tier N: the spanning-tree constant
+equals (24√6/π³)·L(f, 3), and the Frobenius trace on T(Y₆) is the coefficient of f at 76 good primes. **Q4 is unchanged (no), no Layer T
+is admitted, and the arm template stays NOT POSABLE.** The sealing clause applies: these are `k3_astro/` results and nothing here uses
+them for the selector. Whether to close A1 is still T0's.

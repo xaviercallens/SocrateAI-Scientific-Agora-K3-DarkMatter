@@ -197,3 +197,81 @@ flagged, not edited.
 Each PR needs T0's own yes before merging.
 
 *Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: CI states and commits read from GitHub | Reviewed-by: T0 N*
+
+## Fourth round, same day: D53′ and D54′ (two numerical checks of the part-5 chain, run outside the selector) and the merge answers
+
+**Taken by:** T0, answering questions put via AskUserQuestion after the third round. Each merge answer is a one-time yes for that PR.
+
+| # | Question (short) | T0's answer (option label, verbatim) |
+|---|---|---|
+| 1 | Merge K3 #117, K3 #116, Simulator #28 (multi-select) | « K3 #117 (Recommandé) », « K3 #116 (Recommandé) », « Simulator #28 (Recommandé) » |
+| 2 | Layer T after five parts and no candidate: what next? | « Pré-enregistrer la chaîne » |
+| 3 | TE-9: the tag | « Poser le tag et lancer --run (Recommandé) » |
+| 4 | DualScale #38 (TE-9 pre-registration) | « Fusionner maintenant » |
+| 5 | DualScale #39 (TE-9 results) | « Fusionner (Recommandé) » |
+| 6 | K3 #118 (five unlisted `refs/` files listed) | « Fusionner (Recommandé) » |
+| 7 | What next, once everything asked for was delivered? | « Pré-enregistrer L(T(Y₆),s) » |
+| 8 | TE-10: the tag | « Poser le tag et lancer --run (Recommandé) » |
+| 9 | DualScale #40 (TE-10 pre-registration) | « Fusionner après le tag (Recommandé) » |
+| 10 | DualScale #41 (TE-10 results) | « Fusionner (Recommandé) » |
+
+For question 2 the session had recommended closing A1; for question 7 it had recommended stopping. T0 chose otherwise both times.
+The choices are recorded verbatim.
+
+**D53′ — TE-9: the part-5 chain, first numerical check.** Run in the DualScale `k3_astro/` programme, where the Apéry–Fermi pencil
+is already « K3 n°2 »; the placement is an assumption of the session.
+- Reading first: arXiv:1208.6240 p. 9 prints m(P₆) as a lattice sum equal, term by term, to the Dirichlet series of L(f, 3) for the
+  form f printed in arXiv:1207.2815 p. 21, so L(f, 3) = L_{Q(√−6)}(φ, 3) is settled by reading, not computed.
+- Tested, as pre-registered under the tag `prereg/te9-spanning-tree-chain-2026-12-11` (commit `f492c1d`): **H1**, m(P₆) from the
+  defining integral of the simple-cubic spanning-tree constant equals (24√6/π³)·L(f, 3); **H0**, agreement with the decimal printed
+  in arXiv:1207.2815 p. 20.
+- Result, tier N: **H1 confirmed at 80 digits** (relative residual 2.5·10⁻⁸¹); **H0 agrees** (difference +4.3·10⁻²²). The mutated
+  control (the bcc form in place of f) misses by 0.085.
+- DualScale #38 (pre-registration, `eae772e`) and #39 (results, `2d233ac`).
+
+**D54′ — TE-10: the same chain, second numerical check.** Pre-registered under `prereg/te10-frobenius-y6-2026-12-11` (commit
+`fe27b09`). Is the Frobenius trace on T(Y₆), counted on the elliptic fibration (fibres I₁₂ + 2·I₃ + 3·I₂, Mordell–Weil rank 0),
+the coefficient of f (HT1) or of its twist by (−3/·) (HT2, the level-24 row of arXiv:1208.6240 p. 10)?
+- Result, tier N: **HT1 confirmed** for the 76 good primes 5 ≤ p ≤ 397 (0 mismatches); HT2 not confirmed (20 mismatches, the first at
+  p = 5, 11, 29). The run controls held: the Weil bound, and a_p = 0 at all 40 primes inert in Q(√−6).
+- A positive control on printed data (k = 3 against the level-15 table of arXiv:1208.6240 p. 10, residual 0 at eight primes) was
+  computed before the pre-registration and claims nothing about Y₃.
+- DualScale #40 (pre-registration, `f84b353`) and #41 (results, `829a4a5`).
+
+**What neither check changes.**
+- **Q4 stays no.** No source read identifies a physical variable with a datum of T(X). No Layer T is admitted; only T0's text can
+  admit one.
+- The arm template stays NOT POSABLE, for X₃, X₄ and the Fricke points.
+- **Sealing clause (SELECTOR.md §3):** TE-9 and TE-10 are results of the `k3_astro/` programme. Nothing in them is used to validate
+  or save the selector, and T(Y₆) = [2 0 12] and Q(√−6) are compared with no register candidate and no fallback point.
+- Limits written in the two pre-registrations: a finite set of primes is not an isomorphism of Galois representations (no
+  Faltings–Serre claim); the Euler factors at 2 and 3 of L(T(Y₆), s) are not tested; the Kubert form and the trace formula were
+  written from memory and are validated only by the controls.
+- Whether to close A1 is still T0's. The part-5 option « pre-register the L-value check of the chain » is now done (twice).
+
+**Merges, on T0's one-time yes each.**
+
+| PR | Repo | Merge commit |
+|---|---|---|
+| #116 manifest hash correction and Gate D test | K3-DarkMatter | `8f319e0` |
+| #117 Layer T part 5 and the third-round record | K3-DarkMatter | `0abcb64` |
+| #28 dated notes on the Fricke fallback | Simulator | `f68cd01` |
+| #118 the five unlisted `refs/` files listed, ratchet emptied | K3-DarkMatter | `9954eb0` |
+| #38, #39, #40, #41 | DualScale | `eae772e`, `2d233ac`, `f84b353`, `829a4a5` |
+
+The CI of `main` was read after each merge and was green. **One slip, recorded:** #40 was merged while the run triggered by the push
+of its tag, on the same commit, was still in progress. It finished green, like the other two runs of that commit.
+
+**What #118 found, for T0.** The five files had a git origin but no manifest row.
+- `oeis_A279618_bfile.txt` is not an OEIS b-file: its first line reads « b-file synthesized from sequence entry ». Its 29 terms equal
+  the OEIS entry's data lines, re-fetched. Six checkers and one control file reference it.
+- `oeis_A279619_bfile.txt` has the same 500 values as the OEIS b-file but is re-indexed to n = 1..500 (OEIS: 0..499). The consumer
+  `check_route_gamma_step0.py` reads it with offset 1.
+- `oeis_A002652_bfile.txt` is byte-identical to the OEIS file.
+
+**Flags for T0, not decided here.**
+- Row-4 precedence (deferred under D51′).
+- `FUTURE_DIRECTIONS.md` §5 of the Simulator keeps stale wording; not covered by the authorisation of #28.
+- The 2024 paper on torsion-weighted spanning-acycle entropy (DOI 10.1007/s41468-024-00163-y) is unread; it needs publisher access.
+
+*Generated-by: Claude (Sonnet 5.5), Stream 2, 2026-12-11 | Verified-by: PR states, merge commits and CI read from GitHub; certificates read from the DualScale repository | Reviewed-by: T0 N*
