@@ -215,6 +215,7 @@ jobs:
           checkers/test_TW0_hodge_degree_controls.py \
           checkers/test_TW2A_n0_construction_controls.py \
           checkers/test_U1_witness_serialization_controls.py \
+          checkers/test_refs_manifest_hashes_controls.py \
           2>&1 | tee gate_d_pytest.log
 
     - name: Upload test results
