@@ -1,0 +1,419 @@
+{
+  "timestamp_utc": "2026-12-22T11:18:15.728459+00:00",
+  "source": "arXiv:2502.14981 Table I & Eqs. (1)-(2), strictly blind before opening Miroir_SYM1_2026-12-22_(1).zip",
+  "convention_L_plus_Lp": "l_L, e_R, N_R, S_R, l'_R, e'_L, N'_L, S'_L have L+L'=+1; Phi has L+L'=-2; H, H', Q, u, d, Q', u', d', eta, eta' have L+L'=0 (add etap_net * q_eta' if assigning nonzero L+L' to eta').",
+  "dim4_fermion": [
+    {
+      "op": "bar(N_R) e'_L eta'",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "e_prime_decay_leak": true,
+      "note": ""
+    },
+    {
+      "op": "bar(S_R) e'_L eta'",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "e_prime_decay_leak": true,
+      "note": ""
+    },
+    {
+      "op": "e'_L N'_L eta'",
+      "dim": 4,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "e_prime_decay_leak": true,
+      "note": ""
+    },
+    {
+      "op": "e'_L S'_L eta'",
+      "dim": 4,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "e_prime_decay_leak": true,
+      "note": ""
+    },
+    {
+      "op": "l'_R l'_R eta'",
+      "dim": 4,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "e_prime_decay_leak": true,
+      "note": "flavor-antisym (i != j)"
+    }
+  ],
+  "dim5_fermion_scalar": [
+    {
+      "op": "N_R bar(N'_L) eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "N_R bar(S'_L) eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "S_R bar(N'_L) eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "S_R bar(S'_L) eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "N'_L N'_L eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": "flavor-sym (i, j)"
+    },
+    {
+      "op": "N'_L S'_L eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "N_R N_R eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": "flavor-sym (i, j)"
+    },
+    {
+      "op": "N_R S_R eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": ""
+    },
+    {
+      "op": "S'_L S'_L eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": "flavor-sym (i, j)"
+    },
+    {
+      "op": "S_R S_R eta' eta'^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "note": "flavor-sym (i, j)"
+    },
+    {
+      "op": "bar(N_R) e'_L eta' Phi",
+      "dim": 5,
+      "L_plus_Lp": -2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(S_R) e'_L eta' Phi",
+      "dim": 5,
+      "L_plus_Lp": -2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "Q'_R bar(u'_L) H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(Q'_R) d'_L H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(e_R) e'_L eta^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(l'_R) e'_L H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "e'_L N'_L eta' Phi",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "e'_L S'_L eta' Phi",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "l'_R bar(N'_L) H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "l'_R bar(S'_L) H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "l'_R l'_R eta' Phi",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": "flavor-antisym (i != j)"
+    },
+    {
+      "op": "N_R l'_R H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "S_R l'_R H'^dag eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(N_R) e'_L eta' Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "bar(S_R) e'_L eta' Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "l_L e'_L H eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "e'_L N'_L eta' Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 4,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "e'_L S'_L eta' Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 4,
+      "etap_net": 1,
+      "note": ""
+    },
+    {
+      "op": "l'_R l'_R eta' Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 4,
+      "etap_net": 1,
+      "note": "flavor-antisym (i != j)"
+    },
+    {
+      "op": "e'_L e'_L eta' eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 2,
+      "note": "flavor-sym (i, j)"
+    }
+  ],
+  "dim5_fermion_deriv_eom_reducible": [
+    {
+      "op": "(bar(u'_L) sigma^mu d'_L) D_mu eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": "EOM-reducible via IBP"
+    },
+    {
+      "op": "(e'_L sigma^mu bar(N'_L)) D_mu eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": "EOM-reducible via IBP"
+    },
+    {
+      "op": "(e'_L sigma^mu bar(S'_L)) D_mu eta'",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": "EOM-reducible via IBP"
+    },
+    {
+      "op": "(N_R sigma^mu e'_L) D_mu eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": "EOM-reducible via IBP"
+    },
+    {
+      "op": "(S_R sigma^mu e'_L) D_mu eta'",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 1,
+      "note": "EOM-reducible via IBP"
+    }
+  ],
+  "dim_le5_scalar_nonderiv": [
+    {
+      "op": "eta' * eta'^dag",
+      "dim": 2,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "eta'^dag * eta' * Phi^dag",
+      "dim": 3,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "H * H^dag * eta' * eta'^dag",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "H' * H'^dag * eta' * eta'^dag",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "eta * eta^dag * eta' * eta'^dag",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "eta' * eta' * eta'^dag * eta'^dag",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "eta' * eta'^dag * Phi * Phi^dag",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "self_conj": true
+    },
+    {
+      "op": "eta'^dag * eta' * Phi^dag * Phi^dag",
+      "dim": 4,
+      "L_plus_Lp": 4,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "H'^dag * H' * eta'^dag * eta' * Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "H^dag * H * eta'^dag * eta' * Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "eta'^dag * eta' * Phi^dag * Phi^dag * Phi",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "eta'^dag * eta'^dag * eta' * eta' * Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "eta^dag * eta * eta'^dag * eta' * Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 2,
+      "etap_net": 0,
+      "self_conj": false
+    },
+    {
+      "op": "eta'^dag * eta' * Phi^dag * Phi^dag * Phi^dag",
+      "dim": 5,
+      "L_plus_Lp": 6,
+      "etap_net": 0,
+      "self_conj": false
+    }
+  ],
+  "dim_le5_boson_deriv": [
+    {
+      "op": "(D_mu eta')^dag (D^mu eta')",
+      "dim": 4,
+      "L_plus_Lp": 0,
+      "etap_net": 0,
+      "note": "kinetic term"
+    },
+    {
+      "op": "Phi (D_mu eta')^dag (D^mu eta')",
+      "dim": 5,
+      "L_plus_Lp": -2,
+      "etap_net": 0,
+      "note": "+h.c.; IBP/EOM-reducible"
+    },
+    {
+      "op": "(eps^{ab} H'^dag_a D_mu H'^dag_b) (D^mu eta')",
+      "dim": 5,
+      "L_plus_Lp": 0,
+      "etap_net": 1,
+      "note": "+h.c.; non-zero off-shell, EOM-reducible to dim-5 fermion H'^dag eta' ops"
+    }
+  ]
+}

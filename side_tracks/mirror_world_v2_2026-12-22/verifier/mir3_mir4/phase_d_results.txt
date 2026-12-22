@@ -1,0 +1,80 @@
+=== D1: HEAVY-PION NUCLEON MASS BEYOND m_pi = 0.76 GeV ===
+m_r=4: m_pi=0.834 GeV | ruler: mN=1.634 r0=4.141 dN_B=0.1421 | smooth3/2: mN=1.639 r0=4.129 dN_B=0.1423 | slope3/2: mN=1.671 r0=4.049 dN_B=0.1437 dN_SS=0.1433
+m_r=5: m_pi=1.093 GeV | ruler: mN=1.893 r0=3.748 dN_B=0.1356 | smooth3/2: mN=1.960 r0=3.620 dN_B=0.1380 | slope3/2: mN=2.060 r0=3.445 dN_B=0.1417 dN_SS=0.1409
+m_r=6: m_pi=1.379 GeV | ruler: mN=2.179 r0=3.423 dN_B=0.1331 | smooth3/2: mN=2.350 r0=3.173 dN_B=0.1384 | slope3/2: mN=2.488 r0=2.997 dN_B=0.1428 dN_SS=0.1416
+
+=== D2: T_c(0) = 0.155 GeV (and T_c(0.135)=0.155) vs 0.176 GeV ===
+--- Tc(0)=0.155 ---
+  m_r=2: m_pi=0.336 Tc=0.1681 r0=4.801 | B min=0.19607 (>0.14 FAIL) | SS min=0.19418 (>0.14 FAIL)
+  m_r=3: m_pi=0.527 Tc=0.1755 r0=4.294 | B min=0.16221 (>0.14 FAIL) | SS min=0.16106 (>0.14 FAIL)
+  m_r=4: m_pi=0.735 Tc=0.1836 r0=3.884 | B min=0.14691 (>0.14 FAIL) | SS min=0.14627 (>0.14 FAIL)
+  m_r=5: m_pi=0.963 Tc=0.1925 r0=3.545 | B min=0.13954 (<0.14) | SS min=0.13896 (<0.14)
+  m_r=6: m_pi=1.214 Tc=0.2023 r0=3.260 | B min=0.13642 (<0.14) | SS min=0.13574 (<0.14)
+--- Tc(0.135)=0.155 [Tc0=0.1497] ---
+  m_r=2: m_pi=0.325 Tc=0.1624 r0=4.685 | B min=0.19955 (>0.14 FAIL) | SS min=0.19761 (>0.14 FAIL)
+  m_r=3: m_pi=0.509 Tc=0.1696 r0=4.205 | B min=0.16422 (>0.14 FAIL) | SS min=0.16300 (>0.14 FAIL)
+  m_r=4: m_pi=0.710 Tc=0.1774 r0=3.814 | B min=0.14835 (>0.14 FAIL) | SS min=0.14760 (>0.14 FAIL)
+  m_r=5: m_pi=0.930 Tc=0.1860 r0=3.489 | B min=0.14071 (>0.14 FAIL) | SS min=0.14002 (>0.14 FAIL)
+  m_r=6: m_pi=1.173 Tc=0.1955 r0=3.215 | B min=0.13742 (<0.14) | SS min=0.13665 (<0.14)
+
+=== D3: GLUEBALL ALONE (g=1) & HRG (3pi + 9rho) vs 3 PIONS ===
+  3pi baseline (coh6, r=3.42)        B min=0.13311 (@lR=2.15) | SS min=0.13275
+  1 glueball m=6.0 (r=3.42)          B min=0.12698 (@lR=2.33) | SS min=0.12706
+  1 glueball m=6.3 (r=3.42)          B min=0.12570 (@lR=2.38) | SS min=0.12588
+  3pi + 9rho (r=3.42)                B min=0.13899 (@lR=2.32) | SS min=0.13832
+  3pi baseline (m6_e0.5, r=6.84)     B min=0.10034 (@lR=2.30) | SS min=0.10549
+  1 glueball m=6.0 (r=6.84)          B min=0.09693 (@lR=2.47) | SS min=0.10238
+  1 glueball m=6.3 (r=6.84)          B min=0.09623 (@lR=2.53) | SS min=0.10174
+  3pi baseline (r=5.36)              B min=0.10918 (@lR=2.24) | SS min=0.11268
+  1 glueball m=6.0 (r=5.36)          B min=0.10500 (@lR=2.42) | SS min=0.10899
+  1 glueball m=6.3 (r=5.36)          B min=0.10413 (@lR=2.47) | SS min=0.10823
+
+=== D4: QUARKS-ONLY CONTACT (21 FD DOFs, NO GLUONS IN J) vs BASELINE (37) ===
+--- coh6 (r=3.42) (B) ---
+  baseline (37, mq=0):      min=0.13311 (@lR=2.15) lo0107=None
+  quarks-only (21, mq=0):   min=0.13402 (+0.69%) (@lR=2.24) lo0107=None dMmax=n/a
+  FD mq=1.5 + gluons in J:  min=0.13307 (-0.03%) (@lR=2.15) lo0107=None dMmax=n/a
+  FD mq=1.5 quarks-only J:  min=0.13418 (+0.81%) (@lR=2.26) lo0107=None dMmax=n/a
+  FD mq=2.5 quarks-only J:  min=0.13449 (+1.04%) (@lR=2.30) lo0107=None dMmax=n/a
+--- m6_e0.5 (r=6.84) (B) ---
+  baseline (37, mq=0):      min=0.10034 (@lR=2.30) lo0107=Some(1.8421107232570648)
+  quarks-only (21, mq=0):   min=0.10060 (+0.25%) (@lR=2.38) lo0107=Some(1.9854815304279327) dMmax=+6.08%
+  FD mq=1.5 + gluons in J:  min=0.10033 (-0.01%) (@lR=2.30) lo0107=Some(1.8419306576251984) dMmax=+0.01%
+  FD mq=1.5 quarks-only J:  min=0.10064 (+0.30%) (@lR=2.40) lo0107=Some(2.01491579413414) dMmax=+4.30%
+  FD mq=2.5 quarks-only J:  min=0.10073 (+0.39%) (@lR=2.43) lo0107=Some(2.0668716728687286) dMmax=+1.23%
+--- m6_e0.4 (r=8.55) (B) ---
+  baseline (37, mq=0):      min=0.09416 (@lR=2.37) lo0107=Some(1.730394572019577)
+  quarks-only (21, mq=0):   min=0.09430 (+0.14%) (@lR=2.44) lo0107=Some(1.8869668543338776) dMmax=+5.28%
+  FD mq=1.5 + gluons in J:  min=0.09415 (-0.01%) (@lR=2.37) lo0107=Some(1.7300024926662445) dMmax=+0.02%
+  FD mq=1.5 quarks-only J:  min=0.09432 (+0.17%) (@lR=2.45) lo0107=Some(1.918666511774063) dMmax=+3.38%
+  FD mq=2.5 quarks-only J:  min=0.09437 (+0.22%) (@lR=2.48) lo0107=Some(1.9746980369091034) dMmax=+0.10%
+
+=== D5: TRANSITION WIDTH & SUPERCOOLING (B, m_r=6, r=6.84 [eta=0.5]) ===
+  half-width 20% (smooth)                    min=0.10119 (@lR=2.46) lo0107=Some(1.975691169500351)
+  half-width 10% (baseline)                  min=0.10034 (@lR=2.30) lo0107=Some(1.8421107232570648)
+  half-width 5%                              min=0.10009 (@lR=2.24) lo0107=Some(1.7880258858203888)
+  half-width 2%                              min=0.09997 (@lR=2.21) lo0107=Some(1.7558517158031464)
+  half-width 0.5% (1st-order plateau)        min=0.09992 (@lR=2.19) lo0107=Some(1.7376116812229156)
+  supercooling 10% (center 0.90 Tc', hw 2%)  min=0.10078 (@lR=2.37) lo0107=Some(1.9363307058811188)
+  supercooling 20% (center 0.80 Tc', hw 2%)  min=0.10224 (@lR=2.63) lo0107=Some(2.2155204713344574)
+
+=== D7: SAIKAWA-SHIRAI 2018 +/-1 SIGMA UNCERTAINTY PROPAGATED TO MIR4 ===
+  T=0.50 GeV: g_s = 59.861 +/- 4.118 (6.88%)
+  T=0.80 GeV: g_s = 66.258 +/- 4.744 (7.16%)
+  T=1.00 GeV: g_s = 68.737 +/- 5.283 (7.69%)
+  T=1.20 GeV: g_s = 70.828 +/- 5.526 (7.80%)
+  T=1.50 GeV: g_s = 73.191 +/- 5.777 (7.89%)
+  T=2.00 GeV: g_s = 75.737 +/- 6.049 (7.99%)
+m_r  eta  Tcp    | SS-1sig  SS_cent  SS+1sig  | pass(-1s)  pass(0)    pass(+1s) 
+   4  0.6  1.069 |  0.12882  0.11704  0.10701 | NO         NO         NO        
+   4  0.5  1.283 |  0.12240  0.11105  0.10140 | NO         NO         YES(1.74) 
+   4  0.4  1.604 |  0.11604  0.10493  0.09552 | NO         YES(2.06)  YES(1.62) 
+   4  0.3  2.139 |  0.10943  0.09837  0.08912 | NO         YES(1.72)  YES(1.54) 
+   5  0.6  0.969 |  0.12435  0.11289  0.10315 | NO         NO         YES(1.83) 
+   5  0.5  1.163 |  0.11868  0.10751  0.09803 | NO         NO         YES(1.71) 
+   5  0.4  1.453 |  0.11308  0.10197  0.09261 | NO         YES(1.83)  YES(1.63) 
+   5  0.3  1.938 |  0.10676  0.09584  0.08672 | YES(2.32)  YES(1.70)  YES(1.56) 
+   6  0.6  0.884 |  0.12194  0.11070  0.10115 | NO         NO         YES(1.87) 
+   6  0.5  1.060 |  0.11650  0.10549  0.09617 | NO         YES(2.09)  YES(1.76) 
+   6  0.4  1.325 |  0.11118  0.10015  0.09090 | NO         YES(1.87)  YES(1.68) 
+   6  0.3  1.767 |  0.10500  0.09421  0.08522 | YES(2.09)  YES(1.75)  YES(1.61) 
