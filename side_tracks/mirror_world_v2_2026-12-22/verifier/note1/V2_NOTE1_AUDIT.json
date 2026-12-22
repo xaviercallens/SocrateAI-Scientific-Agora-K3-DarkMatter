@@ -1,0 +1,121 @@
+{
+  "generated_utc": "2026-12-22T12:28:41Z",
+  "status": "INTERIM (Parts A, B.1, B.2, B.3-Lean complete; B.3-Sec5 and B.4 pending missing English note)",
+  "archive_sha256": "61dbaab116061a335f5e0b682c82ff23433b84e990b40a3171fee3a46a3eda39",
+  "blind_freeze_utc": "2026-12-22T12:09:40Z",
+  "part_B1_comparison": {
+    "overlapping_sidm_points": 32,
+    "anomalies_gt_0p2pct": [
+      {
+        "m_GeV": 469,
+        "v_kms": 1500,
+        "m_gamma_prime_MeV": 5,
+        "blind_cm2_g": 0.0001110272,
+        "producer_cm2_g": 0.00019269617325790248,
+        "rel_diff_pct": 73.5576
+      },
+      {
+        "m_GeV": 469,
+        "v_kms": 1500,
+        "m_gamma_prime_MeV": 10,
+        "blind_cm2_g": 9.171377e-05,
+        "producer_cm2_g": 9.209463063220916e-05,
+        "rel_diff_pct": 0.4153
+      }
+    ],
+    "sidm_roots_0p1_cm2g_30kms": {
+      "m166_blind_MeV": 28.466,
+      "m166_producer_MeV": 28.5,
+      "m469_blind_MeV": 17.108,
+      "m469_producer_MeV": 17.1
+    },
+    "checks_py_dirac_width_bug": {
+      "producer_formula": "y_N^2 M / (8 pi) = 6.72e-10 GeV (Majorana formula)",
+      "exact_dirac_1gen": "y_N^2 M / (16 pi) = 3.36e-10 GeV"
+    },
+    "sharing_breakers": {
+      "majorana_splitting_at_Phi_decay_over_MN": {
+        "Set_I": 6.62e-10,
+        "Set_II": 6.62e-10,
+        "Proposed_NOTE1": 6.62e-15
+      },
+      "yPhi_threshold_for_mMaj_eq_MN_at_decay": {
+        "Set_I": 0.000115,
+        "Set_II": 0.00115,
+        "Proposed_NOTE1": 0.000533
+      },
+      "Gamma_Psi_over_MN": {
+        "Set_I": 3.36e-16,
+        "Set_II": 4.48e-12,
+        "Proposed_NOTE1": 1e-13
+      },
+      "N2_offshell_suppression": "< 1e-14 if M' >> M_Phi; destroys asymmetry (f_mir -> 0.5) if M' < M_Phi/2"
+    }
+  },
+  "part_B2_proposed_benchmark": {
+    "inputs": {
+      "M_Phi_GeV": 1000000000.0,
+      "M_N_GeV": 100000000.0,
+      "y_Phi": 1e-08,
+      "delta_beta": 0.1
+    },
+    "Gamma_Phi_GeV": 7.95775e-09,
+    "T_R_GeV": 74712.7,
+    "K": 7.47127e-05,
+    "epsilon": 7.07919e-13,
+    "eps_over_GPhi_MPhi": 88959.7,
+    "m_e_prime_GeV_massless_ps": 166.28,
+    "v_prime_GeV": 56651000.0,
+    "mirror_bosons_GeV": {
+      "m_Wp": 26154800.0,
+      "m_Zp": 29671847.0,
+      "m_hp": 40706720.0
+    },
+    "exact_2body_mirror_ps_factor": 0.9118,
+    "f_mir_effective_with_ps": 0.00904,
+    "y_N": 2.2516e-06,
+    "Gamma_Psi_vis_1gen_GeV": 1.0085e-05,
+    "Gamma_Psi_over_Gamma_Phi": 1267.4,
+    "eq36_T_star_GeV": 2069500.0,
+    "eq36_T_star_over_MN": 0.0207,
+    "eq36_T_star_over_TR": 27.7,
+    "eq36_MN_over_TR": 1338.5,
+    "T_nu_dec_prime_GeV": 105510.0,
+    "g_star_prime_bath_at_TRp": 43.5,
+    "T_R_prime_corrected_GeV": 29497.4,
+    "HE_nu_prime_Gamma_over_H": 376.0,
+    "all_paper_constraints_passed": true,
+    "caveats": [
+      "Finite 2-body mirror phase space = 0.9118 shifts f_mir by -8.8% (m_e' -> ~185 GeV self-consistently).",
+      "g'_*R(T'_R) ~ 43.5 != g_*R = 106.75.",
+      "Thermal nu'_R decouple (T'_nu_dec = 1.06e5 > T'_R), but high-energy nu'_R from Psi_1 (5e7 GeV) scatter with Gamma/H ~ 380 down to O(few T'_R).",
+      "Eq. (36): T_* = 2.07e6 GeV << M_N = 1e8 GeV (PASS physically, exp(-M_N/T_R)=exp(-1338)), though T_* > T_R by 27.7x."
+    ]
+  },
+  "part_B3_lean": {
+    "lean_version": "4.15.0 (no Mathlib)",
+    "exit_code": 0,
+    "static_hygiene": "CLEAN (0 sorry, 0 admit, 0 axiom, 0 native_decide)",
+    "print_axioms_output": [
+      "'MirrorElectron.charge2_closes_decay' depends on axioms: [propext, Quot.sound]",
+      "'MirrorElectron.majorana_iff_odd_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MirrorElectron.charge1_opens_decay' does not depend on any axioms",
+      "'MirrorElectron.charge2_closes_decay' depends on axioms: [propext, Quot.sound]",
+      "'MirrorElectron.charge2_allows_pair' does not depend on any axioms",
+      "'MirrorElectron.no_majorana_without_Phi' does not depend on any axioms",
+      "'MirrorElectron.majorana_with_one_Phi' does not depend on any axioms",
+      "'MirrorElectron.majorana_iff_odd_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MirrorElectron.odd_final_state_allowed' does not depend on any axioms"
+    ],
+    "remedy_B_dim6_gravity_oscillation": {
+      "v_k_GeV_for_300MeV_Q2": 0.3503,
+      "delta_m_dim6_GeV": 1.952e-22,
+      "tau_osc_dim6_s": 0.003373,
+      "implication": "If global Z_4 (L+L') is violated by gravity at dim-6 (H'^dag H' / M_P^2) e'_L e'_L k', e'^- <-> e'^+ oscillates in ~ms and destroys asymmetric e' DM unless B'-L' is gauged."
+    },
+    "section5_match": "PENDING (English note missing from archive and uploads)"
+  },
+  "part_B4_hostile_referee": {
+    "status": "PENDING (English note missing from archive and uploads)"
+  }
+}

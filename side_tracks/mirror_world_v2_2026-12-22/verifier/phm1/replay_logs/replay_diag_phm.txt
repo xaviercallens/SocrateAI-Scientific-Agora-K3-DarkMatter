@@ -1,0 +1,5 @@
+depart T0 (N_std) [np.float64(-0.00202), np.float64(0.02003)]
+m=200 tau 0.0001 [np.float64(9e-05), np.float64(-0.00231), np.float64(-0.02206)]
+m=200 tau 0.001 [np.float64(0.00023), np.float64(-0.00203), np.float64(-0.02205)]
+m=200 tau 0.003 [np.float64(1e-05), np.float64(-0.00181), np.float64(-0.02218)]
+x=0, m=200, tau 1e-3 (aucun photon miroir) -0.0022222938168421358
