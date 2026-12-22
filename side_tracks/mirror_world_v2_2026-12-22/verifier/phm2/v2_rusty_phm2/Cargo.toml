@@ -1,0 +1,11 @@
+[package]
+name = "v2_rusty_phm2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cvode = { path = "/home/antigravity/miroir_v2/rusty-SUNDIALS/crates/cvode" }
+nvector = { path = "/home/antigravity/miroir_v2/rusty-SUNDIALS/crates/nvector" }
+rayon = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
