@@ -1,0 +1,22 @@
+A. tau_max producteur / V2
+  x 0.35 m 14 0.0238 0.0239 ecart -0.5 %
+  x 0.35 m 50 0.1202 0.1271 ecart -5.4 %
+  x 0.35 m 350 0.0464 0.0489 ecart -5.2 %
+  x 0.6 m 14 0.0205 0.0182 ecart +12.9 %
+  x 0.6 m 50 0.0517 0.0523 ecart -1.1 %
+  x 0.6 m 350 0.0312 0.0321 ecart -2.7 %
+  x 1.26 m 14 0.0118 0.0104 ecart +13.1 %
+  x 1.26 m 50 0.0289 0.0290 ecart -0.3 %
+  x 1.26 m 350 0.0261 0.0275 ecart -5.2 %
+B. couplage max y (Gamma=y2 m/64pi), m=166
+  tau 4.35e+17 1.35e-21
+  tau 7.9e+18 3.18e-22
+  tau 1e+25 2.82e-25
+  tau 1e+27 2.82e-26
+C. decouplage des neutrinos miroir, T'=Br^(1/4) T, taux ~ G'^2 T'^5 calibre sur 2 MeV
+  electron miroir v'/v=3.25e+05 T'dec=1.41e+05 GeV g'=67.3 : nu' seuls 0.260 Br ; avec photon miroir SANS masse 9.92 Br -> Br<0.0108
+    m=10 MeV : Omega h2 si stable 33305 ; photon miroir -> nu' nu' par melange Z' tau=3.3e+18 s ; Delta N si desintegration alors > 1e+09
+    m=100 MeV : Omega h2 si stable 333050 ; photon miroir -> nu' nu' par melange Z' tau=3.3e+13 s ; Delta N si desintegration alors > 4e+07
+  baryon miroir v'/v=2.35e+04 T'dec=4.25e+03 GeV g'=61.7 : nu' seuls 0.292 Br ; avec photon miroir SANS masse 9.85 Br -> Br<0.0109
+    m=10 MeV : Omega h2 si stable 33051 ; photon miroir -> nu' nu' par melange Z' tau=9.0e+13 s ; Delta N si desintegration alors > 6e+06
+    m=100 MeV : Omega h2 si stable 330506 ; photon miroir -> nu' nu' par melange Z' tau=9.0e+08 s ; Delta N si desintegration alors > 2e+05

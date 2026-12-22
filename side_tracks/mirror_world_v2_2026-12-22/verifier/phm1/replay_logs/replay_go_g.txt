@@ -1,0 +1,47 @@
+taux MB ann (np.float64(575.9024225732552), np.float64(0.396044111396303)) (576) diff x4/ann 0.19424868304722415 0.19444444444444445 | FD ann/MB 0.8841440050017709 diff x4/MB 0.1610146093922386
+cFD/annMB 1.044981559032668
+r0 [3.813, 3.327, 2.928] MDD [(0.6, 7.0), (0.5, 9.47), (0.4, 13.09), (0.3, 17.15), (0.2, 20.15), (0.15, 21.19), (0.1, 21.9)]
+B_m4_e0.6      r=6.36 mB=8.4 min 0.1171 pl 0.0905 MDD 7.00 fermee chaleur nan0 
+B_m4_e0.5      r=7.63 mB=10.1 min 0.1094 pl 0.0868 MDD 9.47 fermee chaleur nan0 
+B_m4_e0.4      r=9.53 mB=12.6 min 0.1017 pl 0.0834 MDD 13.09 Mmax 16.23 Mlow<6.18 ratio 1.240 OUVERTE nan0 
+B_m4_e0.3      r=12.71 mB=16.8 min 0.0940 pl 0.0802 MDD 17.15 Mmax 21.38 Mlow<7.65 ratio 1.246 OUVERTE nan0 
+B_m4_e0.2      r=19.07 mB=25.1 min 0.0865 pl 0.0776 MDD 20.15 Mmax 29.81 Mlow<10.34 ratio 1.479 OUVERTE nan0 
+B_m4_e0.15     r=25.42 mB=33.5 min 0.0829 pl 0.0765 MDD 21.19 Mmax 37.37 Mlow<12.82 ratio 1.763 OUVERTE nan0 
+B_m4_e0.1      r=38.13 mB=50.3 min 0.0795 pl 0.0757 MDD 21.90 Mmax 51.05 Mlow<17.36 ratio 2.331 OUVERTE nan0 
+B_m5_e0.6      r=5.55 mB=8.4 min 0.1141 pl 0.0939 MDD 7.00 fermee chaleur nan0 
+B_m5_e0.5      r=6.65 mB=10.1 min 0.1065 pl 0.0895 MDD 9.47 Mmax 10.63 Mlow<8.81 ratio 1.123 OUVERTE nan0 
+B_m5_e0.4      r=8.32 mB=12.6 min 0.0992 pl 0.0853 MDD 13.09 Mmax 14.44 Mlow<5.59 ratio 1.103 OUVERTE nan0 
+B_m5_e0.3      r=11.09 mB=16.8 min 0.0921 pl 0.0816 MDD 17.15 Mmax 18.74 Mlow<6.92 ratio 1.092 OUVERTE nan0 
+B_m5_e0.2      r=16.64 mB=25.1 min 0.0853 pl 0.0783 MDD 20.15 Mmax 26.02 Mlow<9.35 ratio 1.291 OUVERTE nan0 
+B_m5_e0.15     r=22.18 mB=33.5 min 0.0820 pl 0.0769 MDD 21.19 Mmax 32.53 Mlow<11.58 ratio 1.535 OUVERTE nan0 
+B_m5_e0.1      r=33.27 mB=50.3 min 0.0790 pl 0.0759 MDD 21.90 Mmax 44.36 Mlow<15.68 ratio 2.025 OUVERTE nan0 
+B_m6_e0.6      r=4.88 mB=8.4 min 0.1138 pl 0.0977 MDD 7.00 fermee chaleur nan0 
+B_m6_e0.5      r=5.86 mB=10.1 min 0.1060 pl 0.0925 MDD 9.47 Mmax 9.22 Mlow<7.22 ratio 0.973 fermee DD nan0 
+B_m6_e0.4      r=7.32 mB=12.6 min 0.0984 pl 0.0876 MDD 13.09 Mmax 12.40 Mlow<5.09 ratio 0.947 fermee DD nan0 
+B_m6_e0.3      r=9.76 mB=16.8 min 0.0912 pl 0.0831 MDD 17.15 Mmax 16.21 Mlow<6.29 ratio 0.945 fermee DD nan0 
+B_m6_e0.2      r=14.64 mB=25.1 min 0.0846 pl 0.0791 MDD 20.15 Mmax 22.64 Mlow<8.50 ratio 1.124 OUVERTE nan0 
+B_m6_e0.15     r=19.52 mB=33.5 min 0.0815 pl 0.0775 MDD 21.19 Mmax 28.43 Mlow<10.53 ratio 1.341 OUVERTE nan0 
+B_m6_e0.1      r=29.28 mB=50.3 min 0.0787 pl 0.0762 MDD 21.90 Mmax 38.89 Mlow<14.25 ratio 1.775 OUVERTE nan0 
+SS_m4_e0.6     r=6.36 mB=8.4 min 0.1214 pl 0.0965 MDD 7.00 fermee chaleur nan0 
+SS_m4_e0.5     r=7.63 mB=10.1 min 0.1144 pl 0.0929 MDD 9.47 fermee chaleur nan0 
+SS_m4_e0.4     r=9.53 mB=12.6 min 0.1075 pl 0.0892 MDD 13.09 fermee chaleur nan0 
+SS_m4_e0.3     r=12.71 mB=16.8 min 0.1001 pl 0.0854 MDD 17.15 Mmax 19.98 Mlow<7.69 ratio 1.165 OUVERTE nan0 
+SS_m4_e0.2     r=19.07 mB=25.1 min 0.0925 pl 0.0817 MDD 20.15 Mmax 28.87 Mlow<10.38 ratio 1.433 OUVERTE nan0 
+SS_m4_e0.15    r=25.42 mB=33.5 min 0.0884 pl 0.0800 MDD 21.19 Mmax 36.41 Mlow<12.86 ratio 1.718 OUVERTE nan0 
+SS_m4_e0.1     r=38.13 mB=50.3 min 0.0841 pl 0.0786 MDD 21.90 Mmax 50.04 Mlow<17.41 ratio 2.285 OUVERTE nan0 
+SS_m5_e0.6     r=5.55 mB=8.4 min 0.1181 pl 0.0997 MDD 7.00 fermee chaleur nan0 
+SS_m5_e0.5     r=6.65 mB=10.1 min 0.1117 pl 0.0955 MDD 9.47 fermee chaleur nan0 
+SS_m5_e0.4     r=8.32 mB=12.6 min 0.1051 pl 0.0913 MDD 13.09 Mmax 12.99 Mlow<7.14 ratio 0.992 fermee DD nan0 
+SS_m5_e0.3     r=11.09 mB=16.8 min 0.0983 pl 0.0870 MDD 17.15 Mmax 17.85 Mlow<6.95 ratio 1.041 OUVERTE nan0 
+SS_m5_e0.2     r=16.64 mB=25.1 min 0.0911 pl 0.0828 MDD 20.15 Mmax 25.28 Mlow<9.38 ratio 1.255 OUVERTE nan0 
+SS_m5_e0.15    r=22.18 mB=33.5 min 0.0873 pl 0.0807 MDD 21.19 Mmax 31.94 Mlow<11.62 ratio 1.507 OUVERTE nan0 
+SS_m5_e0.1     r=33.27 mB=50.3 min 0.0833 pl 0.0789 MDD 21.90 Mmax 43.74 Mlow<15.73 ratio 1.997 OUVERTE nan0 
+SS_m6_e0.6     r=4.88 mB=8.4 min 0.1175 pl 0.1030 MDD 7.00 fermee chaleur nan0 
+SS_m6_e0.5     r=5.86 mB=10.1 min 0.1108 pl 0.0984 MDD 9.47 fermee chaleur nan0 
+SS_m6_e0.4     r=7.32 mB=12.6 min 0.1042 pl 0.0936 MDD 13.09 Mmax 11.34 Mlow<6.08 ratio 0.866 fermee DD nan0 
+SS_m6_e0.3     r=9.76 mB=16.8 min 0.0974 pl 0.0888 MDD 17.15 Mmax 15.36 Mlow<6.32 ratio 0.895 fermee DD nan0 
+SS_m6_e0.2     r=14.64 mB=25.1 min 0.0904 pl 0.0839 MDD 20.15 Mmax 21.94 Mlow<8.53 ratio 1.089 OUVERTE nan0 
+SS_m6_e0.15    r=19.52 mB=33.5 min 0.0867 pl 0.0815 MDD 21.19 Mmax 27.69 Mlow<10.57 ratio 1.306 OUVERTE nan0 
+SS_m6_e0.1     r=29.28 mB=50.3 min 0.0829 pl 0.0793 MDD 21.90 Mmax 38.11 Mlow<14.29 ratio 1.740 OUVERTE nan0 
+ctl_B_m6_e0.5  r=6.84 mB=10.1 min 0.1003 pl 0.0889 MDD 9.47 Mmax 10.78 Mlow<4.16 ratio 1.138 OUVERTE nan0 
+210.62093901634216
