@@ -1,0 +1,10 @@
+m_g 155 MeV : v_k 0.181 GeV, dm 2.0e-22 GeV, T_osc 0.021 GeV ; Gamma_ann/H = 3.6e-03 (sans S), 7.1e-02 (S Coulomb 20, majorant)
+   sigma v aujourd hui (sans S) 7.1e-26 cm3/s
+m_g 310 MeV : v_k 0.362 GeV, dm 4.0e-22 GeV, T_osc 0.030 GeV ; Gamma_ann/H = 5.1e-03 (sans S), 7.1e-02 (S Coulomb 14, majorant)
+   sigma v aujourd hui (sans S) 7.1e-26 cm3/s
+M_N 1e+08 d 0.100 : f=0.0081 (facteur phase 0.814) m_e=206 GeV
+M_N 1e+08 d 0.105 : f=0.0089 (facteur phase 0.814) m_e=187 GeV
+M_N 1e+08 d 0.107 : f=0.0092 (facteur phase 0.814) m_e=180 GeV
+M_N 2e+08 d 0.100 : f=0.0094 (facteur phase 0.951) m_e=176 GeV
+M_N 2e+08 d 0.105 : f=0.0104 (facteur phase 0.951) m_e=160 GeV
+M_N 2e+08 d 0.107 : f=0.0108 (facteur phase 0.951) m_e=154 GeV
