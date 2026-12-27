@@ -78,4 +78,26 @@ theorem swampland_decay_bound (M_0 α ΔS : ℝ) (hM0 : M_0 > 0) (hα : α > 0) 
     _ = α * M_0 * Real.exp (-α * ΔS) := abs_of_pos h_prod
     _ = α * (M_0 * Real.exp (-α * ΔS)) := by ring
 
+/-- Theorem (synthesized via JEPA-LeanLM Option B `jepa-leanlm:latest`):
+    Sylvester's criterion for a 2x2 symmetric Hessian implies strict positivity of its trace
+    `Tr(H) = a + c > 0`, ruling out zero-trace saddle points. -/
+theorem sylvester_trace_positive (a b c : ℝ) (h : sylvester_criterion_2x2 a b c) :
+  a + c > 0 := by
+  have h_diag : a > 0 ∧ c > 0 := positive_diagonal_of_sylvester a b c h
+  linarith [h_diag.1, h_diag.2]
+
+/-- Theorem (synthesized via JEPA-LeanLM Option B `jepa-leanlm:latest`):
+    Sylvester's criterion bounds the off-diagonal mixing squared `b^2 < a * c`. -/
+theorem sylvester_off_diagonal_bound (a b c : ℝ) (h : sylvester_criterion_2x2 a b c) :
+  b^2 < a * c := by
+  have h_det : a * c - b^2 > 0 := h.2
+  linarith
+
+/-- Theorem: The Swampland tower mass `M(ΔS) = M_0 * exp(-α * ΔS)` remains strictly positive
+    at every finite geodesic displacement `ΔS` when `M_0 > 0`. -/
+theorem swampland_tower_mass_pos (M_0 α ΔS : ℝ) (hM0 : M_0 > 0) :
+  tower_mass M_0 α ΔS > 0 := by
+  unfold tower_mass
+  positivity
+
 end Agora.Swampland.LVS_Stability
