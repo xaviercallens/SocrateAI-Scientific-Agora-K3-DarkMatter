@@ -116,7 +116,8 @@ theorem aede_potential_even (Lambda f_a phi : ℝ) :
     AEDEPotential Lambda f_a (-phi) = AEDEPotential Lambda f_a phi := by
   simp only [AEDEPotential, q, neg_div, mul_neg, Real.cos_neg]
 
-/-- Exact topological upper ceiling of the S20 multi-harmonic AEDE potential (`350 * Lambda^4`). -/
+/-- Upper bound `V ≤ 350 * Lambda^4` for the S20 multi-harmonic AEDE potential, from bounding each
+cosine term separately; for `Lambda ≠ 0` it is not attained (numerical maximum about `344.1 * Lambda^4`). -/
 theorem aede_potential_upper_bound (Lambda f_a phi : ℝ) :
     AEDEPotential Lambda f_a phi ≤ 350 * Lambda^4 := by
   unfold AEDEPotential
