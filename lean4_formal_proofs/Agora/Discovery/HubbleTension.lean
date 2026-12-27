@@ -106,4 +106,31 @@ theorem aede_potential_has_deriv_at (Lambda f_a phi : ℝ) (hf : f_a ≠ 0) :
   
   exact h_eq ▸ h_tot
 
+/-- The S20 AEDE potential vanishes at the field origin `phi = 0`. -/
+theorem aede_potential_zero_at_origin (Lambda f_a : ℝ) :
+    AEDEPotential Lambda f_a 0 = 0 := by
+  simp [AEDEPotential, q]
+
+/-- The S20 AEDE potential is `ℤ₂`-even (`V(-phi) = V(phi)`). -/
+theorem aede_potential_even (Lambda f_a phi : ℝ) :
+    AEDEPotential Lambda f_a (-phi) = AEDEPotential Lambda f_a phi := by
+  simp only [AEDEPotential, q, neg_div, mul_neg, Real.cos_neg]
+
+/-- Upper bound `V ≤ 350 * Lambda^4` for the S20 multi-harmonic AEDE potential, from bounding each
+cosine term separately; for `Lambda ≠ 0` it is not attained (numerical maximum about `344.1 * Lambda^4`). -/
+theorem aede_potential_upper_bound (Lambda f_a phi : ℝ) :
+    AEDEPotential Lambda f_a phi ≤ 350 * Lambda^4 := by
+  unfold AEDEPotential
+  have hq1 : q 1 = 1 := rfl
+  have hq2 : q 2 = 9 := rfl
+  have hq3 : q 3 = 165 := rfl
+  rw [hq1, hq2, hq3]
+  have h1 : 1 - Real.cos (phi / f_a) ≤ 2 := by linarith [Real.neg_one_le_cos (phi / f_a)]
+  have h2 : 1 - Real.cos (2 * phi / f_a) ≤ 2 := by linarith [Real.neg_one_le_cos (2 * phi / f_a)]
+  have h3 : 1 - Real.cos (3 * phi / f_a) ≤ 2 := by linarith [Real.neg_one_le_cos (3 * phi / f_a)]
+  have h_sum : 1 * (1 - Real.cos (phi / f_a)) + 9 * (1 - Real.cos (2 * phi / f_a)) +
+      165 * (1 - Real.cos (3 * phi / f_a)) ≤ 350 := by linarith
+  have hL : 0 ≤ Lambda ^ 4 := by positivity
+  nlinarith
+
 end Agora.Discovery.HubbleTension
